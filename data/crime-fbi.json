@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T11:41:44Z",
+  "updated": "2026-12-10T12:24:05Z",
   "from": "2025-10",
   "to": "2026-09",
   "state": {
@@ -89,6 +89,34 @@
       "propertyPrev": 5114,
       "propertyRate": 2824.7
     },
+    "glendale": {
+      "agency": "Glendale Police Department",
+      "population": 260498,
+      "from": "2025-10",
+      "to": "2026-09",
+      "fetched": "2026-12-10T12:24:05Z",
+      "violent": 885,
+      "violentPrev": 1201,
+      "violentRate": 339.6,
+      "months": 11,
+      "property": 5157,
+      "propertyPrev": 6458,
+      "propertyRate": 1979.6
+    },
+    "peoria": {
+      "agency": "Peoria Police Department",
+      "population": 201962,
+      "from": "2025-10",
+      "to": "2026-09",
+      "fetched": "2026-12-10T12:24:05Z",
+      "violent": 511,
+      "violentPrev": 495,
+      "violentRate": 253.1,
+      "months": 10,
+      "property": 2166,
+      "propertyPrev": 2267,
+      "propertyRate": 1072.5
+    },
     "surprise": {
       "agency": "Surprise Police Department",
       "population": 173922,
@@ -101,6 +129,20 @@
       "property": 1261,
       "propertyPrev": 1340,
       "propertyRate": 725.0
+    },
+    "goodyear": {
+      "agency": "Goodyear Police Department",
+      "population": 123911,
+      "from": "2025-10",
+      "to": "2026-09",
+      "fetched": "2026-12-10T12:24:05Z",
+      "violent": 304,
+      "violentPrev": 278,
+      "violentRate": 245.6,
+      "months": 11,
+      "property": 1491,
+      "propertyPrev": 1764,
+      "propertyRate": 1203.5
     },
     "avondale": {
       "agency": "Avondale Police Department",
