@@ -1,380 +1,380 @@
 {
-    "updated":  "2026-12-09T17:15:25Z",
-    "cities":  {
-                   "phoenix":  {
-                                   "source":  "City of Phoenix Open Data",
-                                   "sourceUrl":  "https://www.phoenixopendata.com/dataset/crime-data",
-                                   "from":  "2024-12-32",
-                                   "to":  "2025-12-31",
-                                   "total":  49803,
-                                   "prevTotal":  52803,
-                                   "violent":  8793,
-                                   "byCategory":  [
-                                                      {
-                                                          "name":  "LARCENY-THEFT",
-                                                          "count":  23116
-                                                      },
-                                                      {
-                                                          "name":  "AGGRAVATED ASSAULT",
-                                                          "count":  6124
-                                                      },
-                                                      {
-                                                          "name":  "MOTOR VEHICLE THEFT",
-                                                          "count":  4998
-                                                      },
-                                                      {
-                                                          "name":  "SIMPLE ASSAULT",
-                                                          "count":  4991
-                                                      },
-                                                      {
-                                                          "name":  "BURGLARY",
-                                                          "count":  3904
-                                                      },
-                                                      {
-                                                          "name":  "DRUG OFFENSE",
-                                                          "count":  2523
-                                                      },
-                                                      {
-                                                          "name":  "ROBBERY",
-                                                          "count":  1757
-                                                      },
-                                                      {
-                                                          "name":  "DRUG OFFENSES",
-                                                          "count":  1028
-                                                      },
-                                                      {
-                                                          "name":  "RAPE",
-                                                          "count":  784
-                                                      },
-                                                      {
-                                                          "name":  "ARSON",
-                                                          "count":  450
-                                                      },
-                                                      {
-                                                          "name":  "MURDER AND NON-NEGLIGENT MANSLAUGHTER",
-                                                          "count":  128
-                                                      }
-                                                  ],
-                                   "byZip":  [
-                                                 {
-                                                     "zip":  "85003",
-                                                     "total":  765,
-                                                     "violent":  164,
-                                                     "prev":  1039
-                                                 },
-                                                 {
-                                                     "zip":  "85004",
-                                                     "total":  1084,
-                                                     "violent":  182,
-                                                     "prev":  1212
-                                                 },
-                                                 {
-                                                     "zip":  "85006",
-                                                     "total":  1116,
-                                                     "violent":  257,
-                                                     "prev":  1267
-                                                 },
-                                                 {
-                                                     "zip":  "85007",
-                                                     "total":  978,
-                                                     "violent":  244,
-                                                     "prev":  1138
-                                                 },
-                                                 {
-                                                     "zip":  "85008",
-                                                     "total":  2030,
-                                                     "violent":  416,
-                                                     "prev":  2352
-                                                 },
-                                                 {
-                                                     "zip":  "85009",
-                                                     "total":  1861,
-                                                     "violent":  371,
-                                                     "prev":  2461
-                                                 },
-                                                 {
-                                                     "zip":  "85012",
-                                                     "total":  375,
-                                                     "violent":  51,
-                                                     "prev":  444
-                                                 },
-                                                 {
-                                                     "zip":  "85013",
-                                                     "total":  972,
-                                                     "violent":  168,
-                                                     "prev":  1204
-                                                 },
-                                                 {
-                                                     "zip":  "85014",
-                                                     "total":  737,
-                                                     "violent":  128,
-                                                     "prev":  899
-                                                 },
-                                                 {
-                                                     "zip":  "85015",
-                                                     "total":  2421,
-                                                     "violent":  429,
-                                                     "prev":  2816
-                                                 },
-                                                 {
-                                                     "zip":  "85016",
-                                                     "total":  1646,
-                                                     "violent":  177,
-                                                     "prev":  1907
-                                                 },
-                                                 {
-                                                     "zip":  "85017",
-                                                     "total":  1509,
-                                                     "violent":  344,
-                                                     "prev":  1885
-                                                 },
-                                                 {
-                                                     "zip":  "85018",
-                                                     "total":  869,
-                                                     "violent":  118,
-                                                     "prev":  811
-                                                 },
-                                                 {
-                                                     "zip":  "85019",
-                                                     "total":  795,
-                                                     "violent":  190,
-                                                     "prev":  1182
-                                                 },
-                                                 {
-                                                     "zip":  "85020",
-                                                     "total":  875,
-                                                     "violent":  162,
-                                                     "prev":  992
-                                                 },
-                                                 {
-                                                     "zip":  "85021",
-                                                     "total":  1434,
-                                                     "violent":  251,
-                                                     "prev":  1918
-                                                 },
-                                                 {
-                                                     "zip":  "85022",
-                                                     "total":  1171,
-                                                     "violent":  165,
-                                                     "prev":  1374
-                                                 },
-                                                 {
-                                                     "zip":  "85023",
-                                                     "total":  1023,
-                                                     "violent":  141,
-                                                     "prev":  1208
-                                                 },
-                                                 {
-                                                     "zip":  "85024",
-                                                     "total":  231,
-                                                     "violent":  51,
-                                                     "prev":  285
-                                                 },
-                                                 {
-                                                     "zip":  "85027",
-                                                     "total":  871,
-                                                     "violent":  148,
-                                                     "prev":  1050
-                                                 },
-                                                 {
-                                                     "zip":  "85028",
-                                                     "total":  190,
-                                                     "violent":  20,
-                                                     "prev":  238
-                                                 },
-                                                 {
-                                                     "zip":  "85029",
-                                                     "total":  1247,
-                                                     "violent":  255,
-                                                     "prev":  1649
-                                                 },
-                                                 {
-                                                     "zip":  "85031",
-                                                     "total":  808,
-                                                     "violent":  183,
-                                                     "prev":  988
-                                                 },
-                                                 {
-                                                     "zip":  "85032",
-                                                     "total":  1114,
-                                                     "violent":  201,
-                                                     "prev":  1241
-                                                 },
-                                                 {
-                                                     "zip":  "85033",
-                                                     "total":  1087,
-                                                     "violent":  234,
-                                                     "prev":  1319
-                                                 },
-                                                 {
-                                                     "zip":  "85034",
-                                                     "total":  1164,
-                                                     "violent":  161,
-                                                     "prev":  1436
-                                                 },
-                                                 {
-                                                     "zip":  "85035",
-                                                     "total":  1544,
-                                                     "violent":  259,
-                                                     "prev":  2053
-                                                 },
-                                                 {
-                                                     "zip":  "85037",
-                                                     "total":  937,
-                                                     "violent":  181,
-                                                     "prev":  1077
-                                                 },
-                                                 {
-                                                     "zip":  "85040",
-                                                     "total":  1421,
-                                                     "violent":  241,
-                                                     "prev":  1491
-                                                 },
-                                                 {
-                                                     "zip":  "85041",
-                                                     "total":  1606,
-                                                     "violent":  302,
-                                                     "prev":  2020
-                                                 },
-                                                 {
-                                                     "zip":  "85042",
-                                                     "total":  1279,
-                                                     "violent":  203,
-                                                     "prev":  1492
-                                                 },
-                                                 {
-                                                     "zip":  "85043",
-                                                     "total":  1303,
-                                                     "violent":  237,
-                                                     "prev":  1797
-                                                 },
-                                                 {
-                                                     "zip":  "85044",
-                                                     "total":  556,
-                                                     "violent":  67,
-                                                     "prev":  702
-                                                 },
-                                                 {
-                                                     "zip":  "85045",
-                                                     "total":  40,
-                                                     "violent":  7,
-                                                     "prev":  25
-                                                 },
-                                                 {
-                                                     "zip":  "85048",
-                                                     "total":  203,
-                                                     "violent":  26,
-                                                     "prev":  246
-                                                 },
-                                                 {
-                                                     "zip":  "85050",
-                                                     "total":  255,
-                                                     "violent":  34,
-                                                     "prev":  299
-                                                 },
-                                                 {
-                                                     "zip":  "85051",
-                                                     "total":  1469,
-                                                     "violent":  320,
-                                                     "prev":  2227
-                                                 },
-                                                 {
-                                                     "zip":  "85053",
-                                                     "total":  742,
-                                                     "violent":  123,
-                                                     "prev":  819
-                                                 },
-                                                 {
-                                                     "zip":  "85054",
-                                                     "total":  232,
-                                                     "violent":  18,
-                                                     "prev":  460
-                                                 },
-                                                 {
-                                                     "zip":  "85083",
-                                                     "total":  67,
-                                                     "violent":  10,
-                                                     "prev":  98
-                                                 },
-                                                 {
-                                                     "zip":  "85085",
-                                                     "total":  485,
-                                                     "violent":  65,
-                                                     "prev":  502
-                                                 },
-                                                 {
-                                                     "zip":  "85086",
-                                                     "total":  125,
-                                                     "violent":  17,
-                                                     "prev":  120
-                                                 },
-                                                 {
-                                                     "zip":  "85087",
-                                                     "total":  31,
-                                                     "violent":  4,
-                                                     "prev":  55
-                                                 },
-                                                 {
-                                                     "zip":  "85251",
-                                                     "total":  25,
-                                                     "violent":  1,
-                                                     "prev":  26
-                                                 },
-                                                 {
-                                                     "zip":  "85254",
-                                                     "total":  335,
-                                                     "violent":  52,
-                                                     "prev":  405
-                                                 },
-                                                 {
-                                                     "zip":  "85304",
-                                                     "total":  76,
-                                                     "violent":  17,
-                                                     "prev":  104
-                                                 },
-                                                 {
-                                                     "zip":  "85306",
-                                                     "total":  140,
-                                                     "violent":  27,
-                                                     "prev":  186
-                                                 },
-                                                 {
-                                                     "zip":  "85307",
-                                                     "total":  70,
-                                                     "violent":  17,
-                                                     "prev":  121
-                                                 },
-                                                 {
-                                                     "zip":  "85308",
-                                                     "total":  312,
-                                                     "violent":  53,
-                                                     "prev":  353
-                                                 },
-                                                 {
-                                                     "zip":  "85310",
-                                                     "total":  100,
-                                                     "violent":  19,
-                                                     "prev":  115
-                                                 },
-                                                 {
-                                                     "zip":  "85331",
-                                                     "total":  68,
-                                                     "violent":  7,
-                                                     "prev":  89
-                                                 },
-                                                 {
-                                                     "zip":  "85339",
-                                                     "total":  878,
-                                                     "violent":  190,
-                                                     "prev":  1005
-                                                 },
-                                                 {
-                                                     "zip":  "85353",
-                                                     "total":  464,
-                                                     "violent":  80,
-                                                     "prev":  478
-                                                 }
-                                             ]
-                               }
-               }
+  "updated": "2026-12-10T00:50:32Z",
+  "cities": {
+    "phoenix": {
+      "source": "City of Phoenix Open Data",
+      "sourceUrl": "https://www.phoenixopendata.com/dataset/crime-data",
+      "from": "2025-01-01",
+      "to": "2025-12-31",
+      "total": 49803,
+      "prevTotal": 52803,
+      "violent": 8793.0,
+      "byCategory": [
+        {
+          "name": "LARCENY-THEFT",
+          "count": 23116
+        },
+        {
+          "name": "AGGRAVATED ASSAULT",
+          "count": 6124
+        },
+        {
+          "name": "MOTOR VEHICLE THEFT",
+          "count": 4998
+        },
+        {
+          "name": "SIMPLE ASSAULT",
+          "count": 4991
+        },
+        {
+          "name": "BURGLARY",
+          "count": 3904
+        },
+        {
+          "name": "DRUG OFFENSE",
+          "count": 2523
+        },
+        {
+          "name": "ROBBERY",
+          "count": 1757
+        },
+        {
+          "name": "DRUG OFFENSES",
+          "count": 1028
+        },
+        {
+          "name": "RAPE",
+          "count": 784
+        },
+        {
+          "name": "ARSON",
+          "count": 450
+        },
+        {
+          "name": "MURDER AND NON-NEGLIGENT MANSLAUGHTER",
+          "count": 128
+        }
+      ],
+      "byZip": [
+        {
+          "zip": "85003",
+          "total": 765,
+          "violent": 164,
+          "prev": 1039
+        },
+        {
+          "zip": "85004",
+          "total": 1084,
+          "violent": 182,
+          "prev": 1212
+        },
+        {
+          "zip": "85006",
+          "total": 1116,
+          "violent": 257,
+          "prev": 1267
+        },
+        {
+          "zip": "85007",
+          "total": 978,
+          "violent": 244,
+          "prev": 1138
+        },
+        {
+          "zip": "85008",
+          "total": 2030,
+          "violent": 416,
+          "prev": 2352
+        },
+        {
+          "zip": "85009",
+          "total": 1861,
+          "violent": 371,
+          "prev": 2461
+        },
+        {
+          "zip": "85012",
+          "total": 375,
+          "violent": 51,
+          "prev": 444
+        },
+        {
+          "zip": "85013",
+          "total": 972,
+          "violent": 168,
+          "prev": 1204
+        },
+        {
+          "zip": "85014",
+          "total": 737,
+          "violent": 128,
+          "prev": 899
+        },
+        {
+          "zip": "85015",
+          "total": 2421,
+          "violent": 429,
+          "prev": 2816
+        },
+        {
+          "zip": "85016",
+          "total": 1646,
+          "violent": 177,
+          "prev": 1907
+        },
+        {
+          "zip": "85017",
+          "total": 1509,
+          "violent": 344,
+          "prev": 1885
+        },
+        {
+          "zip": "85018",
+          "total": 869,
+          "violent": 118,
+          "prev": 811
+        },
+        {
+          "zip": "85019",
+          "total": 795,
+          "violent": 190,
+          "prev": 1182
+        },
+        {
+          "zip": "85020",
+          "total": 875,
+          "violent": 162,
+          "prev": 992
+        },
+        {
+          "zip": "85021",
+          "total": 1434,
+          "violent": 251,
+          "prev": 1918
+        },
+        {
+          "zip": "85022",
+          "total": 1171,
+          "violent": 165,
+          "prev": 1374
+        },
+        {
+          "zip": "85023",
+          "total": 1023,
+          "violent": 141,
+          "prev": 1208
+        },
+        {
+          "zip": "85024",
+          "total": 231,
+          "violent": 51,
+          "prev": 285
+        },
+        {
+          "zip": "85027",
+          "total": 871,
+          "violent": 148,
+          "prev": 1050
+        },
+        {
+          "zip": "85028",
+          "total": 190,
+          "violent": 20,
+          "prev": 238
+        },
+        {
+          "zip": "85029",
+          "total": 1247,
+          "violent": 255,
+          "prev": 1649
+        },
+        {
+          "zip": "85031",
+          "total": 808,
+          "violent": 183,
+          "prev": 988
+        },
+        {
+          "zip": "85032",
+          "total": 1114,
+          "violent": 201,
+          "prev": 1241
+        },
+        {
+          "zip": "85033",
+          "total": 1087,
+          "violent": 234,
+          "prev": 1319
+        },
+        {
+          "zip": "85034",
+          "total": 1164,
+          "violent": 161,
+          "prev": 1436
+        },
+        {
+          "zip": "85035",
+          "total": 1544,
+          "violent": 259,
+          "prev": 2053
+        },
+        {
+          "zip": "85037",
+          "total": 937,
+          "violent": 181,
+          "prev": 1077
+        },
+        {
+          "zip": "85040",
+          "total": 1421,
+          "violent": 241,
+          "prev": 1491
+        },
+        {
+          "zip": "85041",
+          "total": 1606,
+          "violent": 302,
+          "prev": 2020
+        },
+        {
+          "zip": "85042",
+          "total": 1279,
+          "violent": 203,
+          "prev": 1492
+        },
+        {
+          "zip": "85043",
+          "total": 1303,
+          "violent": 237,
+          "prev": 1797
+        },
+        {
+          "zip": "85044",
+          "total": 556,
+          "violent": 67,
+          "prev": 702
+        },
+        {
+          "zip": "85045",
+          "total": 40,
+          "violent": 7,
+          "prev": 25
+        },
+        {
+          "zip": "85048",
+          "total": 203,
+          "violent": 26,
+          "prev": 246
+        },
+        {
+          "zip": "85050",
+          "total": 255,
+          "violent": 34,
+          "prev": 299
+        },
+        {
+          "zip": "85051",
+          "total": 1469,
+          "violent": 320,
+          "prev": 2227
+        },
+        {
+          "zip": "85053",
+          "total": 742,
+          "violent": 123,
+          "prev": 819
+        },
+        {
+          "zip": "85054",
+          "total": 232,
+          "violent": 18,
+          "prev": 460
+        },
+        {
+          "zip": "85083",
+          "total": 67,
+          "violent": 10,
+          "prev": 98
+        },
+        {
+          "zip": "85085",
+          "total": 485,
+          "violent": 65,
+          "prev": 502
+        },
+        {
+          "zip": "85086",
+          "total": 125,
+          "violent": 17,
+          "prev": 120
+        },
+        {
+          "zip": "85087",
+          "total": 31,
+          "violent": 4,
+          "prev": 55
+        },
+        {
+          "zip": "85251",
+          "total": 25,
+          "violent": 1,
+          "prev": 26
+        },
+        {
+          "zip": "85254",
+          "total": 335,
+          "violent": 52,
+          "prev": 405
+        },
+        {
+          "zip": "85304",
+          "total": 76,
+          "violent": 17,
+          "prev": 104
+        },
+        {
+          "zip": "85306",
+          "total": 140,
+          "violent": 27,
+          "prev": 186
+        },
+        {
+          "zip": "85307",
+          "total": 70,
+          "violent": 17,
+          "prev": 121
+        },
+        {
+          "zip": "85308",
+          "total": 312,
+          "violent": 53,
+          "prev": 353
+        },
+        {
+          "zip": "85310",
+          "total": 100,
+          "violent": 19,
+          "prev": 115
+        },
+        {
+          "zip": "85331",
+          "total": 68,
+          "violent": 7,
+          "prev": 89
+        },
+        {
+          "zip": "85339",
+          "total": 878,
+          "violent": 190,
+          "prev": 1005
+        },
+        {
+          "zip": "85353",
+          "total": 464,
+          "violent": 80,
+          "prev": 478
+        }
+      ]
+    }
+  }
 }
