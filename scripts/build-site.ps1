@@ -18,6 +18,8 @@ $config   = Read-JsonFile 'config/cities.json'
 $chains   = Read-JsonFile 'config/chains.json'
 $housing  = Read-JsonFile 'data/housing.json'
 $crime    = Read-JsonFile 'data/crime.json'
+$fbi      = Read-JsonFile 'data/crime-fbi.json'
+$census   = Read-JsonFile 'data/census.json'
 $places   = Read-JsonFile 'data/places.json'
 $news     = Read-JsonFile 'data/news.json'
 $mentions = Read-JsonFile 'data/mentions.json'
@@ -28,6 +30,18 @@ $builtAt  = (Get-Date).ToString('MMMM d, yyyy')
 # ------------------------------------------------------------------ helpers
 function Enc($s) { [System.Net.WebUtility]::HtmlEncode([string]$s) }
 function U($s) { [uri]::EscapeDataString([string]$s) }
+function N0($n) { if ($null -eq $n) { return '—' } '{0:N0}' -f [double]$n }
+function Pct($n) { if ($null -eq $n) { return '—' } "$n%" }
+# "12% higher than Arizona" style comparison; $lowerIsBetter colors the phrase
+function VsText($v, $ref, [string]$label, [switch]$LowerIsBetter) {
+    if ($null -eq $v -or -not $ref) { return '' }
+    $d = [math]::Round(($v - $ref) / $ref * 100)
+    if ($d -eq 0) { return "About the same as $label" }
+    $word = if ($d -gt 0) { 'higher' } else { 'lower' }
+    $good = if ($LowerIsBetter) { $d -lt 0 } else { $d -gt 0 }
+    $cls = if ($good) { 'chg-down' } else { 'chg-up' }
+    "<span class='$cls'>$([math]::Abs($d))% $word</span> than $label"
+}
 function Money($n) { if ($null -eq $n) { return '—' } '$' + ('{0:N0}' -f [double]$n) }
 function Chg($pct, [switch]$Plain) {
     if ($null -eq $pct) { return '' }
@@ -126,7 +140,14 @@ foreach ($c in $cities) {
         pharmacy  = @($pl | Where-Object { $_.type -eq 'pharmacy' }).Count
         mechanic  = @($pl | Where-Object { $_.type -eq 'mechanic' }).Count
         crime     = $crime.cities.($c.slug)
+        fbi       = if ($fbi) { $fbi.cities.($c.slug) } else { $null }
+        census    = if ($census) { $census.cities.($c.slug) } else { $null }
     }
+    $fc = $facts[$c.slug]
+    $fc | Add-Member rentShare $(if ($fc.census.income -and $fc.rent.value) { [math]::Round($fc.rent.value * 12 / $fc.census.income * 100, 1) } else { $null })
+    $fc | Add-Member violentChg $(if ($fc.fbi.violentPrev -gt 0) { [math]::Round(($fc.fbi.violent - $fc.fbi.violentPrev) / $fc.fbi.violentPrev * 100, 1) } else { $null })
+    $fc | Add-Member propertyChg $(if ($fc.fbi.propertyPrev -gt 0) { [math]::Round(($fc.fbi.property - $fc.fbi.propertyPrev) / $fc.fbi.propertyPrev * 100, 1) } else { $null })
+    $fc | Add-Member incomeChg $(if ($fc.census.incomePrev -gt 0) { [math]::Round(($fc.census.income - $fc.census.incomePrev) / $fc.census.incomePrev * 100, 1) } else { $null })
 }
 $homeVals = @($cities | ForEach-Object { $facts[$_.slug].home.value } | Where-Object { $_ })
 $rentVals = @($cities | ForEach-Object { $facts[$_.slug].rent.value } | Where-Object { $_ })
@@ -212,7 +233,7 @@ foreach ($c in $cities) {
     $b.Add("<section class='hero'><div class='crumbs'><a href='../'>$(Enc $config.region.name)</a> &rsaquo; $(Enc $name)</div>")
     $b.Add("<h1>Cost of living in $(Enc $name), $st</h1>")
     $b.Add("<p class='lead'>Housing, groceries, gas, safety and local money news for $(Enc $name), updated automatically from public data.</p>")
-    $b.Add("<div class='jump'><a href='#housing'>Housing</a><a href='#news'>Money news</a><a href='#groceries'>Groceries</a><a href='#gas'>Gas</a><a href='#pharmacy'>Pharmacies</a><a href='#mechanics'>Mechanics</a><a href='#safety'>Safety</a><a href='#save'>Ways to save</a></div></section>")
+    $b.Add("<div class='jump'><a href='#housing'>Housing</a><a href='#income'>Income</a><a href='#news'>Money news</a><a href='#groceries'>Groceries</a><a href='#gas'>Gas</a><a href='#pharmacy'>Pharmacies</a><a href='#mechanics'>Mechanics</a><a href='#safety'>Safety</a><a href='#save'>Ways to save</a></div></section>")
 
     # stats
     $b.Add("<div class='stats'>")
@@ -233,6 +254,24 @@ foreach ($c in $cities) {
         $b.Add("<div class='card'><h3>Rent</h3><div class='stat' style='border:0;padding:0;box-shadow:none'><div class='v'>$(Money $f.rent.value)<small>/mo</small></div></div><p class='note'>Typical asking rent in $(MonthName $f.rent.asOf). $diff</p>$(Spark $f.rent.history)<p class='note'>Last 3 years</p></div>")
     }
     $b.Add("</div>")
+
+    # income & affordability (Census)
+    $cs = $f.census
+    if ($cs) {
+        $stc = $census.state; $usc = $census.us
+        $b.Add("<h2 id='income'>Income &amp; affordability</h2><div class='grid'>")
+        $incNote = @(); if ($null -ne $f.incomeChg) { $incNote += "$(Chg $f.incomeChg) from the year before." }
+        $vs = VsText $cs.income $stc.income 'the Arizona median'; if ($vs) { $incNote += "$vs ($(Money $stc.income))." }
+        $b.Add("<div class='card'><h3>Median household income</h3><div class='stat' style='border:0;padding:0;box-shadow:none'><div class='v'>$(Money $cs.income)<small>/yr</small></div></div><p class='note'>$($incNote -join ' ')</p><p class='note'>Per person: $(Money $cs.perCapita) a year.</p></div>")
+        if ($null -ne $f.rentShare) {
+            $verdict = if ($f.rentShare -le 30) { "Under the common 30% guideline, so rent is <strong>within reach</strong> for a median household." } else { "Over the common 30% guideline, so rent is a <strong>stretch</strong> for a median household." }
+            $b.Add("<div class='card'><h3>Rent vs. income</h3><div class='stat' style='border:0;padding:0;box-shadow:none'><div class='v'>$($f.rentShare)%</div></div><p class='note'>Share of the median household income that today's typical rent ($(Money $f.rent.value)/mo) would take. $verdict</p></div>")
+        }
+        $b.Add("<div class='card'><h3>Renters under pressure</h3><div class='stat' style='border:0;padding:0;box-shadow:none'><div class='v'>$(Pct $cs.rentBurdened)</div></div><p class='note'>Renter households paying 30% or more of income on rent and utilities. $(VsText $cs.rentBurdened $stc.rentBurdened "Arizona ($(Pct $stc.rentBurdened))" -LowerIsBetter).</p></div>")
+        $b.Add("<div class='card'><h3>Poverty rate</h3><div class='stat' style='border:0;padding:0;box-shadow:none'><div class='v'>$(Pct $cs.poverty)</div></div><p class='note'>Residents below the federal poverty line. Arizona: $(Pct $stc.poverty). U.S.: $(Pct $usc.poverty).</p></div>")
+        $b.Add("</div>")
+        $b.Add("<p class='note'>Population $(N0 $cs.population). $(Pct $cs.renters) of households rent. Median home value reported by owners: $(Money $cs.homeValue). Source: $(Enc $census.source).</p>")
+    }
 
     # news
     $b.Add("<h2 id='news'>Local money news</h2><p class='note'>Recent local stories about taxes, rent, utility rates, prices and assistance programs.</p>")
@@ -287,10 +326,22 @@ foreach ($c in $cities) {
 
     # safety
     $b.Add("<h2 id='safety'>Safety</h2>")
+    $fb = $f.fbi
+    if ($fb) {
+        $win = "$(MonthName $fb.from) to $(MonthName $fb.to)"
+        $b.Add("<p class='note'>Crime rates per 100,000 residents, $win, as reported by $(Enc $fb.agency) to the FBI. Rates make cities of different sizes comparable.</p>")
+        $b.Add("<div class='stats'>")
+        $b.Add("<div class='stat'><div class='k'>Violent crime rate</div><div class='v'>$(N0 $fb.violentRate)</div><div class='s'>$(VsText $fb.violentRate $fbi.state.violentRate 'Arizona' -LowerIsBetter)</div></div>")
+        $b.Add("<div class='stat'><div class='k'>Property crime rate</div><div class='v'>$(N0 $fb.propertyRate)</div><div class='s'>$(VsText $fb.propertyRate $fbi.state.propertyRate 'Arizona' -LowerIsBetter)</div></div>")
+        $b.Add("<div class='stat'><div class='k'>Violent crimes</div><div class='v'>$(N0 $fb.violent)</div><div class='s'>$(Chg $f.violentChg) vs prior 12 months</div></div>")
+        $b.Add("<div class='stat'><div class='k'>Property crimes</div><div class='v'>$(N0 $fb.property)</div><div class='s'>$(Chg $f.propertyChg) vs prior 12 months</div></div>")
+        $b.Add("</div>")
+        $b.Add("<p class='note'>Per 100,000 residents: Arizona $(N0 $fbi.state.violentRate) violent and $(N0 $fbi.state.propertyRate) property; U.S. $(N0 $fbi.us.violentRate) violent and $(N0 $fbi.us.propertyRate) property. Violent crime is murder, rape, robbery and aggravated assault. Source: <a href='https://cde.ucr.cjis.gov/' target='_blank' rel='noopener'>FBI Crime Data Explorer</a>.</p>")
+    }
     $cr = $f.crime
     if ($cr) {
         $chgPct = $null; if ($cr.prevTotal -gt 0) { $chgPct = [math]::Round(($cr.total - $cr.prevTotal) / $cr.prevTotal * 100, 1) }
-        $b.Add("<p class='note'>Crimes reported to police from $(Enc $cr.from) to $(Enc $cr.to). Counts are not adjusted for population, so busy and populous ZIP codes show more.</p>")
+        $b.Add("<h3>Crime by ZIP code</h3><p class='note'>Crimes reported to police from $(Enc $cr.from) to $(Enc $cr.to). Counts are not adjusted for population, so busy and populous ZIP codes show more.</p>")
         $b.Add("<div class='stats'><div class='stat'><div class='k'>Reported crimes (12 mo)</div><div class='v'>$('{0:N0}' -f $cr.total)</div><div class='s'>$(Chg $chgPct) vs prior year</div></div><div class='stat'><div class='k'>Violent crimes (12 mo)</div><div class='v'>$('{0:N0}' -f $cr.violent)</div><div class='s'>Murder, rape, robbery, aggravated assault</div></div></div>")
         $rows = foreach ($z in @($cr.byZip)) {
             $zc = $null; if ($z.prev -gt 0) { $zc = [math]::Round(($z.total - $z.prev) / $z.prev * 100, 1) }
@@ -300,8 +351,12 @@ foreach ($c in $cities) {
         $cats = foreach ($k in @($cr.byCategory)) { "<tr><td>$(Enc ((Get-Culture).TextInfo.ToTitleCase($k.name.ToLower())))</td><td>$('{0:N0}' -f $k.count)</td></tr>" }
         $b.Add("<details class='group'><summary><span class='name'>By type of crime</span><span class='grow'></span></summary><div class='body'><table>$($cats -join '')</table></div></details>")
         $b.Add("<p class='note'>Source: <a href='$(Enc $cr.sourceUrl)' target='_blank' rel='noopener'>$(Enc $cr.source)</a>.</p>")
-    } else {
-        $b.Add("<div class='card'><p>An automatic crime feed for $(Enc $name) is coming soon. Meanwhile, the free <a href='https://communitycrimemap.com/' target='_blank' rel='noopener'>Community Crime Map</a> shows recent incidents reported by many Valley police departments.</p></div>")
+    }
+    if ($fb -and -not $cr) {
+        $b.Add("<p class='note'>For street-level detail, the free <a href='https://communitycrimemap.com/' target='_blank' rel='noopener'>Community Crime Map</a> shows recent incidents reported by many Valley police departments.</p>")
+    }
+    if (-not $fb -and -not $cr) {
+        $b.Add("<div class='card'><p>Crime rates for $(Enc $name) from FBI data are loading and will appear here within a few days. Meanwhile, the free <a href='https://communitycrimemap.com/' target='_blank' rel='noopener'>Community Crime Map</a> shows recent incidents reported by many Valley police departments.</p></div>")
     }
 
     # save
@@ -335,6 +390,16 @@ for ($i = 0; $i -lt $cities.Count; $i++) {
         $rows += "<tr><td>Home value, past year</td><td>$(Chg $fa.home.yoy)</td><td>$(Chg $fb.home.yoy)</td></tr>"
         $x = Better $fa.rent.value $fb.rent.value; $rows += "<tr><td>Typical rent</td><td$($x[0])>$(Money $fa.rent.value)/mo</td><td$($x[1])>$(Money $fb.rent.value)/mo</td></tr>"
         $rows += "<tr><td>Rent, past year</td><td>$(Chg $fa.rent.yoy)</td><td>$(Chg $fb.rent.yoy)</td></tr>"
+        if ($fa.census -or $fb.census) {
+            $x = BetterHigh $fa.census.income $fb.census.income; $rows += "<tr><td>Median household income</td><td$($x[0])>$(Money $fa.census.income)</td><td$($x[1])>$(Money $fb.census.income)</td></tr>"
+            $x = Better $fa.rentShare $fb.rentShare; $rows += "<tr><td>Typical rent as share of income</td><td$($x[0])>$(Pct $fa.rentShare)</td><td$($x[1])>$(Pct $fb.rentShare)</td></tr>"
+            $x = Better $fa.census.rentBurdened $fb.census.rentBurdened; $rows += "<tr><td>Renters paying 30%+ of income</td><td$($x[0])>$(Pct $fa.census.rentBurdened)</td><td$($x[1])>$(Pct $fb.census.rentBurdened)</td></tr>"
+            $x = Better $fa.census.poverty $fb.census.poverty; $rows += "<tr><td>Poverty rate</td><td$($x[0])>$(Pct $fa.census.poverty)</td><td$($x[1])>$(Pct $fb.census.poverty)</td></tr>"
+        }
+        if ($fa.fbi -or $fb.fbi) {
+            $x = Better $fa.fbi.violentRate $fb.fbi.violentRate; $rows += "<tr><td>Violent crime per 100k</td><td$($x[0])>$(N0 $fa.fbi.violentRate)</td><td$($x[1])>$(N0 $fb.fbi.violentRate)</td></tr>"
+            $x = Better $fa.fbi.propertyRate $fb.fbi.propertyRate; $rows += "<tr><td>Property crime per 100k</td><td$($x[0])>$(N0 $fa.fbi.propertyRate)</td><td$($x[1])>$(N0 $fb.fbi.propertyRate)</td></tr>"
+        }
         $x = BetterHigh $fa.grocery $fb.grocery; $rows += "<tr><td>Grocery stores</td><td$($x[0])>$($fa.grocery)</td><td$($x[1])>$($fb.grocery)</td></tr>"
         $x = BetterHigh $fa.budget $fb.budget; $rows += "<tr><td>Budget-priced grocery stores</td><td$($x[0])>$($fa.budget)</td><td$($x[1])>$($fb.budget)</td></tr>"
         $x = BetterHigh $fa.warehouse $fb.warehouse; $rows += "<tr><td>Warehouse clubs</td><td$($x[0])>$($fa.warehouse)</td><td$($x[1])>$($fb.warehouse)</td></tr>"
@@ -406,7 +471,9 @@ $body = @"
 <div class='card'><h3>Home values and rent</h3><p class='note'><a href='https://www.zillow.com/research/data/' target='_blank' rel='noopener'>Zillow Research</a> Home Value Index (middle tier) and Observed Rent Index. Updated $(& $fmtU $housing.updated).</p></div>
 <div class='card'><h3>Stores, gas, pharmacies and mechanics</h3><p class='note'><a href='https://www.openstreetmap.org/' target='_blank' rel='noopener'>OpenStreetMap</a> contributors (ODbL). Updated $(& $fmtU $places.updated). Missing a business? Anyone can add it on OpenStreetMap and it will appear here after the next update.</p></div>
 <div class='card'><h3>Store price tiers</h3><p class='note'>Our general guide to how each chain usually prices groceries compared with others. Real prices vary by item and week. Always check the weekly ad.</p></div>
-<div class='card'><h3>Crime</h3><p class='note'><a href='https://www.phoenixopendata.com/dataset/crime-data' target='_blank' rel='noopener'>City of Phoenix Open Data</a>. Other cities will be added as feeds become available. Updated $(& $fmtU $crime.updated).</p></div>
+<div class='card'><h3>Crime rates</h3><p class='note'><a href='https://cde.ucr.cjis.gov/' target='_blank' rel='noopener'>FBI Crime Data Explorer</a>, from what each city's police department reports. The latest three months are left out because departments are still reporting them. Updated $(& $fmtU $fbi.updated).</p></div>
+<div class='card'><h3>Crime by ZIP code (Phoenix)</h3><p class='note'><a href='https://www.phoenixopendata.com/dataset/crime-data' target='_blank' rel='noopener'>City of Phoenix Open Data</a>. Updated $(& $fmtU $crime.updated).</p></div>
+<div class='card'><h3>Income, poverty and rent burden</h3><p class='note'><a href='https://www.census.gov/programs-surveys/acs' target='_blank' rel='noopener'>U.S. Census Bureau American Community Survey</a>, $(Enc $census.year) 1-year estimates. Checked daily and updated when the Census releases a new year (usually September).</p></div>
 <div class='card'><h3>News</h3><p class='note'>Headlines link to the original publishers through Google News search. Updated $(& $fmtU $news.updated).</p></div>
 <div class='card'><h3>Reviews</h3><p class='note'>We don't copy reviews. The <em>See what locals say</em> buttons open Google, Reddit and local news searches so you can read what people say at the source.</p></div>
 "@

@@ -1,0 +1,148 @@
+{
+    "updated":  "2026-12-10T01:18:47Z",
+    "year":  2025,
+    "source":  "U.S. Census Bureau, American Community Survey 2025 1-year estimates",
+    "state":  {
+                  "population":  7623818,
+                  "income":  82940,
+                  "perCapita":  44729,
+                  "poverty":  11.8,
+                  "rent":  1698,
+                  "homeValue":  427600,
+                  "rentBurdened":  54.4,
+                  "renters":  33.3
+              },
+    "us":  {
+               "population":  341784859,
+               "income":  84780,
+               "perCapita":  47171,
+               "poverty":  11.8,
+               "rent":  1557,
+               "homeValue":  371100,
+               "rentBurdened":  51.8,
+               "renters":  34.7
+           },
+    "cities":  {
+                   "phoenix":  {
+                                   "population":  1665442,
+                                   "income":  84959,
+                                   "perCapita":  45099,
+                                   "poverty":  12.2,
+                                   "rent":  1733,
+                                   "homeValue":  438200,
+                                   "rentBurdened":  54.3,
+                                   "renters":  43.8,
+                                   "incomePrev":  85246
+                               },
+                   "mesa":  {
+                                "population":  513635,
+                                "income":  86111,
+                                "perCapita":  42931,
+                                "poverty":  11.3,
+                                "rent":  1737,
+                                "homeValue":  440500,
+                                "rentBurdened":  56.4,
+                                "renters":  35.7,
+                                "incomePrev":  85580
+                            },
+                   "chandler":  {
+                                    "population":  278772,
+                                    "income":  116982,
+                                    "perCapita":  58681,
+                                    "poverty":  7,
+                                    "rent":  1991,
+                                    "homeValue":  554500,
+                                    "rentBurdened":  50.9,
+                                    "renters":  34.4,
+                                    "incomePrev":  110284
+                                },
+                   "gilbert":  {
+                                   "population":  287283,
+                                   "income":  126635,
+                                   "perCapita":  59154,
+                                   "poverty":  5.6,
+                                   "rent":  2246,
+                                   "homeValue":  629700,
+                                   "rentBurdened":  55.2,
+                                   "renters":  31.2,
+                                   "incomePrev":  124968
+                               },
+                   "scottsdale":  {
+                                      "population":  242993,
+                                      "income":  103930,
+                                      "perCapita":  87550,
+                                      "poverty":  5.7,
+                                      "rent":  2067,
+                                      "homeValue":  914800,
+                                      "rentBurdened":  57.1,
+                                      "renters":  33.9,
+                                      "incomePrev":  104893
+                                  },
+                   "tempe":  {
+                                 "population":  190572,
+                                 "income":  79267,
+                                 "perCapita":  46284,
+                                 "poverty":  17.4,
+                                 "rent":  1861,
+                                 "homeValue":  518000,
+                                 "rentBurdened":  56.1,
+                                 "renters":  64.1,
+                                 "incomePrev":  78044
+                             },
+                   "glendale":  {
+                                    "population":  260591,
+                                    "income":  76407,
+                                    "perCapita":  38922,
+                                    "poverty":  11.1,
+                                    "rent":  1684,
+                                    "homeValue":  422300,
+                                    "rentBurdened":  61.8,
+                                    "renters":  39.5,
+                                    "incomePrev":  75711
+                                },
+                   "peoria":  {
+                                  "population":  200904,
+                                  "income":  105146,
+                                  "perCapita":  46710,
+                                  "poverty":  8.9,
+                                  "rent":  2048,
+                                  "homeValue":  499000,
+                                  "rentBurdened":  50,
+                                  "renters":  28.2,
+                                  "incomePrev":  97333
+                              },
+                   "surprise":  {
+                                    "population":  175311,
+                                    "income":  101630,
+                                    "perCapita":  47010,
+                                    "poverty":  7.5,
+                                    "rent":  2132,
+                                    "homeValue":  444700,
+                                    "rentBurdened":  62.9,
+                                    "renters":  23.7,
+                                    "incomePrev":  100824
+                                },
+                   "goodyear":  {
+                                    "population":  125353,
+                                    "income":  112063,
+                                    "perCapita":  41614,
+                                    "poverty":  5.7,
+                                    "rent":  2165,
+                                    "homeValue":  494600,
+                                    "rentBurdened":  67.1,
+                                    "renters":  20.9,
+                                    "incomePrev":  97186
+                                },
+                   "avondale":  {
+                                    "population":  100972,
+                                    "income":  85301,
+                                    "perCapita":  33312,
+                                    "poverty":  7.2,
+                                    "rent":  1860,
+                                    "homeValue":  425300,
+                                    "rentBurdened":  64.2,
+                                    "renters":  32.6,
+                                    "incomePrev":  88152
+                                }
+               }
+}

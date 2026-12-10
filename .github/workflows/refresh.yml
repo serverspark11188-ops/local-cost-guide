@@ -27,6 +27,8 @@ jobs:
       - name: Fetch fresh data
         if: github.event_name != 'push'
         shell: pwsh
+        env:
+          FBI_API_KEY: ${{ secrets.FBI_API_KEY }}
         run: ./scripts/fetch-data.ps1
 
       - name: Build site

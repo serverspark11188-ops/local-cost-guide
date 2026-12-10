@@ -174,6 +174,155 @@ if ($Skip -notcontains 'crime') {
     Save-Json $out 'crime.json'
 }
 
+# ---------------------------------------------------------------- FBI crime (every city)
+# FBI Crime Data Explorer. Uses $env:FBI_API_KEY (free from api.data.gov) or the shared DEMO_KEY.
+# The newest ~3 months are still being reported, so the 12-month window ends 3 months back.
+# Refreshed weekly; on any failure the previous numbers are kept.
+function Get-FbiSeries([string]$ori, [string]$offense, [string]$from, [string]$to) {
+    $key = if ($env:FBI_API_KEY) { $env:FBI_API_KEY } else { 'DEMO_KEY' }
+    $u = "https://api.usa.gov/crime/fbi/cde/summarized/agency/$ori/$offense`?from=$from&to=$to&API_KEY=$key"
+    for ($i = 0; $i -lt 3; $i++) {
+        try { return Invoke-RestMethod -Uri $u -UserAgent $UA -TimeoutSec 60 }
+        catch {
+            Write-Host "    FBI $ori $offense attempt $($i+1): $($_.Exception.Message)"
+            if ($_.Exception.Message -match '429') { $script:fbiLimited = $true; return $null }
+            Start-Sleep -Seconds (5 * ($i + 1))
+        }
+    }
+    return $null
+}
+function Sum-Months($series, [string[]]$months) {
+    if (-not $series) { return $null }
+    $s = 0.0; $n = 0
+    foreach ($m in $months) { $v = $series.$m; if ($null -ne $v) { $s += [double]$v; $n++ } }
+    if ($n -lt $months.Count) { return $null }
+    return $s
+}
+
+if ($Skip -notcontains 'fbi') {
+    Write-Host 'FBI crime...'
+    $prev = Read-Json 'crime-fbi.json'
+    # The shared DEMO_KEY allows only a few dozen calls a day, so without a key at most
+    # $perRun cities (2 calls each) are refreshed per run: missing first, then oldest.
+    $perRun = if ($env:FBI_API_KEY) { 100 } else { 4 }
+    $endM  = (Get-Date -Day 1).Date.AddMonths(-3)
+    $cur   = @(0..11 | ForEach-Object { $endM.AddMonths(-$_).ToString('MM-yyyy') })
+    $prior = @(0..11 | ForEach-Object { $endM.AddMonths(-12 - $_).ToString('MM-yyyy') })
+    $from  = $endM.AddMonths(-23).ToString('MM-yyyy'); $to = $endM.ToString('MM-yyyy')
+    $out = [ordered]@{ updated = $now; from = $endM.AddMonths(-11).ToString('yyyy-MM'); to = $endM.ToString('yyyy-MM'); state = $null; us = $null; cities = [ordered]@{} }
+    $age = @{}
+    foreach ($c in $cities) {
+        $o = if ($prev -and $prev.cities) { $prev.cities.($c.slug) } else { $null }
+        $age[$c.slug] = if ($o -and $o.fetched) { ((Get-Date) - [datetime]$o.fetched).TotalDays } else { 9999 }
+    }
+    $due = @($cities | Where-Object { $_.fbiOri -and $age[$_.slug] -ge 7 -and (-not $OnlyCities.Count -or $OnlyCities -contains $_.slug) } |
+             Sort-Object { -$age[$_.slug] } | Select-Object -First $perRun | ForEach-Object { $_.slug })
+    $script:fbiLimited = $false
+    Write-Host "  due this run: $($due -join ', ')"
+    if ($true) {
+        foreach ($c in $cities) {
+            $old = if ($prev -and $prev.cities) { $prev.cities.($c.slug) } else { $null }
+            if ($due -notcontains $c.slug -or $script:fbiLimited) { if ($old) { $out.cities[$c.slug] = $old }; continue }
+            $rec = [ordered]@{ agency = $null; population = $null; from = $out.from; to = $out.to; fetched = $now }
+            $ok = $true
+            foreach ($off in 'violent-crime', 'property-crime') {
+                $r = Get-FbiSeries $c.fbiOri $off $from $to
+                Start-Sleep -Seconds 2
+                if (-not $r) { $ok = $false; break }
+                $agName = ($r.offenses.actuals.PSObject.Properties.Name | Where-Object { $_ -like '* Offenses' } | Select-Object -First 1)
+                if (-not $agName) { $ok = $false; break }
+                $agency = $agName -replace ' Offenses$', ''
+                $rec.agency = $agency
+                $pop = $r.populations.population.$agency
+                if ($pop) { $rec.population = [int]($pop.($cur[0])) }
+                $k = if ($off -eq 'violent-crime') { 'violent' } else { 'property' }
+                $count = Sum-Months $r.offenses.actuals.$agName $cur
+                $pcount = Sum-Months $r.offenses.actuals.$agName $prior
+                if ($null -eq $count) { $ok = $false; break }
+                $rec[$k] = [int]$count
+                $rec["${k}Prev"] = if ($null -ne $pcount) { [int]$pcount } else { $null }
+                $rec["${k}Rate"] = [math]::Round((Sum-Months $r.offenses.rates.$agName $cur), 1)
+                $sr = Sum-Months $r.offenses.rates.'Arizona Offenses' $cur
+                $ur = Sum-Months $r.offenses.rates.'United States Offenses' $cur
+                if ($null -ne $sr) { if (-not $out.state) { $out.state = [ordered]@{} }; $out.state["${k}Rate"] = [math]::Round($sr, 1) }
+                if ($null -ne $ur) { if (-not $out.us) { $out.us = [ordered]@{} }; $out.us["${k}Rate"] = [math]::Round($ur, 1) }
+            }
+            if ($ok) { $out.cities[$c.slug] = $rec; Write-Host "  $($c.name): violent $($rec.violent), property $($rec.property)" }
+            elseif ($old) { $out.cities[$c.slug] = $old; Write-Host "  $($c.name): kept previous" }
+        }
+        if (-not $out.state -and $prev) { $out.state = $prev.state; $out.us = $prev.us; $out.from = $prev.from; $out.to = $prev.to }
+        if ($out.cities.Count -gt 0) { Save-Json $out 'crime-fbi.json' }
+    }
+}
+
+# ---------------------------------------------------------------- Census (ACS 1-year, no key needed)
+# Table-based summary files from www2.census.gov. Checked each run, downloaded only when a newer year appears.
+$acsTables = @('b01003', 'b19013', 'b19301', 'b17001', 'b25064', 'b25077', 'b25070', 'b25003')
+function Get-AcsTable([int]$year, [string]$table) {
+    $u = "https://www2.census.gov/programs-surveys/acs/summary_file/$year/table-based-SF/data/1YRData/acsdt1y$year-$table.dat"
+    $dest = Join-Path $cacheDir "acs-$year-$table.dat"
+    if (-not (Test-Path $dest)) { Get-RemoteFile $u $dest }
+    $rows = @{}
+    $lines = [IO.File]::ReadAllLines($dest)
+    $hdr = $lines[0].Split('|')
+    foreach ($ln in $lines) {
+        if ($ln -notmatch '^(1600000US|0400000US|0100000US)') { continue }
+        $f = $ln.Split('|'); $o = @{}
+        for ($i = 1; $i -lt $hdr.Count; $i++) { $o[$hdr[$i]] = $f[$i] }
+        $rows[$f[0]] = $o
+    }
+    return $rows
+}
+function Test-AcsYear([int]$year) {
+    try { Invoke-WebRequest -UseBasicParsing -Method Head -UserAgent $UA -TimeoutSec 60 -Uri "https://www2.census.gov/programs-surveys/acs/summary_file/$year/table-based-SF/data/1YRData/acsdt1y$year-b19013.dat" | Out-Null; return $true }
+    catch { return $false }
+}
+function Num($v) { $d = 0.0; if ([double]::TryParse([string]$v, [ref]$d) -and $d -ge 0) { return $d }; return $null }
+function Get-AcsProfile($t, [string]$geo) {
+    $g = { param($tbl, $col) if ($t[$tbl] -and $t[$tbl][$geo]) { Num $t[$tbl][$geo][$col] } else { $null } }
+    $pov = & $g 'b17001' 'B17001_E001'; $povN = & $g 'b17001' 'B17001_E002'
+    $rb = & $g 'b25070' 'B25070_E001'; $rbNa = & $g 'b25070' 'B25070_E011'
+    $rbHi = 0.0; foreach ($c in 'B25070_E007', 'B25070_E008', 'B25070_E009', 'B25070_E010') { $rbHi += [double](& $g 'b25070' $c) }
+    $occ = & $g 'b25003' 'B25003_E001'; $rent = & $g 'b25003' 'B25003_E003'
+    return [ordered]@{
+        population   = & $g 'b01003' 'B01003_E001'
+        income       = & $g 'b19013' 'B19013_E001'
+        perCapita    = & $g 'b19301' 'B19301_E001'
+        poverty      = if ($pov) { [math]::Round(100 * $povN / $pov, 1) } else { $null }
+        rent         = & $g 'b25064' 'B25064_E001'
+        homeValue    = & $g 'b25077' 'B25077_E001'
+        rentBurdened = if ($rb -and ($rb - $rbNa) -gt 0) { [math]::Round(100 * $rbHi / ($rb - $rbNa), 1) } else { $null }
+        renters      = if ($occ) { [math]::Round(100 * $rent / $occ, 1) } else { $null }
+    }
+}
+
+if ($Skip -notcontains 'census') {
+    Write-Host 'Census...'
+    $prev = Read-Json 'census.json'
+    $year = $null
+    foreach ($y in ((Get-Date).Year - 1), ((Get-Date).Year - 2), ((Get-Date).Year - 3)) { if (Test-AcsYear $y) { $year = $y; break } }
+    if (-not $year) { Write-Host '  Census files not reachable, keeping previous' }
+    elseif ($prev -and $prev.year -eq $year) { Write-Host "  ACS $year already loaded" }
+    else {
+        try {
+            $t = @{}; foreach ($tb in $acsTables) { $t[$tb] = Get-AcsTable $year $tb }
+            $tPrev = @{ b19013 = (Get-AcsTable ($year - 1) 'b19013') }
+            $sf = $config.region.stateFips
+            $out = [ordered]@{ updated = $now; year = $year; source = "U.S. Census Bureau, American Community Survey $year 1-year estimates"
+                state = (Get-AcsProfile $t "0400000US$sf"); us = (Get-AcsProfile $t '0100000US'); cities = [ordered]@{} }
+            foreach ($c in $cities) {
+                if (-not $c.fips) { continue }
+                $geo = "1600000US$sf$($c.fips)"
+                $p = Get-AcsProfile $t $geo
+                $p['incomePrev'] = if ($tPrev.b19013[$geo]) { Num $tPrev.b19013[$geo]['B19013_E001'] } else { $null }
+                $out.cities[$c.slug] = $p
+                Write-Host "  $($c.name): income $($p.income), pop $($p.population)"
+            }
+            Save-Json $out 'census.json'
+        } catch { Write-Host "  Census failed: $($_.Exception.Message); keeping previous" }
+    }
+}
+
 # ---------------------------------------------------------------- places
 function Invoke-Overpass([string]$query) {
     $endpoints = @('https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter')

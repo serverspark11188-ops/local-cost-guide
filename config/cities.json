@@ -3,19 +3,20 @@
     "name": "Phoenix Metro",
     "state": "Arizona",
     "stateAbbr": "AZ",
+    "stateFips": "04",
     "zillowMetro": "Phoenix-Mesa"
   },
   "cities": [
-    { "name": "Phoenix",    "slug": "phoenix",    "lat": 33.4484, "lon": -112.0740, "crime": "phoenix" },
-    { "name": "Mesa",       "slug": "mesa",       "lat": 33.4152, "lon": -111.8315 },
-    { "name": "Chandler",   "slug": "chandler",   "lat": 33.3062, "lon": -111.8413 },
-    { "name": "Gilbert",    "slug": "gilbert",    "lat": 33.3528, "lon": -111.7890 },
-    { "name": "Scottsdale", "slug": "scottsdale", "lat": 33.4942, "lon": -111.9261 },
-    { "name": "Tempe",      "slug": "tempe",      "lat": 33.4255, "lon": -111.9400 },
-    { "name": "Glendale",   "slug": "glendale",   "lat": 33.5387, "lon": -112.1860 },
-    { "name": "Peoria",     "slug": "peoria",     "lat": 33.5806, "lon": -112.2374 },
-    { "name": "Surprise",   "slug": "surprise",   "lat": 33.6292, "lon": -112.3680 },
-    { "name": "Goodyear",   "slug": "goodyear",   "lat": 33.4353, "lon": -112.3577 },
-    { "name": "Avondale",   "slug": "avondale",   "lat": 33.4356, "lon": -112.3496 }
+    { "name": "Phoenix",    "slug": "phoenix",    "lat": 33.4484, "lon": -112.0740, "crime": "phoenix", "fips": "55000", "fbiOri": "AZ0072300" },
+    { "name": "Mesa",       "slug": "mesa",       "lat": 33.4152, "lon": -111.8315, "fips": "46000", "fbiOri": "AZ0071700" },
+    { "name": "Chandler",   "slug": "chandler",   "lat": 33.3062, "lon": -111.8413, "fips": "12000", "fbiOri": "AZ0070500" },
+    { "name": "Gilbert",    "slug": "gilbert",    "lat": 33.3528, "lon": -111.7890, "fips": "27400", "fbiOri": "AZ0071100" },
+    { "name": "Scottsdale", "slug": "scottsdale", "lat": 33.4942, "lon": -111.9261, "fips": "65000", "fbiOri": "AZ0072500" },
+    { "name": "Tempe",      "slug": "tempe",      "lat": 33.4255, "lon": -111.9400, "fips": "73000", "fbiOri": "AZ0072900" },
+    { "name": "Glendale",   "slug": "glendale",   "lat": 33.5387, "lon": -112.1860, "fips": "27820", "fbiOri": "AZ0071300" },
+    { "name": "Peoria",     "slug": "peoria",     "lat": 33.5806, "lon": -112.2374, "fips": "54050", "fbiOri": "AZ0072100" },
+    { "name": "Surprise",   "slug": "surprise",   "lat": 33.6292, "lon": -112.3680, "fips": "71510", "fbiOri": "AZ0072700" },
+    { "name": "Goodyear",   "slug": "goodyear",   "lat": 33.4353, "lon": -112.3577, "fips": "28380", "fbiOri": "AZ0071500" },
+    { "name": "Avondale",   "slug": "avondale",   "lat": 33.4356, "lon": -112.3496, "fips": "04720", "fbiOri": "AZ0070100" }
   ]
 }
