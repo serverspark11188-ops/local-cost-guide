@@ -1,0 +1,44 @@
+{
+  "tiers": {
+    "budget":    { "label": "Budget",            "order": 1, "note": "Usually the lowest everyday prices" },
+    "warehouse": { "label": "Warehouse club",    "order": 2, "note": "Low prices in bulk; membership required" },
+    "mid":       { "label": "Mid-range",         "order": 3, "note": "Average prices; big weekly sales and loyalty deals" },
+    "premium":   { "label": "Premium",           "order": 4, "note": "Higher prices; specialty, organic and natural foods" },
+    "unknown":   { "label": "Independent / other", "order": 5, "note": "Prices vary; check before you shop" }
+  },
+  "grocery": [
+    { "match": "aldi",                     "name": "ALDI",               "tier": "budget",    "ad": "https://www.aldi.us/weekly-specials/our-weekly-ads/" },
+    { "match": "winco",                    "name": "WinCo Foods",        "tier": "budget",    "ad": "https://www.wincofoods.com/" },
+    { "match": "food city",                "name": "Food City",          "tier": "budget",    "ad": "https://www.myfoodcity.com/" },
+    { "match": "grocery outlet",           "name": "Grocery Outlet",     "tier": "budget",    "ad": "https://www.groceryoutlet.com/" },
+    { "match": "smart ?& ?final",          "name": "Smart & Final",      "tier": "budget",    "ad": "https://www.smartandfinal.com/" },
+    { "match": "walmart",                  "name": "Walmart",            "tier": "budget",    "ad": "https://www.walmart.com/shop/deals" },
+    { "match": "el super",                 "name": "El Super",           "tier": "budget",    "ad": "https://www.elsuper.com/" },
+    { "match": "cardenas",                 "name": "Cardenas Markets",   "tier": "budget",    "ad": "https://www.cardenasmarkets.com/" },
+    { "match": "ranch market|los altos",   "name": "Los Altos Ranch Market", "tier": "budget", "ad": "https://www.ranchomarkets.com/" },
+    { "match": "costco",                   "name": "Costco",             "tier": "warehouse", "ad": "https://www.costco.com/" },
+    { "match": "sam'?s club",              "name": "Sam's Club",         "tier": "warehouse", "ad": "https://www.samsclub.com/" },
+    { "match": "fry'?s",                   "name": "Fry's Food and Drug","tier": "mid",       "ad": "https://www.frysfood.com/weeklyad" },
+    { "match": "safeway",                  "name": "Safeway",            "tier": "mid",       "ad": "https://www.safeway.com/weeklyad" },
+    { "match": "albertsons",               "name": "Albertsons",         "tier": "mid",       "ad": "https://www.albertsons.com/weeklyad" },
+    { "match": "bashas",                   "name": "Bashas'",            "tier": "mid",       "ad": "https://www.bashas.com/" },
+    { "match": "target",                   "name": "Target",             "tier": "mid",       "ad": "https://www.target.com/weeklyad" },
+    { "match": "trader joe",               "name": "Trader Joe's",       "tier": "mid",       "ad": "https://www.traderjoes.com/" },
+    { "match": "sprouts",                  "name": "Sprouts Farmers Market", "tier": "premium", "ad": "https://www.sprouts.com/weekly-ad/" },
+    { "match": "whole foods",              "name": "Whole Foods Market", "tier": "premium",   "ad": "https://www.wholefoodsmarket.com/sales-flyer" },
+    { "match": "natural grocers",          "name": "Natural Grocers",    "tier": "premium",   "ad": "https://www.naturalgrocers.com/" },
+    { "match": "amazon fresh",             "name": "Amazon Fresh",       "tier": "mid",       "ad": "https://www.amazon.com/fresh" }
+  ],
+  "gas": [
+    { "match": "costco",       "name": "Costco Gas",     "note": "Usually among the cheapest (membership required)" },
+    { "match": "sam'?s club",  "name": "Sam's Club Fuel","note": "Usually among the cheapest (membership required)" },
+    { "match": "murphy",       "name": "Murphy USA",     "note": "Often cheaper than average" },
+    { "match": "fry'?s",       "name": "Fry's Fuel",     "note": "Save more with Fry's rewards points" },
+    { "match": "safeway",      "name": "Safeway Fuel",   "note": "Save more with Safeway rewards" }
+  ],
+  "pharmacy": [
+    { "match": "costco",       "name": "Costco Pharmacy", "note": "Often low cash prices; no membership needed for prescriptions" },
+    { "match": "walmart",      "name": "Walmart Pharmacy","note": "Low-cost generic prescription list" }
+  ],
+  "mechanicChains": "discount tire|gerber|caliber|crash champions|service king|maaco|big brand tire|firestone|midas|jiffy lube|pep boys|big o|les schwab|valvoline|christian brothers|meineke|aamco|goodyear|take 5|brakes plus|tire pros|ntb|walmart|costco|grease monkey|precision tune|monro|mavis|kia|toyota|honda|ford|chevrolet|nissan|hyundai|bmw|mercedes|lexus|subaru|mazda|volkswagen|audi|carmax|autonation|sanderson|earnhardt"
+}

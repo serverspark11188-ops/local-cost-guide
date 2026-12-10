@@ -1,0 +1,17 @@
+{
+  "name": "Local Cost Guide",
+  "shortName": "CostGuide",
+  "tagline": "What it really costs to live here, and how to pay less.",
+  "baseUrl": "https://serverspark11188-ops.github.io/local-cost-guide/",
+  "comingSoon": ["Maryland", "New Jersey", "Massachusetts", "Connecticut"],
+  "saveTips": [
+    { "title": "211 Arizona", "url": "https://211arizona.org/", "text": "One free call or search for help with rent, utilities, food and more anywhere in Arizona." },
+    { "title": "Food assistance (SNAP)", "url": "https://des.az.gov/", "text": "Arizona DES runs SNAP food benefits. Many working households qualify." },
+    { "title": "Utility bill help (LIHEAP)", "url": "https://des.az.gov/", "text": "Arizona DES helps eligible households pay electric and gas bills, including summer cooling." },
+    { "title": "APS customers", "url": "https://www.aps.com/", "text": "Check APS for discount programs, payment arrangements and time-of-use plans that lower summer bills." },
+    { "title": "SRP customers", "url": "https://www.srpnet.com/", "text": "Check SRP for price plans, budget billing and bill assistance programs." },
+    { "title": "Cheaper phone and internet (Lifeline)", "url": "https://www.lifelinesupport.org/", "text": "A federal program that discounts phone or internet service for eligible households." },
+    { "title": "Prescriptions", "url": "", "text": "Ask for the cash price. Warehouse club pharmacies fill prescriptions without a membership, and big-box stores keep low-cost generic lists." },
+    { "title": "Groceries", "url": "", "text": "Shop the budget-tier stores for staples, then use the weekly ads at mid-range stores for loss-leader deals on meat and produce." }
+  ]
+}

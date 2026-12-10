@@ -1,0 +1,57 @@
+# Refreshes all data and republishes the site every day, for free, on GitHub.
+# Turn on: repo Settings > Pages > Source: "GitHub Actions".
+name: Refresh data and publish
+
+on:
+  schedule:
+    - cron: '17 12 * * *'   # every day at 5:17 AM Arizona time
+  workflow_dispatch:         # "Run workflow" button for a manual refresh
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch fresh data
+        if: github.event_name != 'push'
+        shell: pwsh
+        run: ./scripts/fetch-data.ps1
+
+      - name: Build site
+        shell: pwsh
+        run: ./scripts/build-site.ps1
+
+      - name: Save updated data
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "data-bot"
+          git config user.email "data-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Daily data refresh [skip ci]"
+          git push
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

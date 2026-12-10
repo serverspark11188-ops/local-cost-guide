@@ -1,0 +1,4 @@
+# built output (GitHub rebuilds it) and temporary downloads
+site/
+.cache/
+fetch.log
