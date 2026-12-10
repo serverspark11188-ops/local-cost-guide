@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T11:41:44Z",
+  "updated": "2026-12-10T14:13:59Z",
   "cities": {
     "phoenix": [
       {
@@ -20690,7 +20690,7 @@
         "zip": "85202",
         "phone": null,
         "web": "https://local.pharmacy.safeway.com/safeway/az/mesa/1225-w-guadalupe.html",
-        "hours": "Mo-Fr 08:00-20:00; Sa 09:00-18:00; Su 10:00-18:00"
+        "hours": "Mo-Fr 08:00-20:00; Sa 9:00-18:00; Su 10:00-18:00"
       },
       {
         "id": "n4983359021",
@@ -20700,8 +20700,8 @@
         "tier": "unknown",
         "ad": null,
         "note": null,
-        "lat": 33.38893,
-        "lon": -111.86518,
+        "lat": 33.38903,
+        "lon": -111.86516,
         "addr": "1350 South Longmore",
         "zip": "85202",
         "phone": null,
@@ -21022,8 +21022,8 @@
         "note": null,
         "lat": 33.43532,
         "lon": -111.82223,
-        "addr": "1107 North Mesa Drive",
-        "zip": "85201",
+        "addr": "",
+        "zip": null,
         "phone": null,
         "web": null,
         "hours": null
@@ -21957,22 +21957,6 @@
         "hours": null
       },
       {
-        "id": "n7799637292",
-        "type": "pharmacy",
-        "name": "Safeway",
-        "chain": "Safeway",
-        "tier": null,
-        "ad": null,
-        "note": null,
-        "lat": 33.33736,
-        "lon": -111.60307,
-        "addr": "",
-        "zip": null,
-        "phone": null,
-        "web": "https://local.pharmacy.safeway.com/safeway/az/mesa/4316-s-signal-butte-rd.html",
-        "hours": null
-      },
-      {
         "id": "n7811775136",
         "type": "mechanic",
         "name": "ShowTime Auto Glass",
@@ -22622,10 +22606,10 @@
         "note": null,
         "lat": 33.41668,
         "lon": -111.6751,
-        "addr": "7246 East Main Street",
-        "zip": "85207",
-        "phone": "+1-480-641-0469",
-        "web": "https://www.facebook.com/p/Carniceria-Del-Rancho-100054342054763/",
+        "addr": "",
+        "zip": null,
+        "phone": null,
+        "web": null,
         "hours": null
       },
       {
@@ -22976,9 +22960,9 @@
         "lon": -111.84734,
         "addr": "746 West University Drive",
         "zip": "85201",
-        "phone": "+1 480-668-6350",
-        "web": "https://www.walgreens.com/locator/walgreens-746+w+university+dr-mesa-az-85201/id=5039",
-        "hours": "Mo-Sa 08:00-21:00; Su 09:00-21:00"
+        "phone": null,
+        "web": null,
+        "hours": null
       },
       {
         "id": "n10054904795",
@@ -23296,9 +23280,9 @@
         "lon": -111.68303,
         "addr": "1935 North Power Road",
         "zip": "85205",
-        "phone": "+1 480-985-3658",
-        "web": "https://www.walgreens.com/locator/walgreens-1935+n+power+rd-mesa-az-85205/id=3215",
-        "hours": "Mo-Su 07:00-22:00"
+        "phone": null,
+        "web": null,
+        "hours": null
       },
       {
         "id": "n10684089305",
@@ -23326,10 +23310,10 @@
         "note": null,
         "lat": 33.41291,
         "lon": -111.8762,
-        "addr": "66 South Dobson Road",
-        "zip": "85202",
-        "phone": "+1-480-363-9009",
-        "web": "https://www.facebook.com/MekongSupermarket/",
+        "addr": "",
+        "zip": null,
+        "phone": null,
+        "web": null,
         "hours": "Mo-Su 09:00-21:00"
       },
       {
@@ -23383,7 +23367,7 @@
       {
         "id": "n11203723327",
         "type": "grocery",
-        "name": "Mi Pueblo Market",
+        "name": "Cardenas",
         "chain": "Cardenas Markets",
         "tier": "budget",
         "ad": "https://www.cardenasmarkets.com/",
@@ -23391,7 +23375,7 @@
         "lat": 33.4077,
         "lon": -111.81489,
         "addr": "751 East Broadway Road",
-        "zip": "85204",
+        "zip": null,
         "phone": null,
         "web": null,
         "hours": null
@@ -23804,8 +23788,8 @@
         "tier": "unknown",
         "ad": null,
         "note": null,
-        "lat": 33.47152,
-        "lon": -111.73696,
+        "lat": 33.47168,
+        "lon": -111.73697,
         "addr": "",
         "zip": null,
         "phone": null,
@@ -24046,10 +24030,10 @@
         "note": null,
         "lat": 33.40712,
         "lon": -111.87264,
-        "addr": "1911 West Broadway Road",
-        "zip": "85202",
+        "addr": "",
+        "zip": null,
         "phone": null,
-        "web": "https://www.facebook.com/p/Carniceria-Murrietas-100063953886911/",
+        "web": null,
         "hours": null
       },
       {
@@ -24533,54 +24517,6 @@
         "hours": null
       },
       {
-        "id": "n14136013119",
-        "type": "mechanic",
-        "name": "Half Price Auto Repair & Performance",
-        "chain": null,
-        "tier": null,
-        "ad": null,
-        "note": null,
-        "lat": 33.39166,
-        "lon": -111.8635,
-        "addr": "",
-        "zip": null,
-        "phone": null,
-        "web": null,
-        "hours": null
-      },
-      {
-        "id": "n14136013120",
-        "type": "mechanic",
-        "name": "Dearly English",
-        "chain": null,
-        "tier": null,
-        "ad": null,
-        "note": null,
-        "lat": 33.392,
-        "lon": -111.86333,
-        "addr": "",
-        "zip": null,
-        "phone": null,
-        "web": null,
-        "hours": null
-      },
-      {
-        "id": "n14432104767",
-        "type": "gas",
-        "name": "76",
-        "chain": "76",
-        "tier": null,
-        "ad": null,
-        "note": null,
-        "lat": 33.43752,
-        "lon": -111.68389,
-        "addr": "6806 E Brown Rd",
-        "zip": "85207",
-        "phone": "+1-480-689-0700",
-        "web": "https://www.phillips66fuels.com/stations/az/mesa/76-fuel-bros-001rm00000zueepiaj/",
-        "hours": null
-      },
-      {
         "id": "w35433972",
         "type": "grocery",
         "name": "Original ChopShop",
@@ -24620,8 +24556,8 @@
         "tier": "budget",
         "ad": "https://www.walmart.com/shop/deals",
         "note": null,
-        "lat": 33.43193,
-        "lon": -111.86536,
+        "lat": 33.43199,
+        "lon": -111.86535,
         "addr": "857 North Dobson Road",
         "zip": "85201",
         "phone": "+1 480-962-0038",
@@ -24784,7 +24720,7 @@
         "lon": -111.78793,
         "addr": "363 South Gilbert Road",
         "zip": "85204",
-        "phone": "+1 480-649-3797",
+        "phone": null,
         "web": null,
         "hours": null
       },
@@ -25015,8 +24951,8 @@
       {
         "id": "w173911952",
         "type": "gas",
-        "name": "Sinclair",
-        "chain": "Sinclair",
+        "name": "Shell",
+        "chain": "Shell",
         "tier": null,
         "ad": null,
         "note": null,
@@ -25152,9 +25088,9 @@
         "lon": -111.63961,
         "addr": "7361 South 89th Place",
         "zip": "85212",
-        "phone": "+1 480-882-2949",
-        "web": "https://classiccollision.com/locations/classic-collision-mesa-gateway/",
-        "hours": "Mo-Fr 08:00-17:30"
+        "phone": null,
+        "web": null,
+        "hours": null
       },
       {
         "id": "w222726555",
@@ -25712,9 +25648,25 @@
         "lon": -111.68475,
         "addr": "1202 North Power Road",
         "zip": "85205",
-        "phone": "+1 480-985-2596",
+        "phone": null,
         "web": "https://www.circlek.com/store-locator/US/mesa/1202-n-power-rd/2703381",
-        "hours": "24/7"
+        "hours": null
+      },
+      {
+        "id": "w344165866",
+        "type": "gas",
+        "name": "Shell",
+        "chain": "Shell",
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.43752,
+        "lon": -111.68389,
+        "addr": "6806 East Brown Road",
+        "zip": "85207",
+        "phone": null,
+        "web": null,
+        "hours": null
       },
       {
         "id": "w374750483",
@@ -26013,7 +25965,7 @@
         "ad": null,
         "note": null,
         "lat": 33.37916,
-        "lon": -111.85937,
+        "lon": -111.85934,
         "addr": "1150 West Baseline Road",
         "zip": "85210",
         "phone": null,
@@ -26128,6 +26080,22 @@
         "lon": -111.85868,
         "addr": "2641 South Alma School Road",
         "zip": "85210",
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "w443127856",
+        "type": "mechanic",
+        "name": "Rush Truck Centers - Phoenix East",
+        "chain": null,
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.38177,
+        "lon": -111.82162,
+        "addr": "440 East Juanita Avenue",
+        "zip": "85204",
         "phone": null,
         "web": null,
         "hours": null
@@ -26381,7 +26349,7 @@
         "ad": "https://www.walmart.com/shop/deals",
         "note": null,
         "lat": 33.39146,
-        "lon": -111.69921,
+        "lon": -111.69912,
         "addr": "6131 East Southern Avenue",
         "zip": "85206",
         "phone": "+1 480-830-3919",
@@ -26560,9 +26528,9 @@
         "lon": -111.68669,
         "addr": "4011 South Power Road",
         "zip": "85212",
-        "phone": "+1-480-497-0706",
-        "web": "https://powerrdfarmersmarket.com/",
-        "hours": "Mo-Sa 09:00-17:00; Su 09:00-16:00"
+        "phone": null,
+        "web": null,
+        "hours": null
       },
       {
         "id": "w523906000",
@@ -26784,9 +26752,9 @@
         "lon": -111.68602,
         "addr": "6702 East McKellips Road",
         "zip": "85202",
-        "phone": "+1 480-447-0175",
-        "web": "https://www.bigotires.com/location/az/mesa/6702-e-mckellips-rd-85215/004197",
-        "hours": "Mo-Sa 07:00-18:00; Su 09:00-16:00"
+        "phone": null,
+        "web": null,
+        "hours": null
       },
       {
         "id": "w558953940",
@@ -30946,7 +30914,7 @@
         "zip": "85203",
         "phone": "+1 602-349-7267",
         "web": "https://www.qualityglassaz.com/",
-        "hours": "Mo-Fr 06:00-18:00, Sa 06:00-14:00"
+        "hours": "Monday - Friday 6am-6pm, Saturday 6am-2pm"
       },
       {
         "id": "w994042676",
@@ -31283,22 +31251,6 @@
         "phone": null,
         "web": "https://www.circlek.com/store-locator/US/mesa/7546-e-baseline-rd/2706661",
         "hours": null
-      },
-      {
-        "id": "w1136098477",
-        "type": "gas",
-        "name": "QuikTrip",
-        "chain": "QuikTrip",
-        "tier": null,
-        "ad": null,
-        "note": null,
-        "lat": 33.32083,
-        "lon": -111.63503,
-        "addr": "5215 South Ellsworth Road",
-        "zip": "85212",
-        "phone": null,
-        "web": null,
-        "hours": "24/7"
       },
       {
         "id": "w1239714319",
@@ -44554,7 +44506,7 @@
         "zip": "85282",
         "phone": "+1 480-966-0264",
         "web": "https://www.walmart.com/store/5768-tempe-az",
-        "hours": "24/7"
+        "hours": "Mo-Su 06:00-23:00"
       },
       {
         "id": "w223862396",
@@ -52591,7 +52543,7 @@
         "addr": "13723 North Litchfield Road",
         "zip": "85379",
         "phone": null,
-        "web": null,
+        "web": "https://usbranches.bmo.com/az/surprise/wx552087/",
         "hours": null
       },
       {
@@ -52623,7 +52575,7 @@
         "addr": "17088 West Bell Road",
         "zip": "85374",
         "phone": null,
-        "web": null,
+        "web": "https://usbranches.bmo.com/az/surprise/wa559889/",
         "hours": null
       },
       {
@@ -52656,22 +52608,6 @@
         "zip": "85374",
         "phone": null,
         "web": "https://local.pharmacy.safeway.com/safeway/az/surprise/17049-w-bell-rd.html",
-        "hours": null
-      },
-      {
-        "id": "n11047500475",
-        "type": "gas",
-        "name": "Safeway Fuel Station",
-        "chain": "Safeway",
-        "tier": null,
-        "ad": null,
-        "note": "Save more with Safeway rewards",
-        "lat": 33.5823,
-        "lon": -112.42757,
-        "addr": "17320 West Peoria Avenue",
-        "zip": "85388",
-        "phone": null,
-        "web": null,
         "hours": null
       },
       {
@@ -52768,7 +52704,7 @@
         "zip": "85388",
         "phone": null,
         "web": null,
-        "hours": null
+        "hours": "Mo-Fr 08:00-20:00; Sa 09:00-18:00; Su 10:00-17:00"
       },
       {
         "id": "n11375648411",
@@ -52890,8 +52826,8 @@
         "tier": "mid",
         "ad": "https://www.target.com/weeklyad",
         "note": null,
-        "lat": 33.6124,
-        "lon": -112.41301,
+        "lat": 33.61244,
+        "lon": -112.41306,
         "addr": "14101 North Prasada Parkway",
         "zip": "85388",
         "phone": null,
@@ -52924,23 +52860,7 @@
         "note": null,
         "lat": 33.6919,
         "lon": -112.41094,
-        "addr": "",
-        "zip": null,
-        "phone": null,
-        "web": null,
-        "hours": null
-      },
-      {
-        "id": "n13356982810",
-        "type": "grocery",
-        "name": "Aldi",
-        "chain": "ALDI",
-        "tier": "budget",
-        "ad": "https://www.aldi.us/weekly-specials/our-weekly-ads/",
-        "note": null,
-        "lat": 33.69585,
-        "lon": -112.40808,
-        "addr": "North 163rd Avenue",
+        "addr": "23350 North 163rd Avenue",
         "zip": "85387",
         "phone": null,
         "web": null,
@@ -53009,6 +52929,22 @@
         "phone": "+1-623-214-6933",
         "web": "https://www.gembaautomotive.com/surprise-location",
         "hours": "Mo-Sa 07:30-17:30"
+      },
+      {
+        "id": "n14357524740",
+        "type": "pharmacy",
+        "name": "CVS Pharmacy",
+        "chain": "CVS Pharmacy",
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.61264,
+        "lon": -112.41279,
+        "addr": "",
+        "zip": null,
+        "phone": null,
+        "web": null,
+        "hours": null
       },
       {
         "id": "w170539271",
@@ -53103,7 +53039,7 @@
         "addr": "13742 West Bell Road",
         "zip": "85374",
         "phone": "+1-623-544-2811",
-        "web": null,
+        "web": "https://www.discounttire.com/store/az/surprise/s/1504",
         "hours": "Mo-Fr 08:00-18:00; Sa 08:00-17:00"
       },
       {
@@ -53341,7 +53277,7 @@
         "lat": 33.6373,
         "lon": -112.4253,
         "addr": "17049 West Bell Road",
-        "zip": "85388;85374",
+        "zip": "85374",
         "phone": "+1 623-518-1059",
         "web": "https://local.safeway.com/safeway/az/surprise/17049-w-bell-rd.html",
         "hours": null
@@ -53424,7 +53360,7 @@
         "zip": "85388",
         "phone": "+1 623-455-7900",
         "web": "https://www.frysfood.com/stores/details/660/00680",
-        "hours": "su 10:00-17:00; Mo-Fr 10:00-20:00; sa 09:00-17:00"
+        "hours": "Su 10:00-17:00; Mo-Fr 10:00-20:00; Sa 09:00-17:00"
       },
       {
         "id": "w614365290",
@@ -53859,22 +53795,6 @@
         "hours": "24/7"
       },
       {
-        "id": "w1157116729",
-        "type": "gas",
-        "name": "Circle K",
-        "chain": "Circle K",
-        "tier": null,
-        "ad": null,
-        "note": null,
-        "lat": 33.61055,
-        "lon": -112.42301,
-        "addr": "16934 West Waddell Road",
-        "zip": "85388",
-        "phone": null,
-        "web": "https://www.circlek.com/store-locator/US/surprise/16934-w-waddell-rd/2709576?address=Surprise,%20Arizona,%20United%20States&lat=33.62941&lng=-112.36719&lang=en",
-        "hours": "24/7"
-      },
-      {
         "id": "w1157119051",
         "type": "grocery",
         "name": "Sprouts Farmers Market",
@@ -53939,9 +53859,41 @@
         "hours": "Mo-Su 06:00-22:00"
       },
       {
+        "id": "w1189776532",
+        "type": "gas",
+        "name": "Safeway Fuel Station",
+        "chain": "Safeway",
+        "tier": null,
+        "ad": null,
+        "note": "Save more with Safeway rewards",
+        "lat": 33.58223,
+        "lon": -112.42755,
+        "addr": "17320 West Peoria Avenue",
+        "zip": "85388",
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "w1250912341",
+        "type": "gas",
+        "name": "Circle K",
+        "chain": "Circle K",
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.61056,
+        "lon": -112.42293,
+        "addr": "16934 West Waddell Road",
+        "zip": "85388",
+        "phone": null,
+        "web": "https://www.circlek.com/store-locator/US/surprise/16934-w-waddell-rd/2709576?address=Surprise,%20Arizona,%20United%20States&lat=33.62941&lng=-112.36719&lang=en",
+        "hours": "24/7"
+      },
+      {
         "id": "w1250912342",
         "type": "mechanic",
-        "name": "Brake Masters #243",
+        "name": "Brake Masters",
         "chain": null,
         "tier": null,
         "ad": null,
@@ -53981,7 +53933,7 @@
         "lat": 33.59575,
         "lon": -112.4146,
         "addr": "",
-        "zip": null,
+        "zip": "85388",
         "phone": null,
         "web": null,
         "hours": "24/7"
@@ -53996,8 +53948,8 @@
         "note": null,
         "lat": 33.59337,
         "lon": -112.41112,
-        "addr": "West Cactus Road",
-        "zip": null,
+        "addr": "16371 West Cactus Road",
+        "zip": "85388",
         "phone": null,
         "web": null,
         "hours": null
@@ -54049,6 +54001,38 @@
         "phone": null,
         "web": null,
         "hours": null
+      },
+      {
+        "id": "w1497827025",
+        "type": "mechanic",
+        "name": "Discount Tire",
+        "chain": "Discount Tire",
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.59592,
+        "lon": -112.41121,
+        "addr": "",
+        "zip": null,
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "w1576439213",
+        "type": "grocery",
+        "name": "Aldi",
+        "chain": "ALDI",
+        "tier": "budget",
+        "ad": "https://www.aldi.us/weekly-specials/our-weekly-ads/",
+        "note": null,
+        "lat": 33.61051,
+        "lon": -112.42547,
+        "addr": "17038 West Waddell Road",
+        "zip": "85388",
+        "phone": null,
+        "web": "https://www.aldi.us/store/aldi/pages/locator/l/az/surprise/17038-w-waddell-rd/fc32",
+        "hours": "Su-Sa 09:00-21:00"
       }
     ],
     "goodyear": [
@@ -55546,7 +55530,7 @@
         "id": "w477224668",
         "type": "mechanic",
         "name": "Big Brand Tire & Service",
-        "chain": null,
+        "chain": "Big Brand Tire & Service",
         "tier": null,
         "ad": null,
         "note": null,
