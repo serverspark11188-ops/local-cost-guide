@@ -1,41 +1,119 @@
 {
-    "updated":  "2026-12-10T01:25:46Z",
-    "from":  "2025-10",
-    "to":  "2026-09",
-    "state":  {
-                  "violentRate":  389.7,
-                  "propertyRate":  1468.9
-              },
-    "us":  {
-               "violentRate":  310.9,
-               "propertyRate":  1420.9
-           },
-    "cities":  {
-                   "phoenix":  {
-                                   "agency":  "Phoenix Police Department",
-                                   "population":  1688662,
-                                   "violent":  11871,
-                                   "violentPrev":  12279,
-                                   "violentRate":  703,
-                                   "property":  32908,
-                                   "propertyPrev":  35769,
-                                   "propertyRate":  1948.8,
-                                   "from":  "2025-10",
-                                   "to":  "2026-09",
-                                   "fetched":  "2026-12-10T01:18:47Z"
-                               },
-                   "mesa":  {
-                                "agency":  "Mesa Police Department",
-                                "population":  519990,
-                                "violent":  2275,
-                                "violentPrev":  2248,
-                                "violentRate":  437.5,
-                                "property":  5910,
-                                "propertyPrev":  7041,
-                                "propertyRate":  1136.6,
-                                "from":  "2025-10",
-                                "to":  "2026-09",
-                                "fetched":  "2026-12-10T01:18:47Z"
-                            }
-               }
+  "updated": "2026-12-10T11:41:44Z",
+  "from": "2025-10",
+  "to": "2026-09",
+  "state": {
+    "violentRate": 389.7,
+    "propertyRate": 1468.9
+  },
+  "us": {
+    "violentRate": 310.9,
+    "propertyRate": 1420.9
+  },
+  "cities": {
+    "phoenix": {
+      "agency": "Phoenix Police Department",
+      "population": 1688662,
+      "violent": 11871,
+      "violentPrev": 12279,
+      "violentRate": 703,
+      "property": 32908,
+      "propertyPrev": 35769,
+      "propertyRate": 1948.8,
+      "from": "2025-10",
+      "to": "2026-09",
+      "fetched": "2026-12-10T01:18:47Z"
+    },
+    "mesa": {
+      "agency": "Mesa Police Department",
+      "population": 519990,
+      "violent": 2275,
+      "violentPrev": 2248,
+      "violentRate": 437.5,
+      "property": 5910,
+      "propertyPrev": 7041,
+      "propertyRate": 1136.6,
+      "from": "2025-10",
+      "to": "2026-09",
+      "fetched": "2026-12-10T01:18:47Z"
+    },
+    "chandler": {
+      "agency": "Chandler Police Department",
+      "population": 282191,
+      "from": "2025-10",
+      "to": "2026-09",
+      "fetched": "2026-12-10T11:41:44Z",
+      "violent": 320,
+      "violentPrev": 349,
+      "violentRate": 113.4,
+      "property": 3129,
+      "propertyPrev": 3710,
+      "propertyRate": 1108.8
+    },
+    "gilbert": {
+      "agency": "Gilbert Police Department",
+      "population": 293851,
+      "from": "2025-10",
+      "to": "2026-09",
+      "fetched": "2026-12-10T11:41:44Z",
+      "violent": 340,
+      "violentPrev": 373,
+      "violentRate": 115.7,
+      "property": 2361,
+      "propertyPrev": 2787,
+      "propertyRate": 803.5
+    },
+    "scottsdale": {
+      "agency": "Scottsdale Police Department",
+      "population": 247258,
+      "from": "2025-10",
+      "to": "2026-09",
+      "fetched": "2026-12-10T11:41:44Z",
+      "violent": 419,
+      "violentPrev": 426,
+      "violentRate": 169.5,
+      "property": 3952,
+      "propertyPrev": 4453,
+      "propertyRate": 1598.3
+    },
+    "tempe": {
+      "agency": "Tempe Police Department",
+      "population": 191348,
+      "from": "2025-10",
+      "to": "2026-09",
+      "fetched": "2026-12-10T11:41:44Z",
+      "violent": 764,
+      "violentPrev": 789,
+      "violentRate": 399.3,
+      "property": 5405,
+      "propertyPrev": 5114,
+      "propertyRate": 2824.7
+    },
+    "surprise": {
+      "agency": "Surprise Police Department",
+      "population": 173922,
+      "from": "2025-10",
+      "to": "2026-09",
+      "fetched": "2026-12-10T11:41:44Z",
+      "violent": 170,
+      "violentPrev": 146,
+      "violentRate": 97.7,
+      "property": 1261,
+      "propertyPrev": 1340,
+      "propertyRate": 725.0
+    },
+    "avondale": {
+      "agency": "Avondale Police Department",
+      "population": 98457,
+      "from": "2025-10",
+      "to": "2026-09",
+      "fetched": "2026-12-10T11:41:44Z",
+      "violent": 337,
+      "violentPrev": 395,
+      "violentRate": 342.3,
+      "property": 1798,
+      "propertyPrev": 2295,
+      "propertyRate": 1826.2
+    }
+  }
 }
