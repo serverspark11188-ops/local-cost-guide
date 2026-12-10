@@ -329,7 +329,7 @@ foreach ($c in $cities) {
     $fb = $f.fbi
     if ($fb) {
         $win = "$(MonthName $fb.from) to $(MonthName $fb.to)"
-        $b.Add("<p class='note'>Crime rates per 100,000 residents, $win, as reported by $(Enc $fb.agency) to the FBI. Rates make cities of different sizes comparable.</p>")
+        $b.Add("<p class='note'>Crime rates per 100,000 residents, $win, as reported by $(Enc $fb.agency) to the FBI. Rates make cities of different sizes comparable.$(if ($fb.months -and $fb.months -lt 12) { " The department reported $($fb.months) of those 12 months, so totals are scaled up to a full year." })</p>")
         $b.Add("<div class='stats'>")
         $b.Add("<div class='stat'><div class='k'>Violent crime rate</div><div class='v'>$(N0 $fb.violentRate)</div><div class='s'>$(VsText $fb.violentRate $fbi.state.violentRate 'Arizona' -LowerIsBetter)</div></div>")
         $b.Add("<div class='stat'><div class='k'>Property crime rate</div><div class='v'>$(N0 $fb.propertyRate)</div><div class='s'>$(VsText $fb.propertyRate $fbi.state.propertyRate 'Arizona' -LowerIsBetter)</div></div>")

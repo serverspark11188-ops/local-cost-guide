@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: '17 12 * * *'   # every day at 5:17 AM Arizona time
   workflow_dispatch:         # "Run workflow" button for a manual refresh
+    inputs:
+      skip:
+        description: 'Data to skip, comma separated (housing,crime,fbi,census,places,news)'
+        required: false
+        default: ''
   push:
     branches: [main]
 
@@ -29,7 +34,7 @@ jobs:
         shell: pwsh
         env:
           FBI_API_KEY: ${{ secrets.FBI_API_KEY }}
-        run: ./scripts/fetch-data.ps1
+        run: ./scripts/fetch-data.ps1 -Skip "${{ inputs.skip }}"
 
       - name: Build site
         shell: pwsh

@@ -198,6 +198,15 @@ function Sum-Months($series, [string[]]$months) {
     if ($n -lt $months.Count) { return $null }
     return $s
 }
+# Like Sum-Months, but tolerates gaps: some departments skip reporting a month.
+# Returns @{ value = 12-month equivalent; months = months reported } or $null if fewer than 6.
+function Get-Annual($series, [string[]]$months) {
+    if (-not $series) { return $null }
+    $s = 0.0; $n = 0
+    foreach ($m in $months) { $v = $series.$m; if ($null -ne $v) { $s += [double]$v; $n++ } }
+    if ($n -lt 6) { return $null }
+    return @{ value = $s * $months.Count / $n; months = $n }
+}
 
 if ($Skip -notcontains 'fbi') {
     Write-Host 'FBI crime...'
@@ -228,20 +237,25 @@ if ($Skip -notcontains 'fbi') {
             foreach ($off in 'violent-crime', 'property-crime') {
                 $r = Get-FbiSeries $c.fbiOri $off $from $to
                 Start-Sleep -Seconds 2
-                if (-not $r) { $ok = $false; break }
+                if (-not $r) { $ok = $false; Write-Host "  $($c.name): no response"; break }
                 $agName = ($r.offenses.actuals.PSObject.Properties.Name | Where-Object { $_ -like '* Offenses' } | Select-Object -First 1)
-                if (-not $agName) { $ok = $false; break }
+                if (-not $agName) { $ok = $false; Write-Host "  $($c.name): no $off data in response ($(@($r.offenses.actuals.PSObject.Properties.Name) -join ', '))"; break }
                 $agency = $agName -replace ' Offenses$', ''
                 $rec.agency = $agency
                 $pop = $r.populations.population.$agency
-                if ($pop) { $rec.population = [int]($pop.($cur[0])) }
+                if ($pop) { $p0 = $pop.PSObject.Properties | Where-Object { $_.Value } | Select-Object -Last 1; if ($p0) { $rec.population = [int]$p0.Value } }
                 $k = if ($off -eq 'violent-crime') { 'violent' } else { 'property' }
-                $count = Sum-Months $r.offenses.actuals.$agName $cur
-                $pcount = Sum-Months $r.offenses.actuals.$agName $prior
-                if ($null -eq $count) { $ok = $false; break }
-                $rec[$k] = [int]$count
-                $rec["${k}Prev"] = if ($null -ne $pcount) { [int]$pcount } else { $null }
-                $rec["${k}Rate"] = [math]::Round((Sum-Months $r.offenses.rates.$agName $cur), 1)
+                $count = Get-Annual $r.offenses.actuals.$agName $cur
+                $pcount = Get-Annual $r.offenses.actuals.$agName $prior
+                $rate = Get-Annual $r.offenses.rates.$agName $cur
+                if ($null -eq $count -or $null -eq $rate) {
+                    $have = @($cur | Where-Object { $null -ne $r.offenses.actuals.$agName.$_ }).Count
+                    $ok = $false; Write-Host "  $($c.name): only $have of 12 months of $off reported"; break
+                }
+                $rec[$k] = [int][math]::Round($count.value)
+                $rec["${k}Prev"] = if ($null -ne $pcount) { [int][math]::Round($pcount.value) } else { $null }
+                $rec["${k}Rate"] = [math]::Round($rate.value, 1)
+                $rec['months'] = if ($rec['months']) { [math]::Min($rec['months'], $count.months) } else { $count.months }
                 $sr = Sum-Months $r.offenses.rates.'Arizona Offenses' $cur
                 $ur = Sum-Months $r.offenses.rates.'United States Offenses' $cur
                 if ($null -ne $sr) { if (-not $out.state) { $out.state = [ordered]@{} }; $out.state["${k}Rate"] = [math]::Round($sr, 1) }
