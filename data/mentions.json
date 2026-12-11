@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T14:13:59Z",
+  "updated": "2026-12-11T14:02:23Z",
   "items": {
     "n10542124498": {
       "checked": "2026-12-09",
@@ -773,6 +773,14 @@
         }
       ]
     },
+    "n12913419497": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "n13038495853": {
+      "checked": "2026-12-11",
+      "items": []
+    },
     "n13264336421": {
       "checked": "2026-12-10",
       "items": []
@@ -801,6 +809,10 @@
     },
     "n13532906889": {
       "checked": "2026-12-10",
+      "items": []
+    },
+    "n13586019654": {
+      "checked": "2026-12-11",
       "items": []
     },
     "n13667940227": {
@@ -1090,6 +1102,10 @@
           "date": "2024-03-05"
         }
       ]
+    },
+    "n5300408279": {
+      "checked": "2026-12-11",
+      "items": []
     },
     "n5760603921": {
       "checked": "2026-12-09",
@@ -1427,6 +1443,77 @@
       "checked": "2026-12-10",
       "items": []
     },
+    "n7729119057": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "n7729152112": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "n7729152113": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "n7729456245": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "n7729587047": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "n7729587048": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "n7729629220": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "n7732055405": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "n7732557598": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "n7734757307": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "n7734757308": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "n7734757309": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "n7738807720": {
+      "checked": "2026-12-11",
+      "items": [
+        {
+          "title": "The good and the bad of guard Collin Chandler leaving Kentucky",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdFUxRllKb3lHRDRPZ29xN0dwOFB0WVc1OWV2Z0ZrOVg2UG96MTJLNHV4Tm5NMHRjb3pCaDh5SHZ0TzItdEpMVi1qODFOcm9ZNVRpeUtTS2diWnFsLUFtalp4U0NLSlJINHpPVkJhcUVjei1teFlJSC1HcHFJZk5IS1pYUi1zUkhNVDcyRy00dXJkclROUHFyZW5YM3lfYWo0d3EtU3BnVElEY3lvVzdSdk9jWG5xdw?oc=5",
+          "source": "Sports Illustrated",
+          "date": "2026-04-09"
+        },
+        {
+          "title": "Is Vanderbilt's Chandler Bing named after 'Friends' sitcom? What freshman said",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQW52aWJLTzVJUUoycXRnUTVIZHVWMU5sM1FReXYxTGZaOWxMMG5rb0IyS1pjZG92SjZrQndvSFFud2dPUTJpM0NySzBORkhtSVJhZl9Vd1RLbUZTTlNQZkdUbjI4WlBPOEFOZnpIWGVHbUVlSVYyWVNGZXoxMWZTNDkwQXlWX2dRa21NNUJuTXoxdw?oc=5",
+          "source": "Yahoo Sports",
+          "date": "2026-03-19"
+        },
+        {
+          "title": "Kentucky vs Florida in SEC Men's Basketball Tournament: top photos",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcE92c3ZVR1RQZE9RNFhqdVBCRzd3bEt5RkhRRTVtVVRPT0QzX3VtSU9nbEVWdGp4SFBxdlh0YUl4Mk9uT2pUZGYySHhfQU1hc25lNzlGaW1Pb0ZQTWVsZVhEbllUdG9NQVdqMmVsb1NVX29hY0Y3eHBKVFU4QXVTN2h3dU9PTmNvcV9oUzkxUE90RWp1X21feTJ3OHBTMFgtUnNfUWtGWTFON1h6c1UxTmppZWM3TmhERVlZRnVablVnbF9mc08zYk5UMEhSSWVYWVZSWi1xWkE5ZFhCZEE?oc=5",
+          "source": "The Tennessean",
+          "date": "2026-03-13"
+        }
+      ]
+    },
     "n7768376006": {
       "checked": "2026-12-10",
       "items": []
@@ -1579,8 +1666,16 @@
       "checked": "2026-12-10",
       "items": []
     },
+    "n8200087700": {
+      "checked": "2026-12-11",
+      "items": []
+    },
     "n8249143970": {
       "checked": "2026-12-10",
+      "items": []
+    },
+    "n8272783313": {
+      "checked": "2026-12-11",
       "items": []
     },
     "n8347466317": {
@@ -1657,6 +1752,10 @@
       "checked": "2026-12-10",
       "items": []
     },
+    "n9223783120": {
+      "checked": "2026-12-11",
+      "items": []
+    },
     "n9368949126": {
       "checked": "2026-12-10",
       "items": []
@@ -1696,6 +1795,37 @@
           "url": "",
           "source": "",
           "date": null
+        }
+      ]
+    },
+    "r12608043": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w1000070450": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w1001912742": {
+      "checked": "2026-12-11",
+      "items": [
+        {
+          "title": "Most Common Car Problems Caused by Arizona Summer Heat",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb1A4UlZCWFdGU1JhOXJXZGJKMjB6M1lvLVFUeGpBOElIbnVzek83QVExaThUSzIxSUYzUFZWOWlnTWI2MU9Od3ZfbkpIWDFJaTdHcFRGN1BxS2NIUmo2MXZiNFRJM1M1bzlBVG5DaWFvOEhtWHN2SDZOTFRhSDJYOVpRc3AxT0cyRWtxM050RzM2R21zbzFpTA?oc=5",
+          "source": "City Lifestyle",
+          "date": "2026-05-20"
+        },
+        {
+          "title": "7 Arizona Summer Driving Tips: Beat the Heat & Stay Safe",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOG1GRVlHSWFsczM5eC13RjJ6ZFJvSHc3TXA3a1FjX2ozUi1odWRlaUlqdzZibm16NDRJQzVhUllyQnRmMFBsSjNQQmxleHNpcG85ZGJ4YnJheUpRU1pXeWp2c1FVRTJsbXpTZFljdmx5M0NZTVhzb0NVYmU1VTF5WUptSnVFZkVVM294dWdYdzIyT1lOV3VwQ0kwa290UzQ?oc=5",
+          "source": "City Lifestyle",
+          "date": "2026-05-05"
+        },
+        {
+          "title": "Why Your Car A/C Blows Cold While Driving but Warm at Idle",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPalQyMU8tRzFuQlVRc1prZXVabkNwMkZwNmROVmFwbDlVTXAxNnFpN2Y1RzZidXBHMGNjWmNRTHYyMW5LUkgwTTJFaGY2c2cwc0F3NWdHRjZYSUJzenY5Q21ZbTFnVFg0dmhQSDFmQjFDQ2tENXNkNkxxU0ZwdHlrV0pILTRGUV9ucGRTYk9oOU16eHljME9V?oc=5",
+          "source": "City Lifestyle",
+          "date": "2026-05-12"
         }
       ]
     },
@@ -2044,6 +2174,18 @@
         }
       ]
     },
+    "w1110656433": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w1120704543": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w1120704544": {
+      "checked": "2026-12-11",
+      "items": []
+    },
     "w1167853264": {
       "checked": "2026-12-10",
       "items": []
@@ -2176,6 +2318,10 @@
       "checked": "2026-12-10",
       "items": []
     },
+    "w1239714319": {
+      "checked": "2026-12-11",
+      "items": []
+    },
     "w1246193502": {
       "checked": "2026-12-10",
       "items": []
@@ -2206,6 +2352,14 @@
         }
       ]
     },
+    "w1249286931": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w1259560879": {
+      "checked": "2026-12-11",
+      "items": []
+    },
     "w1262783064": {
       "checked": "2026-12-10",
       "items": []
@@ -2235,6 +2389,42 @@
     },
     "w1263565681": {
       "checked": "2026-12-10",
+      "items": []
+    },
+    "w1282641032": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w1282641037": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w1282641038": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w1282641039": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w1282641044": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w1282641050": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w1282643498": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w1282688635": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w1282688636": {
+      "checked": "2026-12-11",
       "items": []
     },
     "w1290374398": {
@@ -2395,6 +2585,10 @@
         }
       ]
     },
+    "w1327767033": {
+      "checked": "2026-12-11",
+      "items": []
+    },
     "w134184825": {
       "checked": "2026-12-10",
       "items": []
@@ -2493,6 +2687,10 @@
         }
       ]
     },
+    "w1491367028": {
+      "checked": "2026-12-11",
+      "items": []
+    },
     "w151887259": {
       "checked": "2026-12-09",
       "items": [
@@ -2562,6 +2760,14 @@
     },
     "w1544988964": {
       "checked": "2026-12-10",
+      "items": []
+    },
+    "w166606032": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w166606035": {
+      "checked": "2026-12-11",
       "items": []
     },
     "w169013358": {
@@ -2638,6 +2844,21 @@
           "date": null
         }
       ]
+    },
+    "w205716565": {
+      "checked": "2026-12-11",
+      "items": [
+        {
+          "title": "Inspection Complete: Chandler Smith Officially Scores Win at Bristol, First Career Victory",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQU0ZHU3hDWlJpQUIzdTZLbTZzRGgtTXFPeWcyY3d6ZE5ZM2E3VThBQlVCQjE0YW0xajh0OGJtZ0xwXzhaRGZtc0x4UHgyb0FwYVluYzZMQmwtVTBVWlptcFYxMjRnMkNfWk9YelJxQ19yTDBLdDE5TjhlTWIzaUJTRnc0T3JiUnNDSG9OTnA4bDVUY1hCb25hVVRNZ0RLQ1FQc2Z2dlM3ajJwZjFwNDA5UHNhVkhJNjg0TEV2SDZRQ3VrVVRzaWc0bWhOelRYNXc?oc=5",
+          "source": "TobyChristie.com",
+          "date": "2024-04-19"
+        }
+      ]
+    },
+    "w205716630": {
+      "checked": "2026-12-11",
+      "items": []
     },
     "w210917849": {
       "checked": "2026-12-09",
@@ -3001,6 +3222,18 @@
       "checked": "2026-12-10",
       "items": []
     },
+    "w306353971": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w306355973": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w306355977": {
+      "checked": "2026-12-11",
+      "items": []
+    },
     "w313012288": {
       "checked": "2026-12-10",
       "items": []
@@ -3263,6 +3496,14 @@
       "checked": "2026-12-10",
       "items": []
     },
+    "w517225335": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w520244665": {
+      "checked": "2026-12-11",
+      "items": []
+    },
     "w532070347": {
       "checked": "2026-12-10",
       "items": []
@@ -3275,6 +3516,17 @@
           "url": "",
           "source": "",
           "date": null
+        }
+      ]
+    },
+    "w559866613": {
+      "checked": "2026-12-11",
+      "items": [
+        {
+          "title": "THE ART of STAYING LOOSE | Men's Journal - health",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU0p4VFp0U01qYUtYRnhUYUJqc1NpMTJQbENJQzlUNjBQZXF1c0xfTXkzUHlMOWNrNzFhOXhJOTljWUg2TTFhUnBtOG9iMjRyY05FcjdqSzdKbkZ5YXZvSDJrREw2RmU0bDdUVm5YNGM2QmZxdmo1U3FoZVlCNWJZdWZ3?oc=5",
+          "source": "Magzter",
+          "date": "2026-07-11"
         }
       ]
     },
@@ -3878,6 +4130,125 @@
       "checked": "2026-12-10",
       "items": []
     },
+    "w827959315": {
+      "checked": "2026-12-11",
+      "items": [
+        {
+          "title": "CORR Returns Bigger Than Ever with Five-Event 2025-26 Season",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb0pfdG9paUdQdkZLdGhGV2U3WF9XNmM4RHdiS3o3MEpGQUIwQnlUSEdQRUpBQlpINkZDWlptcXdlajQyTy03bUczODE2dXpVeXJtUlVpMHZ4WGJJbXFXdld6cUQ0V09iOVlhSHBVVDVXMmU2NDMwWFVzdmRHOXZ1SDV5V01iZVRTemFtbE9SVWQ5TVRKc2pzYw?oc=5",
+          "source": "UTV Underground",
+          "date": "2025-08-07"
+        }
+      ]
+    },
+    "w828228240": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w828235114": {
+      "checked": "2026-12-11",
+      "items": [
+        {
+          "title": "Inspection Complete: Chandler Smith Officially Scores Win at Bristol, First Career Victory",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQU0ZHU3hDWlJpQUIzdTZLbTZzRGgtTXFPeWcyY3d6ZE5ZM2E3VThBQlVCQjE0YW0xajh0OGJtZ0xwXzhaRGZtc0x4UHgyb0FwYVluYzZMQmwtVTBVWlptcFYxMjRnMkNfWk9YelJxQ19yTDBLdDE5TjhlTWIzaUJTRnc0T3JiUnNDSG9OTnA4bDVUY1hCb25hVVRNZ0RLQ1FQc2Z2dlM3ajJwZjFwNDA5UHNhVkhJNjg0TEV2SDZRQ3VrVVRzaWc0bWhOelRYNXc?oc=5",
+          "source": "TobyChristie.com",
+          "date": "2024-04-19"
+        }
+      ]
+    },
+    "w828293231": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w828331018": {
+      "checked": "2026-12-11",
+      "items": [
+        {
+          "title": "Angelo \"Tony\" Pacillo Obituary June 20, 2015",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5WEJFSEpsMFlOMXU3aGc4WmZseGNZMzg4Rl9qczN1RVNGdDE1LWJNRTdwX1JMc1o3N18wdXZ2YjBzNVA4X1hMYU5FQUxNNGd3WDhLRmlBbTBFVHdjc2ZEQm5n?oc=5",
+          "source": "Mercadante Funeral Home & Chapel",
+          "date": "2024-03-31"
+        },
+        {
+          "title": "Then & Now: 40 Grafton St., Worcester",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVTBmM2JvZVFRcUNJbUZER09kNmN1ZFFYeXJQTnc2eS0yeDd2bm1tc0xsbmwzUFpiZ2E0ZUdvZmVBbTJRMTBDdFVtZW5weTMwMFItMHA5X2Vtdm02RDlLLWV0YUpaa2hhWjhPenNiNWRmRkM0YVJudUw1V29YX0ZtelpfMi1PMEVsQkZHa0FmQ0wzRjVyU05fN19Pa09iNVo0ekE?oc=5",
+          "source": "Worcester Telegram",
+          "date": "2026-02-09"
+        }
+      ]
+    },
+    "w828331029": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w828557699": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w828557708": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w828557758": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w828557775": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w828557779": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w828600896": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w828600897": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w828600909": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w828938572": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w828938574": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w829057194": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w829075869": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w829475336": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w829475383": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w829475384": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w829475390": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w829475404": {
+      "checked": "2026-12-11",
+      "items": []
+    },
     "w830871499": {
       "checked": "2026-12-10",
       "items": []
@@ -3951,6 +4322,29 @@
       "checked": "2026-12-10",
       "items": []
     },
+    "w837730863": {
+      "checked": "2026-12-11",
+      "items": [
+        {
+          "title": "Veterans Day 2026: Free meals, discounts and events across the Phoenix area",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNamw3UHhVQ1JZRjVZX0w0V3B3TmJoNmJLN3g1bVk2WUNMS05lay1NU3psbWhBcFV4QzdTbXNDTDNvNTMybHdialhZTGF4MG03NERyR3JNaG5XeEFuNzIzMjktNlJwbFlYWFdZcTA5T1FwdldVUEJWSjRFaDMxeFhKOEx2ZjhMSUcxakxOeDZHS1o4TldiZHNUWnBQU1BKRkQyZDVoQtIBuAFBVV95cUxQUjlnc0NqbzQ5UmpfVTdkNDVJYmEtZkVxNmY3XzAyWFZ2OEtXc2J0RlU5VE9kTlQ1VWd3YjJCaThRVFVLWG1GZXdZNmo5ZlBINWR1alVvWmdBSVMzNFMxU1RiRm42NmlVYXVINS1fM3NPOWtHbnhidXJVN0Zfclh5TTRJTG5GRTBrcVhDS0FtTVNoeE91OFpJRkpWMExOQkhEZWRuTUVfZDVEZ1lBRS1VX2ZURWNncG1v?oc=5",
+          "source": "AZ Family",
+          "date": "2026-11-10"
+        },
+        {
+          "title": "Arizona Powerball player wins $1M as jackpot grows to $1.25B",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ucGQxcFpxeEFlOXptTlFrZk9ueXNIZUFOWGZNbVhSUW9mVG5xQkNKZWQxZ0dRcGVyeUQ3eENVejhKY2xHTjBkUmFLNmw2UTRXdmVqNVlHVG5xcVpzcUticjZTR1FrZTZoTGNHVg?oc=5",
+          "source": "KTAR News 92.3 FM",
+          "date": "2025-12-16"
+        },
+        {
+          "title": "How the community of Apache Junction is honoring fallen police officer Gabriel Facio",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbW94OEdhZ2MtZ1dRUzh0bDZxOUhONXI2eGQzeU5qSDI3N3pkQ3BlTm1waVVfRHB6aWVra2pVWWh2SDJTamFzV1JrS2E5b2tSVFpnYjBqR0EzRjFHZjFMZUFVYjBfRGhMcnlMd1N4Y0NtQVMyYjUtZ01wcUsxQmhNV05pVDYxcjhkWTNoNU9YaUpkeDJobGFhQ0s2M3RpNjZ5OC1VRGlUV3gtNXp4N3F4WUxOVzlpbjIxV2hRTw?oc=5",
+          "source": "azcentral.com and The Arizona Republic",
+          "date": "2025-06-11"
+        }
+      ]
+    },
     "w842274287": {
       "checked": "2026-12-09",
       "items": [
@@ -3968,8 +4362,28 @@
         }
       ]
     },
+    "w844668686": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w846609575": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w846742271": {
+      "checked": "2026-12-11",
+      "items": []
+    },
     "w847361609": {
       "checked": "2026-12-09",
+      "items": []
+    },
+    "w848252852": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w851933440": {
+      "checked": "2026-12-11",
       "items": []
     },
     "w858681858": {
@@ -3993,6 +4407,14 @@
           "date": null
         }
       ]
+    },
+    "w859855112": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w859899570": {
+      "checked": "2026-12-11",
+      "items": []
     },
     "w893180029": {
       "checked": "2026-12-09",
@@ -4049,6 +4471,22 @@
         }
       ]
     },
+    "w895262537": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w895262538": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w895268263": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w895302843": {
+      "checked": "2026-12-11",
+      "items": []
+    },
     "w896582736": {
       "checked": "2026-12-09",
       "items": [
@@ -4085,6 +4523,82 @@
           "date": null
         }
       ]
+    },
+    "w922258832": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w922745473": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w923587466": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w923995465": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w926419454": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w926419482": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w926425304": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w933085886": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w933085923": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w933115977": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w933115979": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w933115980": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w933116007": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w933116018": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w933116029": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w933119568": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w933119579": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w933119601": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w933604784": {
+      "checked": "2026-12-11",
+      "items": []
     },
     "w941993052": {
       "checked": "2026-12-09",
@@ -4317,6 +4831,18 @@
         }
       ]
     },
+    "w961164139": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w961164152": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w961165749": {
+      "checked": "2026-12-11",
+      "items": []
+    },
     "w963525536": {
       "checked": "2026-12-09",
       "items": [
@@ -4362,6 +4888,41 @@
           "date": "2024-03-07"
         }
       ]
+    },
+    "w983720764": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w983721192": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w983721193": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w983724281": {
+      "checked": "2026-12-11",
+      "items": [
+        {
+          "title": "Elvera Rheuport Obituary - Mesa, AZ",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcjVhN0FhVkpUcm85RjhTRFNUWi1kYThTWE9sNE90R09fYUZYOUdtRVRQQjNWQXBybU4yU2dMT0J6RlcxdUpEaURHWU1pR1ZTYWVZVmlwSjZBTko5YlJLRkt4VHN3VUhJVEVwbDJVS0FIcUZuMHhpbXgyejI1VVZzMA?oc=5",
+          "source": "Dignity Memorial",
+          "date": "2025-01-08"
+        }
+      ]
+    },
+    "w983724282": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w983724452": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w983724486": {
+      "checked": "2026-12-11",
+      "items": []
     },
     "w984003262": {
       "checked": "2026-12-09",
@@ -4420,6 +4981,30 @@
     },
     "w988732912": {
       "checked": "2026-12-09",
+      "items": []
+    },
+    "w993527667": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w993767501": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w995030602": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w995030953": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w995030963": {
+      "checked": "2026-12-11",
+      "items": []
+    },
+    "w995031194": {
+      "checked": "2026-12-11",
       "items": []
     },
     "w996013603": {
