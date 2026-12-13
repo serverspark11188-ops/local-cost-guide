@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T13:43:32Z",
+  "updated": "2026-12-13T13:48:57Z",
   "cities": {
     "phoenix": [
       {
@@ -49672,7 +49672,7 @@
         "tier": "mid",
         "ad": "https://www.safeway.com/weeklyad",
         "note": null,
-        "lat": 33.74078,
+        "lat": 33.74079,
         "lon": -112.32057,
         "addr": "28455 North Vistancia Boulevard",
         "zip": "85383",
@@ -50625,20 +50625,52 @@
         "hours": null
       },
       {
-        "id": "n14359328404",
-        "type": "grocery",
-        "name": "Aldi",
-        "chain": "ALDI",
-        "tier": "budget",
-        "ad": "https://www.aldi.us/weekly-specials/our-weekly-ads/",
-        "note": null,
-        "lat": 33.58052,
-        "lon": -112.20537,
-        "addr": "6817 West Peoria Avenue",
-        "zip": "85345",
+        "id": "n12542916840",
+        "type": "gas",
+        "name": "Fry's",
+        "chain": "Fry's",
+        "tier": null,
+        "ad": null,
+        "note": "Save more with Fry's rewards points",
+        "lat": 33.7517,
+        "lon": -112.31415,
+        "addr": "",
+        "zip": "85383",
         "phone": null,
-        "web": "https://www.aldi.us/store/aldi/pages/locator/l/az/peoria/6817-w-peoria-ave-/ft59",
+        "web": null,
         "hours": null
+      },
+      {
+        "id": "n13384715317",
+        "type": "gas",
+        "name": "Safeway Fuel Station",
+        "chain": "Safeway",
+        "tier": null,
+        "ad": null,
+        "note": "Save more with Safeway rewards",
+        "lat": 33.71031,
+        "lon": -112.23123,
+        "addr": "7970 West Happy Valley Road",
+        "zip": "85383",
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "n13602872427",
+        "type": "mechanic",
+        "name": "Big O Tires",
+        "chain": "Big O Tires",
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.7389,
+        "lon": -112.32212,
+        "addr": "28376 N Vistancia Blvd",
+        "zip": "85383",
+        "phone": "+1-623-276-7525",
+        "web": null,
+        "hours": "Mo-Sa 07:00-18:00"
       },
       {
         "id": "w150296887",
@@ -50654,7 +50686,7 @@
         "zip": "85382",
         "phone": "+1 623-537-0809",
         "web": "https://www.walmart.com/store/3896-peoria-az",
-        "hours": "Mo-Su 06:00-23:00"
+        "hours": "24/7"
       },
       {
         "id": "w156541236",
@@ -50817,6 +50849,22 @@
         "hours": "24/7"
       },
       {
+        "id": "w242922572",
+        "type": "gas",
+        "name": "Chevron",
+        "chain": "Chevron",
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.61063,
+        "lon": -112.22927,
+        "addr": "",
+        "zip": null,
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
         "id": "w242923065",
         "type": "gas",
         "name": "Arco",
@@ -50945,6 +50993,22 @@
         "hours": null
       },
       {
+        "id": "w307232316",
+        "type": "mechanic",
+        "name": "Pep Boys",
+        "chain": "Pep Boys",
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.55254,
+        "lon": -112.26244,
+        "addr": "9492 West Northern Avenue",
+        "zip": "85305",
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
         "id": "w338581473",
         "type": "gas",
         "name": "Shell",
@@ -51054,7 +51118,7 @@
         "zip": "85381",
         "phone": "+1 602-627-9848",
         "web": "https://www.walmart.com/store/4275-peoria-az",
-        "hours": "Mo-Su 06:00-23:00"
+        "hours": "Mo-Su 06:00-24:00"
       },
       {
         "id": "w387478329",
@@ -51198,7 +51262,7 @@
         "zip": "85345",
         "phone": "+1-480-500-9000",
         "web": "https://autoglassexpress.com/",
-        "hours": "Mo-Fr 08:00-18:00; Sa 08:00-13:00"
+        "hours": "Mo-Fr 08:00-18:00 Sa 08:00-13:00"
       },
       {
         "id": "w406548998",
@@ -51288,7 +51352,7 @@
         "tier": null,
         "ad": null,
         "note": null,
-        "lat": 33.56777,
+        "lat": 33.56772,
         "lon": -112.20346,
         "addr": "6720 West Olive Avenue",
         "zip": "85345",
@@ -52232,45 +52296,13 @@
         "tier": "mid",
         "ad": "https://www.frysfood.com/weeklyad",
         "note": null,
-        "lat": 33.75124,
-        "lon": -112.31259,
-        "addr": "11701 West Lone Mountain Parkway",
-        "zip": "85383",
-        "phone": null,
-        "web": null,
-        "hours": null
-      },
-      {
-        "id": "w1355289932",
-        "type": "gas",
-        "name": "Fry's Fuel Center",
-        "chain": "Fry's",
-        "tier": null,
-        "ad": null,
-        "note": "Save more with Fry's rewards points",
-        "lat": 33.75179,
-        "lon": -112.31411,
+        "lat": 33.75125,
+        "lon": -112.31258,
         "addr": "",
         "zip": "85383",
         "phone": null,
         "web": null,
         "hours": null
-      },
-      {
-        "id": "w1483442052",
-        "type": "mechanic",
-        "name": "Big O Tires",
-        "chain": "Big O Tires",
-        "tier": null,
-        "ad": null,
-        "note": null,
-        "lat": 33.73887,
-        "lon": -112.32208,
-        "addr": "28376 North Vistancia Boulevard;N Vistancia Blvd",
-        "zip": "85383",
-        "phone": "+1-623-226-7525;+1-623-276-7525",
-        "web": null,
-        "hours": "Mo-Sa 07:00-18:00"
       },
       {
         "id": "w1513640408",
@@ -52319,38 +52351,6 @@
         "phone": null,
         "web": null,
         "hours": "24/7"
-      },
-      {
-        "id": "w1569552766",
-        "type": "gas",
-        "name": "Safeway Fuel Station",
-        "chain": "Safeway",
-        "tier": null,
-        "ad": null,
-        "note": "Save more with Safeway rewards",
-        "lat": 33.7103,
-        "lon": -112.23124,
-        "addr": "7970 West Happy Valley Road",
-        "zip": "85383",
-        "phone": null,
-        "web": null,
-        "hours": null
-      },
-      {
-        "id": "r22179594",
-        "type": "gas",
-        "name": "Chevron",
-        "chain": "Chevron",
-        "tier": null,
-        "ad": null,
-        "note": null,
-        "lat": 33.61063,
-        "lon": -112.22927,
-        "addr": "",
-        "zip": null,
-        "phone": null,
-        "web": null,
-        "hours": null
       }
     ],
     "surprise": [
