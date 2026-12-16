@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T14:04:41Z",
+  "updated": "2026-12-16T13:20:10Z",
   "cities": {
     "phoenix": [
       {
@@ -14369,6 +14369,22 @@
         "phone": null,
         "web": null,
         "hours": "24/7"
+      },
+      {
+        "id": "w458767200",
+        "type": "gas",
+        "name": "Circle K",
+        "chain": "Circle K",
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.71331,
+        "lon": -112.09926,
+        "addr": "1850 West Happy Valley Road",
+        "zip": "85085",
+        "phone": null,
+        "web": null,
+        "hours": null
       },
       {
         "id": "w462470993",
@@ -39387,6 +39403,22 @@
         "hours": null
       },
       {
+        "id": "n2819232270",
+        "type": "grocery",
+        "name": "ALDI",
+        "chain": "ALDI",
+        "tier": "budget",
+        "ad": "https://www.aldi.us/weekly-specials/our-weekly-ads/",
+        "note": null,
+        "lat": 33.4789,
+        "lon": -111.90988,
+        "addr": "7919 East Thomas Road",
+        "zip": "85251",
+        "phone": null,
+        "web": "https://www.aldi.us/store/aldi/pages/locator/l/az/scottsdale/7919-east-thomas-road/ft55/",
+        "hours": "Mo-Su 09:00-21:00"
+      },
+      {
         "id": "n4186108299",
         "type": "mechanic",
         "name": "Marshall's Service Center",
@@ -39611,22 +39643,6 @@
         "hours": null
       },
       {
-        "id": "n9560542697",
-        "type": "grocery",
-        "name": "W Mart",
-        "chain": null,
-        "tier": "unknown",
-        "ad": null,
-        "note": null,
-        "lat": 33.47901,
-        "lon": -111.91023,
-        "addr": "",
-        "zip": null,
-        "phone": null,
-        "web": null,
-        "hours": null
-      },
-      {
         "id": "n9793750147",
         "type": "gas",
         "name": "Circle K",
@@ -39751,7 +39767,7 @@
         "addr": "34402 North Scottsdale Road",
         "zip": "85266",
         "phone": null,
-        "web": null,
+        "web": "https://usbranches.bmo.com/az/scottsdale/ww559882/",
         "hours": null
       },
       {
@@ -39767,7 +39783,7 @@
         "addr": "3418 North Scottsdale Road",
         "zip": "85251",
         "phone": null,
-        "web": null,
+        "web": "https://usbranches.bmo.com/az/scottsdale/ww559950/",
         "hours": null
       },
       {
@@ -39783,24 +39799,8 @@
         "addr": "6200 North Scottsdale Road",
         "zip": "85253",
         "phone": null,
-        "web": null,
+        "web": "https://usbranches.bmo.com/az/scottsdale/wx553758/",
         "hours": null
-      },
-      {
-        "id": "n10400932705",
-        "type": "grocery",
-        "name": "Fry's Food and Drug",
-        "chain": "Fry's Food and Drug",
-        "tier": "mid",
-        "ad": "https://www.frysfood.com/weeklyad",
-        "note": null,
-        "lat": 33.49572,
-        "lon": -111.91596,
-        "addr": "7628 East Indian School Road",
-        "zip": "85251",
-        "phone": "+1 480-994-0212",
-        "web": "https://www.frysfood.com/stores/grocery/az/scottsdale/indian-school-rd-miller/660/00025",
-        "hours": "Mo-Fr 09:00-20:00;Sa 09:00-18:00;Su 10:00-17:00"
       },
       {
         "id": "n10682471105",
@@ -40102,9 +40102,9 @@
         "lon": -111.9015,
         "addr": "",
         "zip": null,
-        "phone": null,
-        "web": null,
-        "hours": null
+        "phone": "+1 480-948-7776",
+        "web": "https://www.caliber.com/find-a-location/scottsdale-raintree-dr",
+        "hours": "Mo-Fr 07:30-17:30; Sa-Su closed"
       },
       {
         "id": "n10778967317",
@@ -40132,10 +40132,10 @@
         "note": null,
         "lat": 33.62294,
         "lon": -111.89722,
-        "addr": "",
-        "zip": null,
-        "phone": null,
-        "web": null,
+        "addr": "15050 North Northsight Boulevard",
+        "zip": "85260",
+        "phone": "+1-602-363-8283",
+        "web": "https://www.saffronindiangrocery.com/",
         "hours": null
       },
       {
@@ -40244,10 +40244,10 @@
         "note": null,
         "lat": 33.62108,
         "lon": -111.90352,
-        "addr": "",
-        "zip": null,
+        "addr": "8225 East Butherus Drive",
+        "zip": "85260",
         "phone": null,
-        "web": null,
+        "web": "https://beckseuropean.com/",
         "hours": null
       },
       {
@@ -40612,10 +40612,10 @@
         "note": null,
         "lat": 33.45167,
         "lon": -111.91659,
-        "addr": "",
-        "zip": null,
-        "phone": null,
-        "web": null,
+        "addr": "7620 East McKellips Road",
+        "zip": "85257",
+        "phone": "+1-480-946-1512",
+        "web": "https://www.facebook.com/pages/Don-Filos-Market/829348597183174",
         "hours": null
       },
       {
@@ -40820,7 +40820,7 @@
         "note": null,
         "lat": 33.49576,
         "lon": -111.916,
-        "addr": "7628 E Indian School Road",
+        "addr": "7628 East Indian School Road",
         "zip": "85251",
         "phone": null,
         "web": null,
@@ -40955,6 +40955,22 @@
         "hours": "Tu-Su 07:00-16:00"
       },
       {
+        "id": "n14003649925",
+        "type": "gas",
+        "name": "QuikTrip",
+        "chain": "QuikTrip",
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.66538,
+        "lon": -111.9245,
+        "addr": "",
+        "zip": null,
+        "phone": null,
+        "web": null,
+        "hours": "24/7"
+      },
+      {
         "id": "w77848830",
         "type": "grocery",
         "name": "Safeway",
@@ -40998,9 +41014,9 @@
         "lon": -111.89355,
         "addr": "15355 North Northsight Boulevard",
         "zip": "85260",
-        "phone": "+1 480-348-5505",
+        "phone": "+1-480-348-5505",
         "web": "https://www.walmart.com/store/2766-scottsdale-az",
-        "hours": "24/7"
+        "hours": "Mo-Su 06:00-23:00"
       },
       {
         "id": "w79794687",
@@ -41030,7 +41046,7 @@
         "lon": -111.90077,
         "addr": "15255 North Hayden Road",
         "zip": "85260",
-        "phone": "+1 480-948-5040",
+        "phone": "+1-480-948-5040",
         "web": "https://www.costco.com/warehouse-locations/scottsdale-az-427.html",
         "hours": "Mo-Fr 10:00-20:30; Sa 09:30-18:00; Su 10:00-18:00"
       },
@@ -41230,7 +41246,7 @@
         "id": "w231261546",
         "type": "gas",
         "name": "Costco Gasoline",
-        "chain": "Costco Gasoline",
+        "chain": "Costco",
         "tier": null,
         "ad": null,
         "note": "Usually among the cheapest (membership required)",
@@ -41286,9 +41302,9 @@
         "lon": -111.90603,
         "addr": "15055 North Hayden Road",
         "zip": "85260",
-        "phone": null,
-        "web": null,
-        "hours": null
+        "phone": "+1 480-609-9119",
+        "web": "https://www.caliber.com/find-a-location/scottsdale",
+        "hours": "Mo-Fr 07:30-17:30; Sa 08:00-12:00; Su closed"
       },
       {
         "id": "w231263305",
@@ -41686,9 +41702,9 @@
         "lon": -111.88881,
         "addr": "15444 North Frank Lloyd Wright Boulevard",
         "zip": "85260",
-        "phone": "+1 480-860-2800",
+        "phone": "+1-480-860-2800",
         "web": "https://www.target.com/sl/frank-lloyd-wright-blvd/936",
-        "hours": "08:00-22:00"
+        "hours": "Mo-Su 08:00-22:00"
       },
       {
         "id": "w470102925",
@@ -41752,7 +41768,7 @@
         "zip": "85260",
         "phone": null,
         "web": null,
-        "hours": null
+        "hours": "24/7"
       },
       {
         "id": "w508913004",
@@ -42024,7 +42040,7 @@
         "zip": "85253;85254",
         "phone": "+1-480-905-1262",
         "web": "https://www.discounttire.com/store/az/scottsdale/s/1284",
-        "hours": "Mo-Fr 08:00-18:00, Sat 08:00-17:00"
+        "hours": "Mo-Fr 08:00-18:00, Sa 08:00-17:00"
       },
       {
         "id": "w857002192",
@@ -42082,8 +42098,8 @@
         "tier": null,
         "ad": null,
         "note": null,
-        "lat": 33.69109,
-        "lon": -111.92353,
+        "lat": 33.6911,
+        "lon": -111.92348,
         "addr": "",
         "zip": null,
         "phone": null,
@@ -42125,8 +42141,8 @@
       {
         "id": "w857699579",
         "type": "gas",
-        "name": "Chevron",
-        "chain": "Chevron",
+        "name": "Shell",
+        "chain": "Shell",
         "tier": null,
         "ad": null,
         "note": null,
@@ -42200,7 +42216,7 @@
         "zip": "85253",
         "phone": "+1-480-905-1817",
         "web": "https://www.jiffylube.com/locations/az/scottsdale/1728",
-        "hours": "Mon-Fri 8:00-18:00 Sat 7:30-17:00"
+        "hours": "Mo-Fr 08:00-18:00; Sa 07:30-17:00"
       },
       {
         "id": "w907921598",
@@ -42539,6 +42555,22 @@
         "hours": null
       },
       {
+        "id": "w1069363252",
+        "type": "gas",
+        "name": "Shell",
+        "chain": "Shell",
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.69827,
+        "lon": -111.8931,
+        "addr": "",
+        "zip": null,
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
         "id": "w1080873788",
         "type": "grocery",
         "name": "AJ's Fine Foods",
@@ -42584,7 +42616,7 @@
         "zip": "85260",
         "phone": null,
         "web": "https://www.walmart.com/store/2766-scottsdale-az",
-        "hours": null
+        "hours": "Mo-Su 06:00-22:00"
       },
       {
         "id": "w1159281292",
@@ -42813,22 +42845,6 @@
     ],
     "tempe": [
       {
-        "id": "n315644078",
-        "type": "grocery",
-        "name": "Bashas'",
-        "chain": "Bashas'",
-        "tier": "mid",
-        "ad": "https://www.bashas.com/",
-        "note": null,
-        "lat": 33.3333,
-        "lon": -111.91217,
-        "addr": "",
-        "zip": null,
-        "phone": null,
-        "web": null,
-        "hours": null
-      },
-      {
         "id": "n315901838",
         "type": "gas",
         "name": "7-Eleven",
@@ -42863,7 +42879,7 @@
       {
         "id": "n316064252",
         "type": "gas",
-        "name": "QuikTrip",
+        "name": "Shell",
         "chain": "QuikTrip",
         "tier": null,
         "ad": null,
@@ -42925,22 +42941,6 @@
         "hours": null
       },
       {
-        "id": "n3983370755",
-        "type": "gas",
-        "name": "Circle K",
-        "chain": "Circle K",
-        "tier": null,
-        "ad": null,
-        "note": null,
-        "lat": 33.3926,
-        "lon": -111.96035,
-        "addr": "1323 West Southern Avenue",
-        "zip": "85282",
-        "phone": null,
-        "web": "https://www.circlek.com/store-locator/US/tempe/1323-w-southern-ave/2701502",
-        "hours": null
-      },
-      {
         "id": "n4514290328",
         "type": "pharmacy",
         "name": "CVS Pharmacy",
@@ -42970,22 +42970,6 @@
         "zip": "85283",
         "phone": null,
         "web": "https://www.cvs.com/store-locator/tempe-az-pharmacies/1818-e-baseline-rd-tempe-az-85283/storeid=16110",
-        "hours": null
-      },
-      {
-        "id": "n5047480546",
-        "type": "pharmacy",
-        "name": "Bashas' Pharmacy",
-        "chain": null,
-        "tier": null,
-        "ad": null,
-        "note": null,
-        "lat": 33.33336,
-        "lon": -111.91254,
-        "addr": "",
-        "zip": null,
-        "phone": null,
-        "web": null,
         "hours": null
       },
       {
@@ -43167,17 +43151,17 @@
       {
         "id": "n10249797868",
         "type": "grocery",
-        "name": "5th Street Deli and Market",
+        "name": "5th Street Market & Deli",
         "chain": null,
         "tier": "unknown",
         "ad": null,
         "note": null,
         "lat": 33.4257,
         "lon": -111.9368,
-        "addr": "",
-        "zip": null,
+        "addr": "200 East 5th Street",
+        "zip": "85281",
         "phone": null,
-        "web": null,
+        "web": "https://5thstmarkettempe.com/",
         "hours": null
       },
       {
@@ -43334,10 +43318,10 @@
         "note": null,
         "lat": 33.41425,
         "lon": -111.90008,
-        "addr": "",
-        "zip": null,
+        "addr": "2005 East Apache Boulevard",
+        "zip": "85281",
         "phone": null,
-        "web": null,
+        "web": "https://www.busanmart.us/culdesac",
         "hours": null
       },
       {
@@ -43894,10 +43878,10 @@
         "note": null,
         "lat": 33.42099,
         "lon": -111.92488,
-        "addr": "",
-        "zip": null,
-        "phone": null,
-        "web": null,
+        "addr": "933 East University Drive",
+        "zip": "85281",
+        "phone": "+1-786-289-8252",
+        "web": "https://www.facebook.com/BharatBazaarASU/",
         "hours": null
       },
       {
@@ -44189,22 +44173,6 @@
         "hours": null
       },
       {
-        "id": "n12346320542",
-        "type": "grocery",
-        "name": "Rosita's Mexican Foods",
-        "chain": null,
-        "tier": "unknown",
-        "ad": null,
-        "note": null,
-        "lat": 33.4227,
-        "lon": -111.95176,
-        "addr": "",
-        "zip": null,
-        "phone": null,
-        "web": null,
-        "hours": null
-      },
-      {
         "id": "n12495522264",
         "type": "pharmacy",
         "name": "Walmart Pharmacy",
@@ -44232,22 +44200,6 @@
         "lon": -111.89991,
         "addr": "",
         "zip": null,
-        "phone": null,
-        "web": null,
-        "hours": null
-      },
-      {
-        "id": "n12856412726",
-        "type": "pharmacy",
-        "name": "CVS Pharmacy",
-        "chain": "CVS Pharmacy",
-        "tier": null,
-        "ad": null,
-        "note": null,
-        "lat": 33.39215,
-        "lon": -111.92584,
-        "addr": "3303 South Rural Road",
-        "zip": "85282",
         "phone": null,
         "web": null,
         "hours": null
@@ -44282,7 +44234,7 @@
         "zip": "85288",
         "phone": "+1-480-527-6880",
         "web": "https://www.innovatedwrapsusa.com/",
-        "hours": "Mo-Fr 10:00-18:00; Sa 10:00-14.00"
+        "hours": "Mo-Fr 10:00-18:00; Sa 10:00-14:00"
       },
       {
         "id": "n13489073968",
@@ -44365,6 +44317,102 @@
         "hours": "Mo-Su 09:00-20:00"
       },
       {
+        "id": "n13902058097",
+        "type": "grocery",
+        "name": "Fry's Food and Drug",
+        "chain": "Fry's Food and Drug",
+        "tier": "mid",
+        "ad": "https://www.frysfood.com/weeklyad",
+        "note": null,
+        "lat": 33.36224,
+        "lon": -111.90916,
+        "addr": "1835 East Guadalupe Road",
+        "zip": "85283",
+        "phone": "+1 480-838-0448",
+        "web": "https://www.frysfood.com/stores/grocery/az/tempe/mcclintock-guadalupe/660/00022",
+        "hours": "Mo-Su 06:00-23:00"
+      },
+      {
+        "id": "n14060573835",
+        "type": "mechanic",
+        "name": "Mile Auto Repair",
+        "chain": null,
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.39428,
+        "lon": -111.9777,
+        "addr": "",
+        "zip": null,
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "n14060650339",
+        "type": "mechanic",
+        "name": "NuVision Auto Glass",
+        "chain": null,
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.39399,
+        "lon": -111.97718,
+        "addr": "3230 South Fair Lane",
+        "zip": "85282",
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "n14067148490",
+        "type": "grocery",
+        "name": "Performance Pro Supply",
+        "chain": null,
+        "tier": "unknown",
+        "ad": null,
+        "note": null,
+        "lat": 33.39719,
+        "lon": -111.95667,
+        "addr": "",
+        "zip": null,
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "n14067148499",
+        "type": "grocery",
+        "name": "Karam Pump & Supply",
+        "chain": null,
+        "tier": "unknown",
+        "ad": null,
+        "note": null,
+        "lat": 33.39534,
+        "lon": -111.95115,
+        "addr": "",
+        "zip": null,
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "n14161666101",
+        "type": "pharmacy",
+        "name": "Costco Pharmacy",
+        "chain": "Costco",
+        "tier": null,
+        "ad": null,
+        "note": "Often low cash prices; no membership needed for prescriptions",
+        "lat": 33.34739,
+        "lon": -111.96143,
+        "addr": "1445 West Elliot Road",
+        "zip": null,
+        "phone": "+1-480-496-6651",
+        "web": "https://www.costco.com/w/-/az/tempe/436",
+        "hours": "Mo-Fr 09:00-20:30; Sa 09:00-19:00"
+      },
+      {
         "id": "w28712035",
         "type": "mechanic",
         "name": "Discount Tire",
@@ -44383,7 +44431,7 @@
       {
         "id": "w28737965",
         "type": "mechanic",
-        "name": "Jiffy Lube #2099",
+        "name": "Jiffy Lube",
         "chain": "Jiffy Lube",
         "tier": null,
         "ad": null,
@@ -44410,7 +44458,7 @@
         "zip": "85284-1103",
         "phone": "+1 480-496-6651",
         "web": "https://www.costco.com/warehouse-locations/tempe-az-436.html",
-        "hours": "Mo-Fr 10:00-20:30; Sa 09:30-18:00; Su 10:00-18:00"
+        "hours": "Mo-Fr 10:00-20:30; Sa 09:30-19:00; Su 10:00-18:00"
       },
       {
         "id": "w157628522",
@@ -44421,7 +44469,7 @@
         "ad": "https://www.target.com/weeklyad",
         "note": null,
         "lat": 33.37965,
-        "lon": -111.90788,
+        "lon": -111.90783,
         "addr": "1818 East Baseline Road",
         "zip": "85283",
         "phone": "+1 480-831-9162",
@@ -44445,6 +44493,22 @@
         "hours": null
       },
       {
+        "id": "w220014926",
+        "type": "pharmacy",
+        "name": "BioCare",
+        "chain": null,
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.39739,
+        "lon": -111.9729,
+        "addr": "2826 South Potter Drive",
+        "zip": "85282",
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
         "id": "w220910330",
         "type": "mechanic",
         "name": "Auto Glass Now",
@@ -44456,6 +44520,22 @@
         "lon": -111.97277,
         "addr": "2245 West University Drive",
         "zip": "85281",
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "w220947917",
+        "type": "mechanic",
+        "name": "Gene's Auto Worx",
+        "chain": null,
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.39864,
+        "lon": -111.95291,
+        "addr": "2750 South Hardy Drive",
+        "zip": "85282",
         "phone": null,
         "web": null,
         "hours": null
@@ -44506,7 +44586,7 @@
         "zip": "85282",
         "phone": "+1 480-966-0264",
         "web": "https://www.walmart.com/store/5768-tempe-az",
-        "hours": "24/7"
+        "hours": "Mo-Su 06:00-23:00"
       },
       {
         "id": "w223862396",
@@ -44552,6 +44632,22 @@
         "lon": -111.96758,
         "addr": "1716 West 10th Place",
         "zip": "85281",
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "w224009463",
+        "type": "grocery",
+        "name": "Oak Distribution",
+        "chain": null,
+        "tier": "unknown",
+        "ad": null,
+        "note": null,
+        "lat": 33.39956,
+        "lon": -111.94971,
+        "addr": "725 West Alameda Drive",
+        "zip": "85282",
         "phone": null,
         "web": null,
         "hours": null
@@ -44749,6 +44845,54 @@
         "hours": null
       },
       {
+        "id": "w257157361",
+        "type": "grocery",
+        "name": "Bay Insulation of Arizona Inc",
+        "chain": null,
+        "tier": "unknown",
+        "ad": null,
+        "note": null,
+        "lat": 33.39445,
+        "lon": -111.94446,
+        "addr": "3207 South Wilson Street",
+        "zip": "85282",
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "w257157363",
+        "type": "grocery",
+        "name": "QXO",
+        "chain": null,
+        "tier": "unknown",
+        "ad": null,
+        "note": null,
+        "lat": 33.3944,
+        "lon": -111.94724,
+        "addr": "441 West Geneva Drive",
+        "zip": "85282",
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "w257161413",
+        "type": "grocery",
+        "name": "Alpha Insulation & Waterproofing",
+        "chain": null,
+        "tier": "unknown",
+        "ad": null,
+        "note": null,
+        "lat": 33.39915,
+        "lon": -111.94844,
+        "addr": "2810 South Roosevelt Street",
+        "zip": "85282",
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
         "id": "w294237678",
         "type": "gas",
         "name": "Chevron",
@@ -44893,22 +45037,6 @@
         "hours": "Mo-Su 08:00-21:00"
       },
       {
-        "id": "w497901319",
-        "type": "grocery",
-        "name": "Fry's Food and Drug",
-        "chain": "Fry's Food and Drug",
-        "tier": "mid",
-        "ad": "https://www.frysfood.com/weeklyad",
-        "note": null,
-        "lat": 33.36222,
-        "lon": -111.90915,
-        "addr": "1835 East Guadalupe Road",
-        "zip": "85283",
-        "phone": "+1 480-838-0448",
-        "web": "https://www.frysfood.com/stores/grocery/az/tempe/mcclintock-guadalupe/660/00022",
-        "hours": "Mo-Su 06:00-23:00"
-      },
-      {
         "id": "w514206925",
         "type": "gas",
         "name": "Circle K",
@@ -45048,9 +45176,9 @@
         "lon": -111.95706,
         "addr": "1130 West Elliot Road",
         "zip": "85284",
-        "phone": null,
-        "web": null,
-        "hours": null
+        "phone": "+1-480-491-5036",
+        "web": "https://www.discounttire.com/store/az/tempe/s/1026",
+        "hours": "Mo-Fr 08:00-18:00; Sa 08:00-17:00"
       },
       {
         "id": "w544632761",
@@ -45087,8 +45215,8 @@
       {
         "id": "w556858589",
         "type": "mechanic",
-        "name": "Purcell Tire & Service Center",
-        "chain": null,
+        "name": "Big Brand Tire & Service",
+        "chain": "Big Brand Tire & Service",
         "tier": null,
         "ad": null,
         "note": null,
@@ -45903,7 +46031,7 @@
       {
         "id": "w935163380",
         "type": "grocery",
-        "name": "US Foods Chef's Store",
+        "name": "CHEF'STORE",
         "chain": null,
         "tier": "unknown",
         "ad": null,
@@ -45913,7 +46041,7 @@
         "addr": "3115 South McClintock Drive",
         "zip": "85282",
         "phone": null,
-        "web": null,
+        "web": "https://www.chefstore.com/locations/store/tempe-8105/",
         "hours": null
       },
       {
@@ -45942,7 +46070,7 @@
         "note": null,
         "lat": 33.39154,
         "lon": -111.91038,
-        "addr": "1711;1715 East Southern Avenue",
+        "addr": "1715 East Southern Avenue",
         "zip": "85282",
         "phone": "+1 855-479-1155",
         "web": "https://stores.aldi.us/az/tempe/1715-e-southern-ave",
@@ -46006,7 +46134,7 @@
         "note": "Save more with Fry's rewards points",
         "lat": 33.3932,
         "lon": -111.94055,
-        "addr": "3232 South Mill Avenue",
+        "addr": "34 West Southern Avenue",
         "zip": "85282",
         "phone": null,
         "web": null,
@@ -46061,6 +46189,54 @@
         "hours": null
       },
       {
+        "id": "w938218839",
+        "type": "gas",
+        "name": "Circle K",
+        "chain": "Circle K",
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.3926,
+        "lon": -111.96036,
+        "addr": "",
+        "zip": null,
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "w938224232",
+        "type": "grocery",
+        "name": "Phoenix Formulations LLC",
+        "chain": null,
+        "tier": "unknown",
+        "ad": null,
+        "note": null,
+        "lat": 33.39712,
+        "lon": -111.94866,
+        "addr": "730 West Fairmont Drive",
+        "zip": "85282",
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "w938224235",
+        "type": "pharmacy",
+        "name": "Red Rock Pharmacy",
+        "chain": null,
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.39982,
+        "lon": -111.94844,
+        "addr": "2710 South Roosevelt Street",
+        "zip": "85282",
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
         "id": "w938224236",
         "type": "grocery",
         "name": "Sharp Business Systems",
@@ -46071,6 +46247,54 @@
         "lat": 33.40046,
         "lon": -111.94854,
         "addr": "610 West Alameda Drive",
+        "zip": "85282",
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "w952156960",
+        "type": "grocery",
+        "name": "Marine Wholesale Inc",
+        "chain": null,
+        "tier": "unknown",
+        "ad": null,
+        "note": null,
+        "lat": 33.39595,
+        "lon": -111.97194,
+        "addr": "2249 West Fairmont Drive",
+        "zip": "85282",
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "w952156961",
+        "type": "mechanic",
+        "name": "Murtha Motorsports",
+        "chain": null,
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.39617,
+        "lon": -111.97133,
+        "addr": "2209 West Fairmont Drive",
+        "zip": "85282",
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "w952156971",
+        "type": "mechanic",
+        "name": "Kreative Image Paint & Body Shop",
+        "chain": null,
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.39383,
+        "lon": -111.97481,
+        "addr": "2415 West Huntington Drive",
         "zip": "85282",
         "phone": null,
         "web": null,
@@ -46696,6 +46920,38 @@
         "lon": -111.90577,
         "addr": "1831 East Baseline Road",
         "zip": "85283",
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "w1545920529",
+        "type": "grocery",
+        "name": "CMI",
+        "chain": null,
+        "tier": "unknown",
+        "ad": null,
+        "note": null,
+        "lat": 33.3947,
+        "lon": -111.97543,
+        "addr": "3125 South Fair Lane",
+        "zip": "85282",
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "w1545920531",
+        "type": "grocery",
+        "name": "MJ Sweiss",
+        "chain": null,
+        "tier": "unknown",
+        "ad": null,
+        "note": null,
+        "lat": 33.39614,
+        "lon": -111.97545,
+        "addr": "2510 West Geneva Drive",
+        "zip": "85282",
         "phone": null,
         "web": null,
         "hours": null
@@ -52367,7 +52623,7 @@
         "addr": "13723 North Litchfield Road",
         "zip": "85379",
         "phone": null,
-        "web": null,
+        "web": "https://usbranches.bmo.com/az/surprise/wx552087/",
         "hours": null
       },
       {
@@ -52399,7 +52655,7 @@
         "addr": "17088 West Bell Road",
         "zip": "85374",
         "phone": null,
-        "web": null,
+        "web": "https://usbranches.bmo.com/az/surprise/wa559889/",
         "hours": null
       },
       {
@@ -52432,22 +52688,6 @@
         "zip": "85374",
         "phone": null,
         "web": "https://local.pharmacy.safeway.com/safeway/az/surprise/17049-w-bell-rd.html",
-        "hours": null
-      },
-      {
-        "id": "n11047500475",
-        "type": "gas",
-        "name": "Safeway Fuel Station",
-        "chain": "Safeway",
-        "tier": null,
-        "ad": null,
-        "note": "Save more with Safeway rewards",
-        "lat": 33.5823,
-        "lon": -112.42757,
-        "addr": "17320 West Peoria Avenue",
-        "zip": "85388",
-        "phone": null,
-        "web": null,
         "hours": null
       },
       {
@@ -52544,7 +52784,7 @@
         "zip": "85388",
         "phone": null,
         "web": null,
-        "hours": null
+        "hours": "Mo-Fr 08:00-20:00; Sa 09:00-18:00; Su 10:00-17:00"
       },
       {
         "id": "n11375648411",
@@ -52666,8 +52906,8 @@
         "tier": "mid",
         "ad": "https://www.target.com/weeklyad",
         "note": null,
-        "lat": 33.6124,
-        "lon": -112.41301,
+        "lat": 33.61244,
+        "lon": -112.41306,
         "addr": "14101 North Prasada Parkway",
         "zip": "85388",
         "phone": null,
@@ -52700,8 +52940,8 @@
         "note": null,
         "lat": 33.6919,
         "lon": -112.41094,
-        "addr": "",
-        "zip": null,
+        "addr": "23350 North 163rd Avenue",
+        "zip": "85387",
         "phone": null,
         "web": null,
         "hours": null
@@ -52769,6 +53009,22 @@
         "phone": "+1-623-214-6933",
         "web": "https://www.gembaautomotive.com/surprise-location",
         "hours": "Mo-Sa 07:30-17:30"
+      },
+      {
+        "id": "n14357524740",
+        "type": "pharmacy",
+        "name": "CVS Pharmacy",
+        "chain": "CVS Pharmacy",
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.61264,
+        "lon": -112.41279,
+        "addr": "",
+        "zip": null,
+        "phone": null,
+        "web": null,
+        "hours": null
       },
       {
         "id": "w170539271",
@@ -52863,7 +53119,7 @@
         "addr": "13742 West Bell Road",
         "zip": "85374",
         "phone": "+1-623-544-2811",
-        "web": null,
+        "web": "https://www.discounttire.com/store/az/surprise/s/1504",
         "hours": "Mo-Fr 08:00-18:00; Sa 08:00-17:00"
       },
       {
@@ -53101,7 +53357,7 @@
         "lat": 33.6373,
         "lon": -112.4253,
         "addr": "17049 West Bell Road",
-        "zip": "85388;85374",
+        "zip": "85374",
         "phone": "+1 623-518-1059",
         "web": "https://local.safeway.com/safeway/az/surprise/17049-w-bell-rd.html",
         "hours": null
@@ -53184,7 +53440,7 @@
         "zip": "85388",
         "phone": "+1 623-455-7900",
         "web": "https://www.frysfood.com/stores/details/660/00680",
-        "hours": "su 10:00-17:00; Mo-Fr 10:00-20:00; sa 09:00-17:00"
+        "hours": "Su 10:00-17:00; Mo-Fr 10:00-20:00; Sa 09:00-17:00"
       },
       {
         "id": "w614365290",
@@ -53216,7 +53472,7 @@
         "zip": "85374",
         "phone": "+1 623-584-0054",
         "web": "https://www.samsclub.com/club/surprise-az-sams-club/4955",
-        "hours": "Mo-Fr 10:00-20:00; Sa 09:00-20:00; Su 10:00-18:00"
+        "hours": "Mo-Fr 10:00-20:00; Sa 09:00-20:00; Su 10:00-20:00"
       },
       {
         "id": "w662853038",
@@ -53619,22 +53875,6 @@
         "hours": "24/7"
       },
       {
-        "id": "w1157116729",
-        "type": "gas",
-        "name": "Circle K",
-        "chain": "Circle K",
-        "tier": null,
-        "ad": null,
-        "note": null,
-        "lat": 33.61055,
-        "lon": -112.42301,
-        "addr": "16934 West Waddell Road",
-        "zip": "85388",
-        "phone": null,
-        "web": "https://www.circlek.com/store-locator/US/surprise/16934-w-waddell-rd/2709576?address=Surprise,%20Arizona,%20United%20States&lat=33.62941&lng=-112.36719&lang=en",
-        "hours": "24/7"
-      },
-      {
         "id": "w1157119051",
         "type": "grocery",
         "name": "Sprouts Farmers Market",
@@ -53699,9 +53939,41 @@
         "hours": "Mo-Su 06:00-22:00"
       },
       {
+        "id": "w1189776532",
+        "type": "gas",
+        "name": "Safeway Fuel Station",
+        "chain": "Safeway",
+        "tier": null,
+        "ad": null,
+        "note": "Save more with Safeway rewards",
+        "lat": 33.58223,
+        "lon": -112.42755,
+        "addr": "17320 West Peoria Avenue",
+        "zip": "85388",
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "w1250912341",
+        "type": "gas",
+        "name": "Circle K",
+        "chain": "Circle K",
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.61056,
+        "lon": -112.42293,
+        "addr": "16934 West Waddell Road",
+        "zip": "85388",
+        "phone": null,
+        "web": "https://www.circlek.com/store-locator/US/surprise/16934-w-waddell-rd/2709576?address=Surprise,%20Arizona,%20United%20States&lat=33.62941&lng=-112.36719&lang=en",
+        "hours": "24/7"
+      },
+      {
         "id": "w1250912342",
         "type": "mechanic",
-        "name": "Brake Masters #243",
+        "name": "Brake Masters",
         "chain": null,
         "tier": null,
         "ad": null,
@@ -53741,10 +54013,10 @@
         "lat": 33.59575,
         "lon": -112.4146,
         "addr": "",
-        "zip": null,
+        "zip": "85388",
         "phone": null,
         "web": null,
-        "hours": null
+        "hours": "24/7"
       },
       {
         "id": "w1455690626",
@@ -53756,8 +54028,8 @@
         "note": null,
         "lat": 33.59337,
         "lon": -112.41112,
-        "addr": "West Cactus Road",
-        "zip": null,
+        "addr": "16371 West Cactus Road",
+        "zip": "85388",
         "phone": null,
         "web": null,
         "hours": null
@@ -53809,6 +54081,38 @@
         "phone": null,
         "web": null,
         "hours": null
+      },
+      {
+        "id": "w1497827025",
+        "type": "mechanic",
+        "name": "Discount Tire",
+        "chain": "Discount Tire",
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.59592,
+        "lon": -112.41121,
+        "addr": "",
+        "zip": null,
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "w1576439213",
+        "type": "grocery",
+        "name": "Aldi",
+        "chain": "ALDI",
+        "tier": "budget",
+        "ad": "https://www.aldi.us/weekly-specials/our-weekly-ads/",
+        "note": null,
+        "lat": 33.61051,
+        "lon": -112.42547,
+        "addr": "17038 West Waddell Road",
+        "zip": "85388",
+        "phone": null,
+        "web": "https://www.aldi.us/store/aldi/pages/locator/l/az/surprise/17038-w-waddell-rd/fc32",
+        "hours": "Su-Sa 09:00-21:00"
       }
     ],
     "goodyear": [
