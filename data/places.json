@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T13:20:10Z",
+  "updated": "2026-12-17T13:19:44Z",
   "cities": {
     "phoenix": [
       {
@@ -7201,22 +7201,6 @@
         "phone": "+1-623-930-7936",
         "web": "https://jnjautoservice.com",
         "hours": "Mo-Fr 07:30-18:00"
-      },
-      {
-        "id": "n12511120180",
-        "type": "pharmacy",
-        "name": "Walgreens",
-        "chain": "Walgreens",
-        "tier": null,
-        "ad": null,
-        "note": null,
-        "lat": 33.49349,
-        "lon": -112.25436,
-        "addr": "9045 West Indian School Road",
-        "zip": "85037",
-        "phone": null,
-        "web": null,
-        "hours": null
       },
       {
         "id": "n12544902990",

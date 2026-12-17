@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-16T13:20:10Z",
+  "updated": "2026-12-17T13:19:44Z",
   "from": "2025-10",
   "to": "2026-09",
   "state": {
-    "violentRate": 389.7,
-    "propertyRate": 1468.9
+    "violentRate": 390.0,
+    "propertyRate": 1470.6
   },
   "us": {
-    "violentRate": 310.9,
-    "propertyRate": 1420.9
+    "violentRate": 313.4,
+    "propertyRate": 1431.5
   },
   "cities": {
     "phoenix": {
@@ -42,120 +42,126 @@
       "population": 282191,
       "from": "2025-10",
       "to": "2026-09",
-      "fetched": "2026-12-10T11:41:44Z",
-      "violent": 320,
-      "violentPrev": 349,
-      "violentRate": 113.4,
-      "property": 3129,
-      "propertyPrev": 3710,
-      "propertyRate": 1108.8
+      "fetched": "2026-12-17T13:19:44Z",
+      "violent": 321,
+      "violentPrev": 351,
+      "violentRate": 113.8,
+      "months": 12,
+      "property": 3140,
+      "propertyPrev": 3709,
+      "propertyRate": 1112.7
     },
     "gilbert": {
       "agency": "Gilbert Police Department",
       "population": 293851,
       "from": "2025-10",
       "to": "2026-09",
-      "fetched": "2026-12-10T11:41:44Z",
+      "fetched": "2026-12-17T13:19:44Z",
       "violent": 340,
-      "violentPrev": 373,
+      "violentPrev": 372,
       "violentRate": 115.7,
-      "property": 2361,
+      "months": 12,
+      "property": 2360,
       "propertyPrev": 2787,
-      "propertyRate": 803.5
+      "propertyRate": 803.1
     },
     "scottsdale": {
       "agency": "Scottsdale Police Department",
       "population": 247258,
       "from": "2025-10",
       "to": "2026-09",
-      "fetched": "2026-12-10T11:41:44Z",
-      "violent": 419,
+      "fetched": "2026-12-17T13:19:44Z",
+      "violent": 421,
       "violentPrev": 426,
-      "violentRate": 169.5,
-      "property": 3952,
+      "violentRate": 170.3,
+      "months": 12,
+      "property": 3973,
       "propertyPrev": 4453,
-      "propertyRate": 1598.3
+      "propertyRate": 1606.8
     },
     "tempe": {
       "agency": "Tempe Police Department",
       "population": 191348,
       "from": "2025-10",
       "to": "2026-09",
-      "fetched": "2026-12-10T11:41:44Z",
-      "violent": 764,
+      "fetched": "2026-12-17T13:19:44Z",
+      "violent": 766,
       "violentPrev": 789,
-      "violentRate": 399.3,
-      "property": 5405,
-      "propertyPrev": 5114,
-      "propertyRate": 2824.7
+      "violentRate": 400.3,
+      "months": 12,
+      "property": 5429,
+      "propertyPrev": 5115,
+      "propertyRate": 2837.2
     },
     "glendale": {
       "agency": "Glendale Police Department",
       "population": 260498,
       "from": "2025-10",
       "to": "2026-09",
-      "fetched": "2026-12-10T12:24:05Z",
-      "violent": 885,
+      "fetched": "2026-12-17T13:19:44Z",
+      "violent": 884,
       "violentPrev": 1201,
-      "violentRate": 339.6,
-      "months": 11,
-      "property": 5157,
-      "propertyPrev": 6458,
-      "propertyRate": 1979.6
+      "violentRate": 339.4,
+      "months": 12,
+      "property": 5175,
+      "propertyPrev": 6457,
+      "propertyRate": 1986.6
     },
     "peoria": {
       "agency": "Peoria Police Department",
       "population": 201962,
       "from": "2025-10",
       "to": "2026-09",
-      "fetched": "2026-12-10T12:24:05Z",
-      "violent": 511,
+      "fetched": "2026-12-17T13:19:44Z",
+      "violent": 514,
       "violentPrev": 495,
-      "violentRate": 253.1,
-      "months": 10,
-      "property": 2166,
-      "propertyPrev": 2267,
-      "propertyRate": 1072.5
+      "violentRate": 254.4,
+      "months": 11,
+      "property": 2151,
+      "propertyPrev": 2268,
+      "propertyRate": 1065.2
     },
     "surprise": {
       "agency": "Surprise Police Department",
       "population": 173922,
       "from": "2025-10",
       "to": "2026-09",
-      "fetched": "2026-12-10T11:41:44Z",
-      "violent": 170,
+      "fetched": "2026-12-17T13:19:44Z",
+      "violent": 186,
       "violentPrev": 146,
-      "violentRate": 97.7,
-      "property": 1261,
+      "violentRate": 106.9,
+      "months": 12,
+      "property": 1301,
       "propertyPrev": 1340,
-      "propertyRate": 725.0
+      "propertyRate": 748.0
     },
     "goodyear": {
       "agency": "Goodyear Police Department",
       "population": 123911,
       "from": "2025-10",
       "to": "2026-09",
-      "fetched": "2026-12-10T12:24:05Z",
-      "violent": 304,
+      "fetched": "2026-12-17T13:19:44Z",
+      "violent": 308,
       "violentPrev": 278,
-      "violentRate": 245.6,
-      "months": 11,
-      "property": 1491,
-      "propertyPrev": 1764,
-      "propertyRate": 1203.5
+      "violentRate": 248.6,
+      "months": 12,
+      "property": 1517,
+      "propertyPrev": 1766,
+      "propertyRate": 1224.3
     },
     "avondale": {
       "agency": "Avondale Police Department",
       "population": 98457,
       "from": "2025-10",
       "to": "2026-09",
-      "fetched": "2026-12-10T11:41:44Z",
+      "fetched": "2026-12-17T13:19:44Z",
       "violent": 337,
       "violentPrev": 395,
       "violentRate": 342.3,
-      "property": 1798,
+      "months": 12,
+      "property": 1797,
       "propertyPrev": 2295,
-      "propertyRate": 1826.2
+      "propertyRate": 1825.2
     }
   }
 }
