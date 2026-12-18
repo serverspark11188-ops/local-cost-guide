@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T13:19:44Z",
+  "updated": "2026-12-18T13:15:10Z",
   "cities": {
     "phoenix": [
       {
@@ -8538,8 +8538,8 @@
         "tier": "budget",
         "ad": "https://www.walmart.com/shop/deals",
         "note": null,
-        "lat": 33.86971,
-        "lon": -112.15498,
+        "lat": 33.8697,
+        "lon": -112.15504,
         "addr": "4435 West Anthem Way",
         "zip": "85086",
         "phone": "+1 623-551-6314",
