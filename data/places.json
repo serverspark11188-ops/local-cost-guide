@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T13:23:27Z",
+  "updated": "2026-12-23T13:22:55Z",
   "cities": {
     "phoenix": [
       {
@@ -35654,7 +35654,7 @@
         "zip": "85298",
         "phone": null,
         "web": null,
-        "hours": "Mo-Fr 9:00-21:00; Sa-Su 10:00-18:00"
+        "hours": "Mo-Fr 09:00-21:00; Sa-Su 10:00-18:00"
       },
       {
         "id": "n9817816711",
@@ -35874,7 +35874,7 @@
         "note": null,
         "lat": 33.37698,
         "lon": -111.7991,
-        "addr": "1497 E Baseline Rd Ste 4-109",
+        "addr": "1497 East Baseline Rd Ste 4-109",
         "zip": "85233",
         "phone": "+1-480-535-5285",
         "web": "https://azautowrap.com/",
@@ -35924,9 +35924,9 @@
         "lon": -111.74551,
         "addr": "2887 South Market Street",
         "zip": "85295",
-        "phone": null,
-        "web": null,
-        "hours": null
+        "phone": "+1 480-366-3950",
+        "web": "https://www.costco.com/warehouse-locations/se-gilbert-az-644.html",
+        "hours": "Mo-Fr 10:00-20:30; Sa 09:30-19:00; Su 10:00-18:00"
       },
       {
         "id": "n10272374109",
@@ -36036,9 +36036,9 @@
         "lon": -111.72126,
         "addr": "6300 South Higley Road",
         "zip": "85298",
-        "phone": null,
-        "web": null,
-        "hours": null
+        "phone": "+1 480-840-6060",
+        "web": "https://locations.sun.auto.prod.rioseo.com/sunauto/az/gilbert/auto-repair-6300-s-higley-rd",
+        "hours": "Mo-Fr 07:30-18:00; Sa 07:30-17:00"
       },
       {
         "id": "n10819606217",
@@ -36245,7 +36245,7 @@
         "addr": "7171 South Higley Road",
         "zip": "85298",
         "phone": "+1 602-794-8538",
-        "web": "https://locations.quiktrip.com/az/gilbert/7171-s-higley-rd?utm_source=gmb&utm_medium=yext",
+        "web": "https://locations.quiktrip.com/az/gilbert/7171-s-higley-rd",
         "hours": "24/7"
       },
       {
@@ -36279,6 +36279,22 @@
         "phone": "+1 480-726-3720",
         "web": "https://www.frysfood.com/stores/details/660/00072",
         "hours": "Mo-Su 06:00-23:00"
+      },
+      {
+        "id": "n13032217750",
+        "type": "gas",
+        "name": "Fry's Fuel Center",
+        "chain": null,
+        "tier": null,
+        "ad": null,
+        "note": "Save more with Fry's rewards points",
+        "lat": 33.37625,
+        "lon": -111.72176,
+        "addr": "1465 North Higley Road",
+        "zip": "85234",
+        "phone": null,
+        "web": null,
+        "hours": null
       },
       {
         "id": "n13469802749",
@@ -36361,6 +36377,86 @@
         "hours": null
       },
       {
+        "id": "n13915160192",
+        "type": "gas",
+        "name": "Fry's Fuel",
+        "chain": null,
+        "tier": null,
+        "ad": null,
+        "note": "Save more with Fry's rewards points",
+        "lat": 33.35296,
+        "lon": -111.68809,
+        "addr": "",
+        "zip": null,
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "n14150180902",
+        "type": "gas",
+        "name": "QuikTrip",
+        "chain": "QuikTrip",
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.30749,
+        "lon": -111.72229,
+        "addr": "3130 E Williams Field Rd",
+        "zip": "85295",
+        "phone": "+1-602-337-4344",
+        "web": null,
+        "hours": "24/7"
+      },
+      {
+        "id": "n14208009301",
+        "type": "gas",
+        "name": "7/11",
+        "chain": null,
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.27693,
+        "lon": -111.77365,
+        "addr": "763 East Germann Road",
+        "zip": "85297",
+        "phone": "+1-480-698-7104",
+        "web": "http://7-eleven.com",
+        "hours": "24/7"
+      },
+      {
+        "id": "n14224589433",
+        "type": "grocery",
+        "name": "Walmart Supercenter",
+        "chain": "Walmart",
+        "tier": "budget",
+        "ad": "https://www.walmart.com/shop/deals",
+        "note": null,
+        "lat": 33.31963,
+        "lon": -111.68955,
+        "addr": "5290 South Power Road",
+        "zip": "85295",
+        "phone": "+1 480-988-0012",
+        "web": "https://www.walmart.com/store/3861-gilbert-az",
+        "hours": "06:00-23:00"
+      },
+      {
+        "id": "n14385643401",
+        "type": "grocery",
+        "name": "Aldi",
+        "chain": "ALDI",
+        "tier": "budget",
+        "ad": "https://www.aldi.us/weekly-specials/our-weekly-ads/",
+        "note": null,
+        "lat": 33.37191,
+        "lon": -111.84151,
+        "addr": "1221 North Arizona Avenue",
+        "zip": "85233",
+        "phone": "+1-855-955-2534",
+        "web": "https://www.aldi.us/store/aldi/pages/locator/l/az/gilbert/1221-north-arizona-avenue/fo25",
+        "hours": "Mo-Su 09:00-21:00"
+      },
+      {
         "id": "w35434017",
         "type": "mechanic",
         "name": "Big O Tires",
@@ -36422,7 +36518,7 @@
         "zip": "85295",
         "phone": "+1 480-722-1447",
         "web": "https://www.samsclub.com/club/gilbert-az-sams-club/4829",
-        "hours": "Mo-Fr 10:00-20:00; Sa 09:00-20:00; Su 10:00-18:00"
+        "hours": "Mo-Fr 10:00-20:00; Sa 09:00-20:00; Su 10:00-20:00"
       },
       {
         "id": "w152336783",
@@ -36476,7 +36572,7 @@
         "id": "w204810315",
         "type": "gas",
         "name": "Costco Gasoline",
-        "chain": "Costco Gasoline",
+        "chain": "Costco",
         "tier": null,
         "ad": null,
         "note": "Usually among the cheapest (membership required)",
@@ -36761,22 +36857,6 @@
         "hours": null
       },
       {
-        "id": "w402074492",
-        "type": "grocery",
-        "name": "Walmart Supercenter",
-        "chain": "Walmart",
-        "tier": "budget",
-        "ad": "https://www.walmart.com/shop/deals",
-        "note": null,
-        "lat": 33.31968,
-        "lon": -111.68965,
-        "addr": "5290 South Power Road",
-        "zip": "85295",
-        "phone": "+1 480-988-0012",
-        "web": "https://www.walmart.com/store/3861-gilbert-az",
-        "hours": "06:00-23:00"
-      },
-      {
         "id": "w406371234",
         "type": "gas",
         "name": "Valero",
@@ -36916,8 +36996,8 @@
         "lon": -111.8413,
         "addr": "847 North Arizona Avenue",
         "zip": "85233",
-        "phone": null,
-        "web": null,
+        "phone": "+1 480-892-0107",
+        "web": "https://locations.quiktrip.com/az/gilbert/847-n-arizona-ave",
         "hours": "24/7"
       },
       {
@@ -37062,7 +37142,7 @@
         "zip": "85234",
         "phone": "+1 480-926-9006",
         "web": "https://www.samsclub.com/club/gilbert-az-sams-club/6605",
-        "hours": "Mo-Fr 10:00-20:00; Sa 09:00-20:00; Su 10:00-18:00"
+        "hours": "Mo-Fr 10:00-20:00; Sa 09:00-20:00; Su 10:00-20:00"
       },
       {
         "id": "w520254017",
@@ -38489,6 +38569,22 @@
         "hours": null
       },
       {
+        "id": "w838314814",
+        "type": "grocery",
+        "name": "Fry's Marketplace",
+        "chain": "Fry's Food and Drug",
+        "tier": "mid",
+        "ad": "https://www.frysfood.com/weeklyad",
+        "note": null,
+        "lat": 33.37677,
+        "lon": -111.72004,
+        "addr": "1465 North Higley Road",
+        "zip": "85234",
+        "phone": "+1 480-428-7180",
+        "web": "https://www.frysfood.com/stores/grocery/az/gilbert/frys-marketplace-gilbert/660/00615",
+        "hours": "Mo-Su 06:00-23:00"
+      },
+      {
         "id": "w838321559",
         "type": "grocery",
         "name": "Safeway",
@@ -39033,22 +39129,6 @@
         "hours": null
       },
       {
-        "id": "w1349483969",
-        "type": "gas",
-        "name": "Fry's Fuel Center",
-        "chain": null,
-        "tier": null,
-        "ad": null,
-        "note": "Save more with Fry's rewards points",
-        "lat": 33.35296,
-        "lon": -111.68809,
-        "addr": "3490 South Power Road",
-        "zip": "85234",
-        "phone": null,
-        "web": null,
-        "hours": null
-      },
-      {
         "id": "w1368189325",
         "type": "mechanic",
         "name": "Ice Creams Wheels & Tires",
@@ -39059,6 +39139,22 @@
         "lat": 33.35571,
         "lon": -111.68878,
         "addr": "3380 South Power Road",
+        "zip": "85234",
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "w1368195933",
+        "type": "mechanic",
+        "name": "Valvoline",
+        "chain": "Valvoline",
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.37509,
+        "lon": -111.72146,
+        "addr": "1375 North Higley Road",
         "zip": "85234",
         "phone": null,
         "web": null,
@@ -39089,7 +39185,7 @@
         "ad": null,
         "note": null,
         "lat": 33.28266,
-        "lon": -111.75484,
+        "lon": -111.75485,
         "addr": "3725 South Val Vista Drive",
         "zip": "85297",
         "phone": null,
@@ -39202,8 +39298,8 @@
         "note": null,
         "lat": 33.27839,
         "lon": -111.75809,
-        "addr": "",
-        "zip": null,
+        "addr": "3960 South Val Vista Drive",
+        "zip": "85297",
         "phone": null,
         "web": null,
         "hours": null
