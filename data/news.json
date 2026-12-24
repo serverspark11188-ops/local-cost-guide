@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-23T13:22:55Z",
+  "updated": "2026-12-24T13:23:07Z",
   "region": [
-    {
-      "title": "Republican lawmakers call on Hobbs to opt Arizona into federal school tax credit program",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZTUxdWgxeklEa1NSZWdib3BoOGk2TjcwZ2xEWGlrUk1LdjZuMEhqRUdpRjgxay1HQm5JdVd2SjdSX2tCZ1lPYktEYjNadlBNVENuM3NWNkVTbGVEUVVWLTFUMjRMbHdJVXR5RzBTU2FvSUo1YUMyXzY5S0xzYlpzVlRZZU1IR2Q5MXhuT0hnMklWMUZwM2FpUmhCTWE4RncyQXNNT2tZcndNRW9VZEk2ZjlqclZCR09OdG1kM2NkN2dfRmhpd3pJMg?oc=5",
-      "source": "KJZZ",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Arizona Senate GOP wants 2028 vote on cutting homeowners’ property taxes",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93MVZCQlR3SDVWNVZxOGRrdzlOeFl1enZxd2dIX3hORkpMOFkzVU1oTjJEYzRiZ05LcTdFaUJRSE45OXVQU29mZlR2dlRhdm1nUWwySExxRGdxM3JqaGlSTGdyZ3F5NGQyTThhOEduYVY1TlVFTGV5MENCa2VmQQ?oc=5",
-      "source": "KTAR News 92.3 FM",
-      "date": "2026-12-22"
-    },
     {
       "title": "Are Arizona film tax credits an unconstitutional gift?",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZGhfWU9BRE00MjZWUlc2bXJiaHdGbjN3REt1UDMtRmVlNnRiYmx1cWZDTW53WEVZYmJRcGpaMGxoeFNyR3FneGhzYndKSnY2ZnVKS2ZNZnB2QjA0MWk4VFNZUWlZMUtFZTJNSnhtellkM3Ywb0pxSFV3OTFiWUFwWGtwLXZLZW9RWm9hS1JOenNZNXEzVk01dEpyZWYzQQ?oc=5",
@@ -20,15 +8,9 @@
       "date": "2026-12-22"
     },
     {
-      "title": "Arizona Republicans make last-minute push for Trump’s school choice tax credit as Hobbs holds firm",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPbVlTTGVlX2xOLVRHODhYMk5fMmZTS2gxeG1qc0E0OVBnMG85WDl4cUZsa0RJNXhiUnNLYkIyV2xLSFZWSG9xRWZJVXc3RkRjbmZfOEExeFZybXpSWTJoZklNVEsxTTlKUnQtdUJPRVQ0S1lGVEVHYUxFazVuOXlPc0N2QUZoVUFHVFJFb3NKaUV2N0t4alczT3hVN0xwZnVGRVFMbzRhR2pSQm9hY09PZ0x3ZnlHcGdYdUtkaG0yWllCZ190bWQtSG1IcmpKU2c4Y1lUbjdkZzZXak5zSnhPWnNQYWVVNXRybmVkdjdVYU9kSEh0UG1ienpCaDF5SzEya3d4R3ZVcGJVOWs?oc=5",
-      "source": "12News",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Arizona’s $125 Million Film Subsidies Suffer Legal Blow",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb21oMGpjb3NTRXdOZGRuMVNvcC1Xb251aVM0el9oWVBzYXM0UW52WWk1bjdJVi1uV3VrQ2FNTmtwb2RsREtLVW5BbDhkdnZMQUxwa1Y4bFRRNzdCcXBGOW85RllNdUFKMVdrVU0yOHJXTGhhMUhpd2hZRFRKbFFTSVp0eHgxd2pnanJ1ZzlTSXd4ekk?oc=5",
-      "source": "Goldwater Institute",
+      "title": "Arizona Senate GOP wants 2028 vote on cutting homeowners’ property taxes",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93MVZCQlR3SDVWNVZxOGRrdzlOeFl1enZxd2dIX3hORkpMOFkzVU1oTjJEYzRiZ05LcTdFaUJRSE45OXVQU29mZlR2dlRhdm1nUWwySExxRGdxM3JqaGlSTGdyZ3F5NGQyTThhOEduYVY1TlVFTGV5MENCa2VmQQ?oc=5",
+      "source": "KTAR News 92.3 FM",
       "date": "2026-12-22"
     },
     {
@@ -38,22 +20,40 @@
       "date": "2026-12-21"
     },
     {
+      "title": "Court rules that foes of Arizona's film tax credits can argue their case",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHI5UFpsbHhCRmwwYU4tLUhoUTF2ZFI2WnZ0and0MmlnOTBoSFppVnVhYW5TX2FuSHg3TXFxb3gtYWZMYjhibE9MUFFQQW1ScjJhTlZIZDZBWkR1aXFMNUFkQndSVDZUeUF6Nk1LVUI4OUY1MzZnU1p1T01CMFJ2SlNvVFltRXJveGhiMjkxY25IMzUtN2llSVJ2M0w3bE9HSDBSdWRhTHRKRk9u?oc=5",
+      "source": "Arizona Daily Star",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Republican lawmakers call on Hobbs to opt Arizona into federal school tax credit program",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZTUxdWgxeklEa1NSZWdib3BoOGk2TjcwZ2xEWGlrUk1LdjZuMEhqRUdpRjgxay1HQm5JdVd2SjdSX2tCZ1lPYktEYjNadlBNVENuM3NWNkVTbGVEUVVWLTFUMjRMbHdJVXR5RzBTU2FvSUo1YUMyXzY5S0xzYlpzVlRZZU1IR2Q5MXhuT0hnMklWMUZwM2FpUmhCTWE4RncyQXNNT2tZcndNRW9VZEk2ZjlqclZCR09OdG1kM2NkN2dfRmhpd3pJMg?oc=5",
+      "source": "KJZZ",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Arizona Film Tax Credits Dispute Partially Revived on Appeal",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNmVCZUU3Nmt3MnRDekxOWEhLT3J0bjFFQTVQNWo0Nk1CalNRdUhEN0pHaDhMT1hxMmpUU05tR0phRmw2WjVNbmNoXzZHZ3ZiaktRaEhKV3dKZWJSdGRSRnFvYnM4aC11WFB1QzhaN2ZPQng0b2V2V19jRF9GVGp0MVdyMUk2dnh0MEx0QkFtTElZUWZ5SHpLT01mM0RUdUgtSzR3S2dILVJKTzNFNlZIS0xnNA?oc=5",
+      "source": "news.bloombergtax.com",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Arizona Republicans make last-minute push for Trump’s school choice tax credit as Hobbs holds firm",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPbVlTTGVlX2xOLVRHODhYMk5fMmZTS2gxeG1qc0E0OVBnMG85WDl4cUZsa0RJNXhiUnNLYkIyV2xLSFZWSG9xRWZJVXc3RkRjbmZfOEExeFZybXpSWTJoZklNVEsxTTlKUnQtdUJPRVQ0S1lGVEVHYUxFazVuOXlPc0N2QUZoVUFHVFJFb3NKaUV2N0t4alczT3hVN0xwZnVGRVFMbzRhR2pSQm9hY09PZ0x3ZnlHcGdYdUtkaG0yWllCZ190bWQtSG1IcmpKU2c4Y1lUbjdkZzZXak5zSnhPWnNQYWVVNXRybmVkdjdVYU9kSEh0UG1ienpCaDF5SzEya3d4R3ZVcGJVOWs?oc=5",
+      "source": "12News",
+      "date": "2026-12-22"
+    },
+    {
       "title": "Arizona Proposition 130 (2022): Consolidate Property Tax Exemptions and Let Legislature Set Amounts",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPazd5X2lDSTloRERtVXI5ajFZZjJaTmdzR3JnTVF6YlI2NExrQkxpcDRBbDBrVG9kVElzTWVvUDlXenMtUEdXSzZHRno3dlNqUV9LME9IZVY5QU1WU3ZoYmhqdHY1QkNrbFQ2YTlJRHc4RTVvSFc2WFVwR1lLemZENFVYMmxhLTZQSVcxTQ?oc=5",
       "source": "MultiState",
       "date": "2026-12-18"
     },
     {
-      "title": "Arizona Film Tax Credits Dispute Partially Revived on Appeal",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNmVCZUU3Nmt3MnRDekxOWEhLT3J0bjFFQTVQNWo0Nk1CalNRdUhEN0pHaDhMT1hxMmpUU05tR0phRmw2WjVNbmNoXzZHZ3ZiaktRaEhKV3dKZWJSdGRSRnFvYnM4aC11WFB1QzhaN2ZPQng0b2V2V19jRF9GVGp0MVdyMUk2dnh0MEx0QkFtTElZUWZ5SHpLT01mM0RUdUgtSzR3S2dILVJKTzNFNlZIS0xnNA?oc=5",
-      "source": "Bloomberg Tax",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "How Arizona state lawmakers can address massive drop in SNAP enrollment",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUzVHYUpRNUh4OWgzSXVkTnhwcnFhOFFVUzFhNENpUnUweXoxR2hROWdkQWstdUVLMDFPelJsWXh2cFljbTdmOXNLZGRVVVJDUmJITVNuQzZfMlo1OUNOa0YzNG84MERyajJiUG14QkVnV1JhS2dYMklBU3VtckhrdzBCcVZsS2Q1U0Fwc2czVjQ5cENZVHZxZngwVjRXaHRRUFZhX3V3aw?oc=5",
-      "source": "ABC15 Arizona",
-      "date": "2026-12-23"
+      "title": "Arizona’s $125 Million Film Subsidies Suffer Legal Blow",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb21oMGpjb3NTRXdOZGRuMVNvcC1Xb251aVM0el9oWVBzYXM0UW52WWk1bjdJVi1uV3VrQ2FNTmtwb2RsREtLVW5BbDhkdnZMQUxwa1Y4bFRRNzdCcXBGOW85RllNdUFKMVdrVU0yOHJXTGhhMUhpd2hZRFRKbFFTSVp0eHgxd2pnanJ1ZzlTSXd4ekk?oc=5",
+      "source": "Goldwater Institute",
+      "date": "2026-12-22"
     },
     {
       "title": "Arizona Film Tax Credits Dispute Partially Revived on Appeal",
@@ -62,9 +62,9 @@
       "date": "2026-12-21"
     },
     {
-      "title": "Court rules that foes of Arizona's film tax credits can argue their case",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHI5UFpsbHhCRmwwYU4tLUhoUTF2ZFI2WnZ0and0MmlnOTBoSFppVnVhYW5TX2FuSHg3TXFxb3gtYWZMYjhibE9MUFFQQW1ScjJhTlZIZDZBWkR1aXFMNUFkQndSVDZUeUF6Nk1LVUI4OUY1MzZnU1p1T01CMFJ2SlNvVFltRXJveGhiMjkxY25IMzUtN2llSVJ2M0w3bE9HSDBSdWRhTHRKRk9u?oc=5",
-      "source": "Arizona Daily Star",
+      "title": "How to get food assistance in Arizona, or help others",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbml1bnc4T2hsYnVhR3pFRlk1SERHWVVPLXJ4MDlxRmxoUjRHdkZQU2JVZGZWUnp2TEpkMHFBS19yYmdBNTl6VXFjWUNJNXVFYkRwVzdDNXVLRmRmT2NyR3VlN2VmZ0MwYnN3bUEtU09fOUVmTnVRRmdBLXFfUDM5czRDOTR3X1lNeGpWOUxSU0ZlV1ZudVhR?oc=5",
+      "source": "Copper Courier",
       "date": "2026-12-21"
     }
   ],
@@ -101,19 +101,13 @@
         "date": "2026-12-07"
       },
       {
-        "title": "Phoenix’s Tax Break For Luxury Apartment Developer May Violate Arizona Constitution",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOGNMdG80N2dLV3dYR2hCQk5uZm4yQlB5Si1XTk4wcnlDdW1sZVg2TllVd0RiWUFhQkRUWWZkSFhzeU1DWEZyVUU3YTJyNlJEUGVGRWFsdk12NTZlYjBQWmU3Q1U1cUZjMlRMeG1HZVBPS3hDMU5UM2RKSFBBVkxxUWxDbXBoQndOekVUOUpYdk1xSDdTRkYtaG9tY2tRc0YwdnNfeUo3LW5fUWw4UkZPNURCLUk?oc=5",
-        "source": "AZ FREE NEWS",
-        "date": "2026-12-07"
+        "title": "News | Phoenix-area land parcel sells for planned build-to-rent community",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdXdZS1JudVJEZmpHd1ZBVmdRQVFzMnUwSHdnaWtHWGpNdHlTa2ZNbzJQSGE2Ml8wQnh3QjZ5YkgzbmtJS0JVeTRKQlVuZVBDSFRUVnNKRTctRTl0ZDlpcDM1UHhaN1dsTUVxQmRyNFJrTTJsY2VHYktSSFBWckVJMXRMUHZrNGRUdWI3TTRiV3ZyZmRma0kyQnhmVFZPRWFfSXlRdDZhWkpqY0Nq?oc=5",
+        "source": "CoStar",
+        "date": "2026-12-10"
       }
     ],
     "mesa": [
-      {
-        "title": "Mesa wants to become East Valley's next nightlife destination",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaVRKM2FzM1hLQ0RQRjRzVDlFUE5LZFphcjhtZ0JzTkp5NkI5WWNjY1BDdVFZQWhWN0xlejdsNWc5OUozcmpUNWRGRjc3UTUwNm80WUFUN1llRFBWTFQ1aWJTMDVRRXNILTZhMkJBWFMtV1RhdHhKTG1zdDBrM0FHZFphSGt2N180MXNXT2JJaU8zS2NVYjFEWEhnR1F5WFJET3luUFRlRQ?oc=5",
-        "source": "Axios",
-        "date": "2026-11-16"
-      },
       {
         "title": "Mesa ponders mega-project tax reimbursement",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObHRMaUpsckotLWtfWFZrc2phVlI5dHhFQUpwUjVXX1pDcTJrSnNSMEV6TzU4N2hPMUdqVUJQNmNWdDRnMEVuVUNpbHBPZWFWN1VMN094MWU5eDU2M2dCbHMzTTZ3Vy1CUE9EWG9DWUQ2QnF3amxycXc2NExBdE9SR0RndDJVVzRvYnhpbW9wc3YySTBZejRFX3RjZGNhVXBmYU5JRUNOOHVkT3RiakptYUM4RXhTTE00ZkQ5ZmRPUHFvNEFiNWhCaw?oc=5",
@@ -147,10 +141,10 @@
     ],
     "chandler": [
       {
-        "title": "1441 E Germann Rd # 17-2235, Chandler, AZ 85286",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMHdVNWhvc0JuTndfSTE0T2kxbF8tODhKMDB3MktBaUlwMjFQd1pBZmMyWmtTZ01kby0yZ2p1UmE5WXhDeGUtbHJ5NF9QY0tKeW10X2ZicGRNdVhPZjJ4alhGMGpqWS1LaHFkYlBVNU5TeW9jQnZQOHZaUERMcVdtSDZ1MzJRSklfem5aUU5TRTZlWWY4dEFmTXRKVTI?oc=5",
-        "source": "Realtor.com",
-        "date": "2026-12-19"
+        "title": "See where some of the lowest gas prices are in Chandler this week",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM2I0XzdITFFlemlNTXBwbkVRdUtTUTQwUThtNFdaNHZFUHc0RUtpM1BKUUU0UkJySk5pT3VneGdYcHl3MXZTQ1ZOQWdZbHpXYkVLaUxMY05EbXVMc0Ryd0N2aUQtNFZsT2ZhSm9qYmo3TEhvV3U3cWdKSEdqSkIxU2JxRWpqaWdONFdRNzJKOWtsVHA5Vm5RMmZ1dGhwbzNyT1p0Vkp4X0RsRTFDYkpFQjdMOWQ3bnplSnJnX2VocXRGQkhJamp3?oc=5",
+        "source": "www.yourvalley.net",
+        "date": "2026-12-12"
       },
       {
         "title": "Chandler City Council approves Budget and Capital Improvement Program, lowering primary property tax rate for the 11th consecutive year",
@@ -159,28 +153,22 @@
         "date": "2026-06-26"
       },
       {
-        "title": "See where some of the lowest gas prices are in Chandler this week",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM2I0XzdITFFlemlNTXBwbkVRdUtTUTQwUThtNFdaNHZFUHc0RUtpM1BKUUU0UkJySk5pT3VneGdYcHl3MXZTQ1ZOQWdZbHpXYkVLaUxMY05EbXVMc0Ryd0N2aUQtNFZsT2ZhSm9qYmo3TEhvV3U3cWdKSEdqSkIxU2JxRWpqaWdONFdRNzJKOWtsVHA5Vm5RMmZ1dGhwbzNyT1p0Vkp4X0RsRTFDYkpFQjdMOWQ3bnplSnJnX2VocXRGQkhJamp3?oc=5",
-        "source": "www.yourvalley.net",
-        "date": "2026-12-12"
-      },
-      {
-        "title": "How rising gas prices impact business at Chandler Driving School and tips they're passing onto students",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZ2VFSGRtTkU5V2o5Z2YwZ3VoSV8tTjBTNmN0UjJhN2xVeFNyTTdEdUl1UF83ZzJoOTROa1lXQkdadV9vZ3oyVXg2Q2xXYkoyUEhIOWNVeDRiQWtlbHFZc2xnVmdPWDJIbFRseW1haVFuS3JCdWNKUWlDMV8wZWR6RDdOT2s4YlBMUTBYUUdiTG93VW1WVURLQXJNV3hoUmNKVlhDMXlpaXh6eUM5S2Z4ckhweVh0RUh3THQzX0VpUjh1X3RMLWEycjMtYV9YbTVNTzNwQ1N5WEZSaTdIWnE3amJEVGF1dw?oc=5",
-        "source": "ABC15 Arizona",
-        "date": "2026-07-24"
-      },
-      {
-        "title": "Chandler City Council approves utility rate increase for residents",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdGpOX0ZPLTh1TExtMVhlV3VxWUFTUTQ2SVgzSWVPM3I4eTVtVlJnWUZicDl5Z1hDMjlNUXEtVWdyRm1lN1E5UWdJdFRqaGp3SHJHdl9tN3NNZVRGaV9KeFQ5ckxReURRS0N4dU9aOWVHTktPQVFPZTdRWDFPODlYX3E1VlNTTFczMFM4aG42SVcteEVQSjBYN0VhZFhvd3U3ZTl5ZnlxanpEb0lSRFVnWXUwc2pBZzlDQlhYWkx3X29ZemE2OHRQZUdHS0ZxVThkSndqdWQzX2FWMnNXZUE?oc=5",
-        "source": "12News",
-        "date": "2026-10-16"
-      },
-      {
         "title": "Arizona Supreme Court rules in Chandler’s favor in RWCD water case",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSEEwbDVwc0M0bHhqMXV2RVdlWFRQNlZoZWZLQzRycTNNREUxTFhlVUt0aVBJYlNxNGdXYThCdWZ2U1U2SFBPTWU3elZfa3F6YTNiTkprbFJZOUQ4ZU93OXlFX3RSXzZiaW43RWJ0c3JDVm0yNVBFb1Q2bjVVZzFBRFJTeW1pR1RDeEhaUnU3ZmN1bHlEZUFKZkJ5dlFfcEk?oc=5",
         "source": "City of Chandler (.gov)",
         "date": "2026-04-29"
+      },
+      {
+        "title": "What do gas prices look like in Chandler this week?",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSVdCTGVLdmVKTjdzU3N0c0tZNkhqQlBTYndUekZsNjhGcnEzV21wM19sOXVwYTBwXzNQNWozTjdxMVFjd1IxS1dzTE1WSW1HOWVWX1p0a1pFMGhTeDZudHNhWW9xUzlHM2RLNEozdDhkOXljcVE4SWwxM1dZeUhNUXJidE1vYzRra0lWTXdNdmc2MjRBbkdr?oc=5",
+        "source": "Your Valley",
+        "date": "2026-11-28"
+      },
+      {
+        "title": "Chandler wins major court battle to secure water future",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaGgyR1VnelIzeDdlbl9IcHRHdU5QNHlaRVdESVlPeTZQTjhkZ3B2YjJZNWI5R29nTmlRTGlzNTlhS3Nod3pKM0prUEZMUkR1elBJUzMtMVJKbHdhV3d0X05UQi1hMnM2d1dTM0ZnbHFHVUNfY3hzRXpCTnNZTlc1ZWp2MXk0ZnpiMzJRdmZaX3drejJQNElzME1yUHNZX2R6ZDI4dGdHbzlrem1SczQyaEJvemJGTkI2OHc?oc=5",
+        "source": "azcentral.com and The Arizona Republic",
+        "date": "2026-05-02"
       }
     ],
     "gilbert": [
@@ -197,6 +185,12 @@
         "date": "2026-07-21"
       },
       {
+        "title": "Rising water rates drive Gilbert Town Council election results",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV01uOU8zcnlEWVRHSnV2V3dJZlNJNXcyNUk0OFk4U21WVlZ6MHZCOE5YVXk1cHBvbEJydjVBVkk4YnJMVlVMSGY0SVhDSmNJR1ROckM0TW9VOTRHRnpCNGQ4OThNR1o3Zkw4WkdYblVPU0VUZGxNWnZtZ3pLQW5uY2RkX0p3NmkyZnlmek5xQ1hGQWFKRUlabk9MRTjSAaIBQVVfeXFMTnhKRUN4c2d2UXlMMElXb29tTE1HX3NiWVlTMnlpMU9uV3FOTVRmY1N5WEdyaUtBY2lKV1YwU3ItNkFuaC1xNFQ5WUtCWXdRMThGZjFsTWpiYzZKTERIMmhwN0dHdnlZRzRacGhZMG5WMUFhWmlXTTVqRjJBWWlVYlNTZ2NwZFI2YnNnanJlM2haR1JjcExoWkFzOVh3Ui1IVTBB?oc=5",
+        "source": "FOX 10 Phoenix",
+        "date": "2026-07-22"
+      },
+      {
         "title": "Gilbert voters appear poised to sweep out Town Council incumbents after town imposed high water rates",
         "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOUENiallLcmh2NllWUlhrdVhqeFcxcko1QVlGZTZ5MzNYQkRRUjdBU1cwN1FxZGVjWmRUaEJ5b05fV2RQakNJYllFT0JlUWlYeHJfMTlvSGpydS1sUjk4enQzOVA1VFN1V180OVNUSHhhWThsVFZFMFhNSmZ2d0dCU2tWWGdVdmR6U3FIajQ1cUppMjVONjJyQnNRS3JaTEhwNDRVakxkSHlEREhLMXpJZlNoSXVlNXV6Q253UmtsSTV2a3ZmYWhwLUExNGs3c0s2MHpDTnNtUWRqZFdsVlNqN1JiaGozSE5sN2w0Mm8yZDRzQmN1NXJLU0xRM1FoYkVxa1prYlVzeUt1cUFmYW5WODRSbw?oc=5",
         "source": "12News",
@@ -209,19 +203,50 @@
         "date": "2026-02-17"
       },
       {
-        "title": "Gilbert’s Pickleball Tax is Illegal – Goldwater Sues to Stop It",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVWxNN0g5Z2lfYlVLNnk3dmladXFOZmZlUWdZYWlmYVNHd0lyVUN1WURkUHZzZXMzMU0yZ0U4dGlGcjlGNWY0QTFMdGZETXZPbV9tVU5fQ0w0WTFrVHgyUDZjQ2NaNVpvaFhITlloVmsyT0wzM1Q4WUY4VnI0QVVJdUVzWkNCaG0yTGdQN2V0eFRCOXp5S09pNVNmSmE?oc=5",
-        "source": "Goldwater Institute",
-        "date": "2025-01-07"
-      },
-      {
-        "title": "Rising water rates drive Gilbert Town Council election results",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV01uOU8zcnlEWVRHSnV2V3dJZlNJNXcyNUk0OFk4U21WVlZ6MHZCOE5YVXk1cHBvbEJydjVBVkk4YnJMVlVMSGY0SVhDSmNJR1ROckM0TW9VOTRHRnpCNGQ4OThNR1o3Zkw4WkdYblVPU0VUZGxNWnZtZ3pLQW5uY2RkX0p3NmkyZnlmek5xQ1hGQWFKRUlabk9MRTjSAaIBQVVfeXFMTnhKRUN4c2d2UXlMMElXb29tTE1HX3NiWVlTMnlpMU9uV3FOTVRmY1N5WEdyaUtBY2lKV1YwU3ItNkFuaC1xNFQ5WUtCWXdRMThGZjFsTWpiYzZKTERIMmhwN0dHdnlZRzRacGhZMG5WMUFhWmlXTTVqRjJBWWlVYlNTZ2NwZFI2YnNnanJlM2haR1JjcExoWkFzOVh3Ui1IVTBB?oc=5",
-        "source": "FOX 10 Phoenix",
-        "date": "2026-07-22"
+        "title": "Gilbert Public Schools seeks voter approval for $136M bond",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTG03RTNOc3Y4enBCUEhwNkg4emFjOWtpckFpQXpEZVV4Tjkwby1BeVR2Z1BxU0RTcGZ5X19VWVRPcG41SWtjOUN3M1drN3BRSkJYeVl1RmJhcjdVY0NmaUxab1YxaW5jQkx4UFo5c2FKSW9acDQxODBZbzcwZGRxODZyUW14THFrXzdZUGtMQ3ZEUXU3djFXcUdmRFY4a3NJ?oc=5",
+        "source": "Your Valley",
+        "date": "2026-10-07"
       }
     ],
-    "scottsdale": [],
+    "scottsdale": [
+      {
+        "title": "They'll Retire From Des Moines to Scottsdale for the Winters. Iowa Stopped Taxing Their 401(k) and Pension in 2023, and Arizona Will Tax Every Dollar",
+        "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNN0NnZkhSOGxaQWtEWWZubnFIZ2RpMDNEXzlxbEo0eGRVQUxzQ29idDFqMWxLT19VNDBTQlU3eHppU25ldnJNSHFCbjRxeGxJNkVMZXVDS2FwMnJLTG1DWjI4M29uQjd2b19BMV9Oczg1RHo4SzZ3bUJranA5UzUySElMdV9scUxHa0VQOVVTVHNrQkNoUE44Q0d6Q05HSXFYM2syaTloRGhrY3V5WmN0ZUQwUG5TUWw1cVZ0WlNMdGZMbVBQc3ZIY3ZFNWpsMDJTY1V5UzZzM0dhMFg0OVQzRnJCSEtlOHNrLTJXajI1Z0hSMHU3WnBBaVU4eGt0S2VVSnpKeWkxdWVacFVFam44OENjbjd3ZjVJQXUyMW9Dd1E?oc=5",
+        "source": "24/7 Wall St.",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Arizona Court of Appeals: Scottsdale’s Voter-Approved Tax Increase Was Not a “Referendum” Subject to the 60% Supermajority Requirement",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOOVNIU2duLWd4aDFsU3JoYm9rRlVFNHFpSGRSakZwVTlmaVctdlpURnh5Sld3UkJBVURzWEhSMUtfMWJHeWU0RkRTZm1vcUhVaVJQZzBhY2tkVFFmYXAxeFh5WE5VZjBtZE9BdERETjlZX1I3b3Vabm5Xc1BqNWNQbmdFa1dKVlFhTU55ek4wWThSOXg2M2RwZXl4akpTUXFXWmtWU19SbnVUMXJjMmRDUHNmVzFCVmEzTkYyRkFuQVdHQWJqLUUtUGFtU2Vic0RFaVBkQUpzMEVYdFFlZkw2cTRDVUpyWC1wb0lGQmRObzA0ZDRPRW9Z?oc=5",
+        "source": "Snell & Wilmer",
+        "date": "2026-11-05"
+      },
+      {
+        "title": "Scottsdale deemed best place to rent in nation",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVjl2cGZBak42UWt2WWxNWGY4RFdHLWNCUkZVWlJwVEZ3Sm9uYjBQSWgzM3RwVldoMjlBUkhraUdqZGRnRHcxUWpHcldjWUp6YzN0NmhjQndaZ2o4RjBhcVpzMlZ2R3hwRk5UX1NONElzTm1aNElnRDJsT3NULWZoWnhhMGpaSG93OFAyWWx3bWlvQ1h3djQtcmhDbTlQWnpmUlotOFRBUkZlZHVENjAtWVVpdmFyUS12LTloVG9EYjJQMTNHcEUxLV9iVF8?oc=5",
+        "source": "scottsdale.org",
+        "date": "2026-07-25"
+      },
+      {
+        "title": "Scottsdale's Parks Are Getting A Makeover With New Tax Funding",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNejRDWF9xRG5jODRYUE1hcHdfQjZWQ191TUlwWlI0UkFzaXdIeHJyMU5qSTl3REhjTDctYUVmdVJlVDNaVE1kSFhUNzYzbGFRa3Q2X2hsZFIybDhVUmVXSGxPamRTNXMyWGdLMVZicm9yWjZkLVh3Yk92ZGx3aGJta1NGbHVpbVltVDJ4d1NqUWo3SnZYR0E?oc=5",
+        "source": "Patch",
+        "date": "2026-07-29"
+      },
+      {
+        "title": "Scottsdale tops nation for best rental market",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hcDJFTVBwczVCel9OaU9JWHVfS0x3VEVVQ2xTR0hBX18tenBQb2x3SmtFVEJHeFZVdXczLTY4Y2pkMVJDUmJvazQ4UWE3ZUJ6U2NqQXFhTHRfQUllUDhrTk16aHkybDZMd1h4cHh6OA?oc=5",
+        "source": "KTAR News 92.3 FM",
+        "date": "2026-07-08"
+      },
+      {
+        "title": "Forget Scottsdale. Here’s Where Your Retirement Portfolio Actually Stretches Further",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNM2Etck4yOXlBTHNfN1hlQ3cwOXNPZG5nVkU4ZjV5M1AzTjVZbzlpdnJWdkt4bEE1cE9aSHN1c3lWS1VDTzRDSUJvNUk5ZmNlWWZydjlSNkJRWVIxYlZYb1gwMVBhNER4VWhnV3JOVUl6RHNPSF9XcERCak42QXczampyTFVBWFlIa3BpaXF1RERIYWM5NDM3NW9QYUpXb1RIdHF2VlFoS0daVUZfbDhoWFFaY2NaWTFxR3FycXdaTk9oUXhpMTFScFNna0drdw?oc=5",
+        "source": "24/7 Wall St.",
+        "date": "2026-09-02"
+      }
+    ],
     "tempe": [
       {
         "title": "Tempe searches for solutions to $25 million budget gap after sales tax proposal fails",
@@ -300,10 +325,10 @@
     ],
     "peoria": [
       {
-        "title": "Peoria forecasting conservative budget for fiscal year 2028",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSVlUYi1jeFJiOVFfMy03WUhUWWFObkxSN29OUUpVTmV3QWJiaFAtcW5aVVg2dkU5ZFNPSTEwY0hBVHJzVTZKRHRZdTlfRkt6Vndya2hFMDN3M2tZZHRFeFJzUVFKRFVlUGRUWDZ0WldHUWQ0N2ViNTQ5X3RFcHloV09NUTdZRTJmdHA0VE00Vlp0ZXNiUTNKUUhCTUhkaGQ4NVc4M3BIS3V2Z1g1em9DSklhVjN3Y1B4LVZNYw?oc=5",
-        "source": "www.yourvalley.net",
-        "date": "2026-12-19"
+        "title": "Pursue financial assistance in Peoria through Maricopa Promise Scholarship",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTXlFOHpEZ0Q0bUNyWmV0SDFkS3hWcHlOYnJDc18yMFp6Zk41Rll4U1I2Vk9rcXlDRGdOU3JBVmxmbXc4ZUJNLXBDVjQwRGUzYm52MU1qd0VhUkhuaTRTaTNFSkJwdEhPdUhVczBKR0RYV0VObDI0WFV6Z2hvTm5oODNKV2YweXNOUG82LURaNkxJTDhLbkdhWHBRS3dWYW9venp6R1ZR?oc=5",
+        "source": "yourvalley.net",
+        "date": "2026-10-26"
       },
       {
         "title": "Peoria School District's budget override back on ballot",
@@ -350,16 +375,22 @@
         "date": "2026-09-29"
       },
       {
+        "title": "Estia at Zanjero Trails opens build-to-rent community in Surprise",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObzlma19xbjI1eEpYaEdKRzJLR0N1Y1UxZlBtOXhEX09GQVZzRXZCX3dvSUc2RXFQQUdtOHd0TEc2YUp1OEJYUGp5UU81ZzlqbkxIdzhGQVhUaVFzSzh6WTExQXVLYlJZSDNTLVVHTGR6ZE9sSjlHMHdwMzlpMDMwZGM0dl9yMk54c0lmVmdlbWlNUDU1am9MNmllazZKQUZmbEh1Ng?oc=5",
+        "source": "Arizona Digital Free Press",
+        "date": "2026-07-17"
+      },
+      {
         "title": "ICE scales back Surprise Az detention warehouse plan from 1,500 beds to 542",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qcmdoWkNoVWtWQmxCSGkxWDVqOWVVNjFrSEtQZXFtMFR3bWJvcU5DS2x4M1YxTHJQZWtpblkwWWxqSFZSLWFkZWhMSVNweDZzd0Rvb0V0V0wtQ0FPYXk2blZoQzh2OVpuX2VTQW1FcE5MRkVGVkNHa1lLeDVGSTg?oc=5",
         "source": "Tucson Sentinel",
         "date": "2026-04-18"
       },
       {
-        "title": "Estia at Zanjero Trails opens build-to-rent community in Surprise",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObzlma19xbjI1eEpYaEdKRzJLR0N1Y1UxZlBtOXhEX09GQVZzRXZCX3dvSUc2RXFQQUdtOHd0TEc2YUp1OEJYUGp5UU81ZzlqbkxIdzhGQVhUaVFzSzh6WTExQXVLYlJZSDNTLVVHTGR6ZE9sSjlHMHdwMzlpMDMwZGM0dl9yMk54c0lmVmdlbWlNUDU1am9MNmllazZKQUZmbEh1Ng?oc=5",
-        "source": "Arizona Digital Free Press",
-        "date": "2026-07-17"
+        "title": "DHS addresses costs, concerns about ICE detention center in meeting with Surprise officials",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeC00dVJiemtSX2NIak5TdUhjX2lwaGVYSkpKMW53cUxuNzhCTm5tOWFxLVY0RUg4NHhVTFFlT3hsNU0zZk1ETkN6QWE3WDdtb0t5bi1rY0xaSnUyNDhQdEZrUHhZZER2U0hWbUZxcXpQRHJueXlmcnhjUXc2UVpNWnVZREs5dHNneGxVSkhJelBXaW9SSXE3dGdDdDdpZENrR2dXbGNDMUk1SU5SZ0g2b1laVFlPUXFrVnd4cDVwYWhLaVFrWG1JejRqOFY?oc=5",
+        "source": "KJZZ",
+        "date": "2026-03-23"
       },
       {
         "title": "Estia at Zanjero Trails opens in Surprise",
@@ -392,15 +423,21 @@
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNmlycXRTWkY5a0VRclhnampWbG5KMGZXMV9JYlZNbFRZMi1HbDlpMmhyZ1VoZFlUUi1pVXhMeGV4U1Ryc3ZMV004TGhkZ0ZJSU90QV9SSk5QU3pCRDI4dnI5MkVZOUZnVjZackhlUmx6SzN1VThQSGlSZEJJYTZwWg?oc=5",
         "source": "Racine County Eye",
         "date": "2025-12-30"
-      },
-      {
-        "title": "Thanksgiving travel: 73 million Americans hit the road as Buc-ee’s in Goodyear draws holiday crowds",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWEJhVUt4Z1lQTHpzRDJqM3hJOHN4Tm1XMTNIOFNFVE9nSWFQZ1hLNlV5SFlxbjBGOW4tVnBvVUJ2NjdNUTR3ZnlEcndnZmpTUUt0dU04cmQ5UUNmeFRyUFlldDVXXzFHcnJxTmNZeS1MMWhwSUJyVUFLYnNoVjhoQ1J2VDZPNEk0VkZTS3gwaURvYl9RV05BbHRvV0w2QlJ1WDJvejROdFFreldIU3RYQ2JzUTNaVFhScmZoZWNn0gHDAUFVX3lxTE9uUnNra2lxTmEwaDgzLTh5VEdHdWtMMjA0eEoyZFM3bWJNbVBBVk9fc3JmclpDeUp1TV9ZaXJpVExyTkpWbExnZjhRZk1fWjc2WUpFbnluN0pHZUpkTnl0OEl2V3I0VkZoWnR6NF84TmtNWW1wVU44X1d3eTY1WTROMnE4Mllfd242VFFvNUwzTUVvOEVvT2V6RTVfOHN3Yk5Ya3NNVFI3dzFGeUdRZGk2X3NXVkhCTjNqZVI5UjlJdmwyQQ?oc=5",
-        "source": "FOX 10 Phoenix",
-        "date": "2026-11-25"
       }
     ],
     "avondale": [
+      {
+        "title": "A New Leaf, Avondale open temporary housing program for families facing homelessness",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUUVuelhzUnBtd19XQ2xENC1LcU1kT0dPVXQ3UnZILVdIaHlXaDBsS2QzT3N6Z0J3QmptSkNSLS0xTnhJbEVYbFE2SWI2TW1vUWRxSHo3RXdfTFVjZmFBMGI1ZnAzT0xIY3kzWUlXUFF1S2Ixd0dQbVFTOEhkd1ZaLUE1dDNQWldRb2JDcEdvaEx5T1NudVNGUmJQSlhNLTZ3QUpzUlBzS0ktdXZyMmNpaWFZdVAxSDA1VkZDTg?oc=5",
+        "source": "Arizona Digital Free Press",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "JAG Receives Grant from City of Avondale at Contributions Award Ceremony",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBhcE5pYk0tNnZYYVlEY1pYdUFUVFdqZlZIeDYwOTd6anVXQXJwS3pQTi1IR1dlNFRoRHVJ?oc=5",
+        "source": "Howl.link",
+        "date": "2026-12-22"
+      },
       {
         "title": "Dominium Expands Greater Phoenix-Area Presence with New Affordable Housing Community in Avondale Arizona",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NckoteXJKX2YzT0hQTDNTVm1SdkhmLVR5WWVCemloMkdBSHNSM1Y5SktmVW94N0hkcTJPd2k4Q3BORFY1LXFfcWdYUGxwWnJ3aHRhbDRmSzI?oc=5",
@@ -420,22 +457,10 @@
         "date": "2026-05-14"
       },
       {
-        "title": "2-year-old missing Avondale girl found in Phoenix; Amber Alert canceled",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMTAyZGVzRGw1MjlKZ2pNU1p5Z0RJb01xcU52YVdPbmVMNlgxWk1WZEJXWVZKX1gxX3dWdkFXSHc4Z0tYdkFWbWN1YmloREliSVpTSndXMVVFT1lXNjBYb09YbmZ0bm42V09jZFQ4Y25EX0JjWVNsMHFpWlREVjhCRU1UdnVRaXRwLUR2b2paY3A0ZzTSAZgBQVVfeXFMUGQ1amtqVEllNDNnbnhxQUVVNFJadUFIMWZMY1JCODJqNHI1RU5lQVpKYjdRdHFYRXZ6ZXlSWVdQWFRyMWFURkR4WGl0dDBTc05ZRjdPSFhlVlJlbktsbGVBclNqeFNONjBxZHlodF9mVno2Vlc1SUh4QzdyNkRaY203WElvLXU3bUViQTF2RlZZZ1Uycm9ldlY?oc=5",
-        "source": "FOX 10 Phoenix",
-        "date": "2026-02-21"
-      },
-      {
         "title": "Missing 2-year-old from Avondale found safe at Phoenix gas station; suspect charged",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMVkwUjNFOGFiQWdEUjExMll4aVk0SzgyakIwLVplZnB5TTlVX29ub0xPRUY5eERmWXU2Vk5MZnROQXB6UGlZckxHR1hlZmRhTHExX1dGVVA4LWdMT09hdnpQMjhrVHZJdTUwLXU4U25PVnAwZjlFaVEwN19rUlBlU3NjRkhaWTF0Qlpud0xLTEVIQmxPbWlzeEFOQ2h2TFFvSThpUDlUd2JWblgzamljN9IBxAFBVV95cUxPYmsxMDUwQzMxUWMzMnpKSnJfakpranN0OXdYN2N5clBadTRYSXpvc0FiRllKd1l2T0FORnA3ZjRSdUJac2xNOGhZZHRMWTR4S1VwQzVLaDJjU05TRFhkZ3JhX1BRWlRzYTlncU1HSDRpa1NhUEppNy1YV05JdmdRX1lQMEluV2Q5a1hPTThhV1I2QUdCbXBZSG1GWndldlBjRmpSZXlxejM2YkUzVHVqRjQ0dDNmTlJuckVoZy15OHpLeEla?oc=5",
         "source": "AZ Family",
         "date": "2026-02-21"
-      },
-      {
-        "title": "Mark Taylor Opens Ironwood Homes at River Run BTR Project in Avondale, Arizona",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUVBDRlN4cEZJWm5pMGJzYk52WTZtMGdlTWFFZEtWWmdzUWJKRG9idGxSWFRsQzhmWXdnTEVjRWxKTXp6dExxb1NBT0tGNHRIc3ZUbzg5cGJjX0IxUFVKM0NjWFdmWmU1eFo0Ump3eF9RSGdyWUtlb1FFNHpUakJXM2U0dnhiVllfbTJaTnVnX293d0ZmTjRxSlhLa2NmTm52ZFgxTVhEcVhvdmNSSjNGenRybUNKeDMzOGtz?oc=5",
-        "source": "Multifamily & Affordable Housing Business",
-        "date": "2023-10-10"
       }
     ]
   }

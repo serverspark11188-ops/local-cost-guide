@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T13:22:55Z",
+  "updated": "2026-12-24T13:23:07Z",
   "cities": {
     "phoenix": [
       {
@@ -52433,6 +52433,22 @@
         "phone": "+1-623-546-4085",
         "web": "https://local.pharmacy.albertsons.com/az/surprise/14551-w-grand-ave.html",
         "hours": "Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su 09:00-17:00"
+      },
+      {
+        "id": "n3077135603",
+        "type": "gas",
+        "name": "Chevron",
+        "chain": "Chevron",
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.63828,
+        "lon": -112.32437,
+        "addr": "",
+        "zip": null,
+        "phone": null,
+        "web": null,
+        "hours": null
       },
       {
         "id": "n3254892736",
