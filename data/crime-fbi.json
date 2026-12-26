@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T13:13:57Z",
+  "updated": "2026-12-26T13:09:32Z",
   "from": "2025-10",
   "to": "2026-09",
   "state": {
@@ -16,7 +16,7 @@
       "population": 1688662,
       "from": "2025-10",
       "to": "2026-09",
-      "fetched": "2026-12-18T13:15:10Z",
+      "fetched": "2026-12-26T13:09:32Z",
       "violent": 11915,
       "violentPrev": 12280,
       "violentRate": 705.6,
@@ -30,7 +30,7 @@
       "population": 519990,
       "from": "2025-10",
       "to": "2026-09",
-      "fetched": "2026-12-18T13:15:10Z",
+      "fetched": "2026-12-26T13:09:32Z",
       "violent": 2284,
       "violentPrev": 2250,
       "violentRate": 439.2,
