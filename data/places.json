@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T13:09:32Z",
+  "updated": "2026-12-27T13:11:58Z",
   "cities": {
     "phoenix": [
       {
@@ -6723,22 +6723,6 @@
         "hours": null
       },
       {
-        "id": "n11978246413",
-        "type": "gas",
-        "name": "Fry's Fuel Center",
-        "chain": null,
-        "tier": null,
-        "ad": null,
-        "note": "Save more with Fry's rewards points",
-        "lat": 33.49416,
-        "lon": -112.28143,
-        "addr": "4120 North 103rd Avenue",
-        "zip": "85037",
-        "phone": null,
-        "web": null,
-        "hours": null
-      },
-      {
         "id": "n11982279157",
         "type": "grocery",
         "name": "ReddyIce",
@@ -7713,6 +7697,22 @@
         "phone": null,
         "web": null,
         "hours": null
+      },
+      {
+        "id": "n14524202511",
+        "type": "pharmacy",
+        "name": "CVS Pharmacy",
+        "chain": "CVS Pharmacy",
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.58256,
+        "lon": -112.13602,
+        "addr": "3560 West Peoria Avenue",
+        "zip": "85029",
+        "phone": "+1-602-938-3400",
+        "web": "https://www.cvs.com/store-locator/phoenix-az-pharmacies/3560-west-peoria-avenue-phoenix-az-85029/storeid=9256",
+        "hours": "Mo-Fr 09:00-19:00, Sa 09:00-18:00, Su 10:00-18:00; Dec 24 Mo-Fr 09:00-16:00; Dec 31 Mo-Fr 09:00-19:00; 13:30-14:00 off \"pharmacy closed for lunch\"; Jan 01 10:00-14:00; Dec 25 off"
       },
       {
         "id": "w33090562",
@@ -14451,22 +14451,6 @@
         "hours": null
       },
       {
-        "id": "w480970523",
-        "type": "pharmacy",
-        "name": "CVS Pharmacy",
-        "chain": "CVS Pharmacy",
-        "tier": null,
-        "ad": null,
-        "note": null,
-        "lat": 33.58244,
-        "lon": -112.13595,
-        "addr": "3560 West Peoria Avenue",
-        "zip": "85029",
-        "phone": "+1-602-938-3400",
-        "web": "https://www.cvs.com/store-locator/phoenix-az-pharmacies/3560-west-peoria-avenue-phoenix-az-85029/storeid=9256",
-        "hours": "Mo-Fr 09:00-19:00, Sa 09:00-18:00, Su 10:00-18:00 open \"store and pharmacy open\"; 13:30-14:00 open \"store open, pharmacy closed for lunch\" || Mo-Su 08:00-22:00 open \"store open, pharmacy closed\""
-      },
-      {
         "id": "w480970526",
         "type": "grocery",
         "name": "Fry's Food and Drug",
@@ -15104,6 +15088,22 @@
         "zip": "85008",
         "phone": null,
         "web": "https://www.circlek.com/store-locator/US/phoenix/5146-e-mcdowell-rd/2702891",
+        "hours": null
+      },
+      {
+        "id": "w687581932",
+        "type": "gas",
+        "name": "Fry's Fuel Center",
+        "chain": null,
+        "tier": null,
+        "ad": null,
+        "note": "Save more with Fry's rewards points",
+        "lat": 33.49416,
+        "lon": -112.28143,
+        "addr": "4120 North 103rd Avenue",
+        "zip": "85037",
+        "phone": null,
+        "web": null,
         "hours": null
       },
       {
@@ -16139,7 +16139,7 @@
         "ad": null,
         "note": null,
         "lat": 33.49409,
-        "lon": -112.28926,
+        "lon": -112.28927,
         "addr": "10650 West Indian School Road",
         "zip": "85037",
         "phone": null,
@@ -20591,7 +20591,7 @@
         "addr": "3502 West Peoria Avenue",
         "zip": "85029-4026",
         "phone": "+1-602-843-3011",
-        "web": "https://www.circlek.com/store-locator/US/phoenix/3502-w-peoria-ave/2701566",
+        "web": "https://www.circlek.com/station/3502-w-peoria-ave-phoenix-us",
         "hours": "24/7"
       },
       {
@@ -54949,6 +54949,22 @@
         "hours": null
       },
       {
+        "id": "w1005108230",
+        "type": "gas",
+        "name": "Shell",
+        "chain": "Shell",
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.48527,
+        "lon": -112.36106,
+        "addr": "14031 West Indian School Road",
+        "zip": "85340",
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
         "id": "w1005425839",
         "type": "mechanic",
         "name": "Brake Masters",
@@ -55331,6 +55347,22 @@
         "phone": null,
         "web": null,
         "hours": null
+      },
+      {
+        "id": "w1597802845",
+        "type": "mechanic",
+        "name": "Wilhelm Automotive Repair & Tires",
+        "chain": null,
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.48545,
+        "lon": -112.35922,
+        "addr": "13973 West Indian School Road",
+        "zip": "85340",
+        "phone": null,
+        "web": null,
+        "hours": null
       }
     ],
     "avondale": [
@@ -55598,8 +55630,8 @@
         "tier": null,
         "ad": null,
         "note": null,
-        "lat": 33.4922,
-        "lon": -112.28869,
+        "lat": 33.49192,
+        "lon": -112.28821,
         "addr": "10675 West Indian School Road",
         "zip": "85392",
         "phone": null,
@@ -55635,6 +55667,22 @@
         "addr": "1450 North Dysart Road",
         "zip": "85323",
         "phone": "+1-623-925-1515",
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "n14524178004",
+        "type": "mechanic",
+        "name": "Iyah Car Towings",
+        "chain": null,
+        "tier": null,
+        "ad": null,
+        "note": null,
+        "lat": 33.48797,
+        "lon": -112.34943,
+        "addr": "",
+        "zip": null,
+        "phone": null,
         "web": null,
         "hours": null
       },
@@ -55822,7 +55870,7 @@
         "tier": "mid",
         "ad": "https://www.frysfood.com/weeklyad",
         "note": null,
-        "lat": 33.49211,
+        "lat": 33.49213,
         "lon": -112.28842,
         "addr": "10675 West Indian School Road",
         "zip": "85392",
