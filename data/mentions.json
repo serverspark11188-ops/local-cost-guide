@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:11:58Z",
+  "updated": "2026-12-28T13:28:42Z",
   "items": {
     "n10212174980": {
       "checked": "2026-12-12",
@@ -1137,6 +1137,30 @@
     },
     "n14136013120": {
       "checked": "2026-12-27",
+      "items": []
+    },
+    "n14527347797": {
+      "checked": "2026-12-28",
+      "items": []
+    },
+    "n14527347798": {
+      "checked": "2026-12-28",
+      "items": []
+    },
+    "n14527347799": {
+      "checked": "2026-12-28",
+      "items": []
+    },
+    "n14527347800": {
+      "checked": "2026-12-28",
+      "items": []
+    },
+    "n14527355701": {
+      "checked": "2026-12-28",
+      "items": []
+    },
+    "n14527355702": {
+      "checked": "2026-12-28",
       "items": []
     },
     "n1592989368": {
@@ -2818,7 +2842,7 @@
       "items": []
     },
     "w134184825": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w1349933608": {
@@ -2970,8 +2994,20 @@
       "checked": "2026-12-24",
       "items": []
     },
+    "w152873283": {
+      "checked": "2026-12-28",
+      "items": []
+    },
+    "w152922536": {
+      "checked": "2026-12-28",
+      "items": []
+    },
     "w152923183": {
       "checked": "2026-12-24",
+      "items": []
+    },
+    "w152923191": {
+      "checked": "2026-12-28",
       "items": []
     },
     "w153128617": {
@@ -3030,23 +3066,16 @@
       "items": []
     },
     "w170296857": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w175176781": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w176985526": {
-      "checked": "2026-12-10",
-      "items": [
-        {
-          "title": "Then & Now: The Ultimate Guide to Historic Buildings in Downtown Phoenix",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wZDVVdzEycWR1cHYxb2RfOXpycHhLZXY1RXZqUU9zckRjVHZJN3I3RFE1S0MtX0E4T2NHV1ZsMWtKOVlxRURGMUt6bXJQbzl1Vi1vOWRTZllOMTJFYkdia2doVUI5WnRNYnh5WEVFejB1TWRhaHQyUXdB?oc=5",
-          "source": "Downtown Phoenix Inc.",
-          "date": "2024-03-05"
-        }
-      ]
+      "checked": "2026-12-28",
+      "items": []
     },
     "w186795373": {
       "checked": "2026-12-24",
@@ -3180,7 +3209,7 @@
       "items": []
     },
     "w215268468": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": [
         {
           "title": "Classic Collision Acquires Roadrunner Collision Center in Mesa, AZ",
@@ -3411,7 +3440,7 @@
       "items": []
     },
     "w256898383": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w257008996": {
@@ -3493,7 +3522,7 @@
       "items": []
     },
     "w290588053": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w306353971": {
@@ -3549,16 +3578,16 @@
       "items": []
     },
     "w313012288": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w313029634": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": [
         {
           "title": "Michael Ray Lewis Obituary (2026) - Nortonville, KY - Dogwood Funerals & Cremations of Crofton",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeUxLYjFuQnI0M2licXJyWGJRSlgyZlhpT05NRlBCVnlXRTdnWHZRb0Q0Z1h2WnBELWR5Q0dvUnh3Si1ocUlwRkZ4OHlYdWl3RjhXOHZNekVYQ3pIVUdYMjlITzR0N0xqczYzVVU4T3h1OG5GcTNMbG9MUGFNT3NueUZB?oc=5",
-          "source": "Legacy",
+          "source": "Legacy | Obituary",
           "date": "2026-10-31"
         }
       ]
@@ -3568,27 +3597,27 @@
       "items": []
     },
     "w318476237": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w318476246": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w318476257": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w318476270": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w328269341": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w330316694": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w330467502": {
@@ -3616,11 +3645,11 @@
       "items": []
     },
     "w334275260": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w334275262": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w342260531": {
@@ -3628,7 +3657,7 @@
       "items": []
     },
     "w342622639": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w35434024": {
@@ -3679,7 +3708,7 @@
       "items": []
     },
     "w395204402": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w395215589": {
@@ -3732,6 +3761,14 @@
       "checked": "2026-12-25",
       "items": []
     },
+    "w427344431": {
+      "checked": "2026-12-28",
+      "items": []
+    },
+    "w427344455": {
+      "checked": "2026-12-28",
+      "items": []
+    },
     "w430109933": {
       "checked": "2026-12-25",
       "items": []
@@ -3752,11 +3789,11 @@
       "items": []
     },
     "w437996901": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w438899732": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w440441254": {
@@ -3800,19 +3837,19 @@
       "items": []
     },
     "w46684106": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w46684109": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w46684110": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w46684120": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w477228525": {
@@ -3828,22 +3865,15 @@
       "items": []
     },
     "w486018637": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w500546491": {
-      "checked": "2026-12-10",
-      "items": [
-        {
-          "title": "Here are the 10 best employers in Arizona, according to Forbes",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcTl0R0Ewc1dpZHMweVNsazVMX2t1QUJKemF0UmtDQ0FpVHFraUNWdE1faEFoNlpGOFEwSk1YbHp0czVQMnoxQlJoc0pLQ3R4ZDdiMzJCZHcwR0RFZXc1X3pLZDhXX0FuMUE3UzlWS0E3Y252YkstLTFIWmpQMF9MbzZzdHNjalp2ZUwwSHl6dTN4bTFiaHQxN0s2djB4QUMtZEdBZHBteUNoa1ZWWEdSQ1RkaWlUVTFH?oc=5",
-          "source": "azcentral.com and The Arizona Republic",
-          "date": "2024-09-24"
-        }
-      ]
+      "checked": "2026-12-28",
+      "items": []
     },
     "w510361705": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w516990754": {
@@ -3863,7 +3893,7 @@
       "items": []
     },
     "w532070347": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w546212117": {
@@ -3902,19 +3932,19 @@
       "items": []
     },
     "w562323458": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w562339150": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w562339160": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w562339161": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w570389891": {
@@ -3938,7 +3968,7 @@
       "items": []
     },
     "w597590808": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w608442289": {
@@ -3988,19 +4018,19 @@
       "items": []
     },
     "w669606918": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w669606919": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w675345095": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w675345097": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w678021670": {
@@ -4020,47 +4050,47 @@
       "items": []
     },
     "w689793562": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w690352957": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w692346197": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w697881260": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w697885214": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w698814747": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w699097765": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w699097766": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w699097767": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w700574940": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w700574941": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w712722150": {
@@ -4170,7 +4200,7 @@
       "items": []
     },
     "w779237683": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w779250419": {
@@ -4198,15 +4228,15 @@
       "items": []
     },
     "w804375355": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w807418241": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w807428623": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w807909751": {
@@ -4231,23 +4261,23 @@
       ]
     },
     "w809385832": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w809876223": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w809876228": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w809876230": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w809876234": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w810153080": {
@@ -4299,46 +4329,46 @@
       "items": []
     },
     "w813305282": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w813305283": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": [
         {
-          "title": "One son missing, one murdered: New push for justice in cases involving Indigenous people",
-          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOdktQUXNqR0M3amhkMGtOcE5kZGhMeHlvakNTTHBDWVNRODNoWG9TSEdrUjFlV052bU96amVfZEUtU2I0dHEtMm9abE5hLVotYzZkckFJU1FoVURWZllRMVZwakpIbVQyZGJHVENGd2lKV0d1UjVscENQS2lTR096T1dfWGxkUHNBVjU3WmsxWF9VTlJUel9RNzJDZm5xNWxMeXJsTC1rVndoZEpUTmhabi1WTnNzeUMxQTBvMmFudFVrR05aUnI2RzdTakxweDVPZkM3UmttRDBXOFNvUEVjZTdVMXlXbDdLVWIxRFB5dVdNb05PZ0EzRU96UjgwbmxtOUhhVnRyRXJ1ME0ybTZMVzFsNGc4aTJHS3B2Q3ItVlNXcnhnb0V4YlVVVkUzcUk?oc=5",
-          "source": "12News",
-          "date": "2025-03-14"
+          "title": "MAFS' Eden accused of exposing Sara's cheating scandal 'for air time'",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdm5PQ183OHFBREJyclJhUGdEWUF3dVN4MGtOQmZ0LWNzbWcxRWhLbkljMzVyOUlSbmxNVXNBeW9zekhhMERJM21JWGJTdktqVUZiWmxRWEFfeDBobGtJLVR3RFlTZk1QTW9fOTBPenFsMFgzWV9sc1VOa2xmMTBoWG95NDRmbF96QjBfTmVIQmxXWlZDTnpyRHhnTllDZXRXdVlJZkRNa29DN0FqTjdJWA?oc=5",
+          "source": "Yahoo Lifestyle Australia",
+          "date": "2024-03-06"
         }
       ]
     },
     "w813514665": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w817959060": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w818928597": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w818928598": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w818928604": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w819190139": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w819286478": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w819579178": {
@@ -4408,11 +4438,11 @@
       "items": []
     },
     "w825313436": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w826816409": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w82697470": {
@@ -4439,140 +4469,126 @@
       ]
     },
     "w827158857": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827158874": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827158888": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827158937": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827218008": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827218013": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827218026": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827218030": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827218050": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827218051": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827218063": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827218064": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827218118": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827225472": {
-      "checked": "2026-12-10",
-      "items": [
-        {
-          "title": "FOR SALE: 1964 Chevrolet Corvette Convertible Restomod",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOGJ0RXNPRHNCR2ZRUlp3MEhibHdoeWduaV9yc0I4Z3JRa0tNNi1tWFhSVDYzU20wZ3Fwck9nblJ2SXFBQ1BRWmlOc1h1S3lZNUdHQ0E0N1BEOWZZdmRqQllrRVptQzdHU2RkSmI3SkhiazRtb1N6TEJNckpZc1g1WlVodXlnQ1E?oc=5",
-          "source": "CorvSport.com",
-          "date": "2026-09-14"
-        }
-      ]
+      "checked": "2026-12-28",
+      "items": []
     },
     "w827225475": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827225485": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827504120": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827504124": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827504131": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827510386": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827510387": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": [
         {
           "title": "Anthony \"Vincenzo\" Agostino Obituary (2025) - Mesa, AZ - CLOSED-Family Burial & Cremation Centers - Mesa",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTFp5dEtmNnNZVWY2TnEyckpBWXJNQndLYXU1dWx5RFd6X1gwdmRKZ1llRHpkT2gzSjE5TWVYb0JEUDJJZGhwYVRRQzJuSDNmOHdEbkctNmxQLVMySk5TVzJmWUlCTFNFVnRGX0Rrb2hBTzZzR0hYOTYxUnRZeGFLSXFhR2d3QTRTdzRVdWl4ekZtZw?oc=5",
-          "source": "Legacy",
+          "source": "Legacy | Obituary",
           "date": "2025-07-03"
         }
       ]
     },
     "w827510392": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827510393": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827510395": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827510400": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827510414": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827510448": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827556707": {
-      "checked": "2026-12-10",
-      "items": [
-        {
-          "title": "Then & Now: The Ultimate Guide to Historic Buildings in Downtown Phoenix",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wZDVVdzEycWR1cHYxb2RfOXpycHhLZXY1RXZqUU9zckRjVHZJN3I3RFE1S0MtX0E4T2NHV1ZsMWtKOVlxRURGMUt6bXJQbzl1Vi1vOWRTZllOMTJFYkdia2doVUI5WnRNYnh5WEVFejB1TWRhaHQyUXdB?oc=5",
-          "source": "Downtown Phoenix Inc.",
-          "date": "2024-03-05"
-        }
-      ]
+      "checked": "2026-12-28",
+      "items": []
     },
     "w827761876": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w827959315": {
@@ -4699,11 +4715,18 @@
       "items": []
     },
     "w830871499": {
-      "checked": "2026-12-10",
-      "items": []
+      "checked": "2026-12-28",
+      "items": [
+        {
+          "title": "For Your Eyes Only: The MTD 100",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGlMcXAwbG9ha0FDSTRWci13U0FESGxlSVJUazU0M3FJZFIyU1lvV0I1NzFxX011NWQ4RlZHNHZKZjBFV0VhV2wzNThRdHZKeWZ1YzQzbjg4TFUza3BmZlFRMlpwNWpfNEtUSTZyVXdWT3YtVXRpRTFESWg1Wm13TjJGX24xOElYWDZYdmQ4cms?oc=5",
+          "source": "Modern Tire Dealer",
+          "date": "2026-07-20"
+        }
+      ]
     },
     "w832047759": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": [
         {
           "title": "Mesa teen a vehicle restoration champ",
@@ -4720,39 +4743,39 @@
       ]
     },
     "w832047774": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w832047811": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w832351671": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w832359242": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w832359255": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w832359266": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w832359296": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w832399299": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w832399315": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-28",
       "items": []
     },
     "w832405187": {
