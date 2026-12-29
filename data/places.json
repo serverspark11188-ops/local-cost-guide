@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T13:28:42Z",
+  "updated": "2026-12-29T13:22:44Z",
   "cities": {
     "phoenix": [
       {
@@ -31855,6 +31855,22 @@
         "lat": 33.28425,
         "lon": -111.64756,
         "addr": "8607 East Pecos Road",
+        "zip": "85212",
+        "phone": null,
+        "web": null,
+        "hours": null
+      },
+      {
+        "id": "w1598150296",
+        "type": "grocery",
+        "name": "Walmart Supercenter",
+        "chain": "Walmart",
+        "tier": "budget",
+        "ad": "https://www.walmart.com/shop/deals",
+        "note": null,
+        "lat": 33.30038,
+        "lon": -111.59587,
+        "addr": "6303 South Mountain Road",
         "zip": "85212",
         "phone": null,
         "web": null,
